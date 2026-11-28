@@ -2276,12 +2276,13 @@
           "eventId": 210536,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T16:50:32Z",
-          "minute": 34,
+          "lastLiveUpdate": "2026-11-28T17:00:31Z",
+          "minute": 44,
           "period": "1st_half",
           "homeScore": 1,
-          "awayScore": 0,
+          "awayScore": 1,
           "actualScorers": [
+            "A.Sima",
             "A. E. Ouazzani"
           ],
           "scorersVerified": true
@@ -2299,7 +2300,7 @@
           "eventId": 210537,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T16:50:32Z"
+          "lastLiveUpdate": "2026-11-28T17:00:31Z"
         }
       ],
       [
@@ -2314,7 +2315,7 @@
           "eventId": 210543,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T16:50:32Z",
+          "lastLiveUpdate": "2026-11-28T17:00:31Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 0,
@@ -2336,7 +2337,7 @@
           "eventId": 210538,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T16:50:32Z"
+          "lastLiveUpdate": "2026-11-28T17:00:31Z"
         }
       ],
       [
@@ -2362,7 +2363,7 @@
           "eventId": 210541,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T16:50:32Z"
+          "lastLiveUpdate": "2026-11-28T17:00:31Z"
         }
       ],
       [
@@ -2377,7 +2378,7 @@
           "eventId": 210540,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T16:50:32Z"
+          "lastLiveUpdate": "2026-11-28T17:00:31Z"
         }
       ],
       [
@@ -2392,7 +2393,7 @@
           "eventId": 210542,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T16:50:32Z"
+          "lastLiveUpdate": "2026-11-28T17:00:31Z"
         }
       ],
       [
@@ -2404,7 +2405,7 @@
           "status": "notstarted",
           "live": false,
           "completed": false,
-          "lastLiveUpdate": "2026-11-28T16:50:32Z"
+          "lastLiveUpdate": "2026-11-28T17:00:31Z"
         }
       ]
     ]
