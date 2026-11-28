@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T21:10:31Z",
+  "generatedAt": "2026-11-28T21:20:31Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:10:31Z",
+      "updatedAt": "2026-11-28T21:20:31Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:10:31Z",
+      "updatedAt": "2026-11-28T21:20:31Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -4002,10 +4002,10 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:10:31Z",
+      "updatedAt": "2026-11-28T21:20:31Z",
       "homeScore": 0,
       "awayScore": 2,
-      "minute": 58,
+      "minute": 68,
       "actualScorers": [
         "C. Harder"
       ],
@@ -4022,8 +4022,8 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:10:31Z",
-      "minute": 66,
+      "updatedAt": "2026-11-28T21:20:31Z",
+      "minute": 76,
       "homeScore": 1,
       "awayScore": 1,
       "actualScorers": [
@@ -4043,9 +4043,9 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:10:31Z",
-      "minute": 67,
-      "homeScore": 3,
+      "updatedAt": "2026-11-28T21:20:31Z",
+      "minute": 77,
+      "homeScore": 4,
       "awayScore": 1,
       "actualScorers": [
         "E. Wahi",
@@ -4053,7 +4053,7 @@
         "Y. Ndayishimiye"
       ],
       "scorersVerified": true,
-      "goalIncidents": 4
+      "goalIncidents": 5
     },
     {
       "eventId": 210542,
@@ -4065,8 +4065,8 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:10:31Z",
-      "minute": 67,
+      "updatedAt": "2026-11-28T21:20:31Z",
+      "minute": 77,
       "homeScore": 2,
       "awayScore": 0,
       "actualScorers": [
@@ -4085,7 +4085,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:10:31Z"
+      "updatedAt": "2026-11-28T21:20:31Z"
     },
     {
       "eventId": 210544,
@@ -4097,7 +4097,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:10:31Z"
+      "updatedAt": "2026-11-28T21:20:31Z"
     },
     {
       "eventId": 210541,
@@ -4109,7 +4109,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:10:31Z"
+      "updatedAt": "2026-11-28T21:20:31Z"
     }
   ]
 }
