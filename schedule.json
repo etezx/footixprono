@@ -2276,7 +2276,7 @@
           "eventId": 210536,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T19:20:36Z",
+          "lastLiveUpdate": "2026-11-28T19:30:33Z",
           "period": "FT",
           "homeScore": 2,
           "awayScore": 5,
@@ -2299,7 +2299,7 @@
           "eventId": 210537,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T19:20:36Z"
+          "lastLiveUpdate": "2026-11-28T19:30:33Z"
         }
       ],
       [
@@ -2314,7 +2314,7 @@
           "eventId": 210543,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T19:20:36Z",
+          "lastLiveUpdate": "2026-11-28T19:30:33Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 0,
@@ -2336,7 +2336,7 @@
           "eventId": 210538,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T19:20:36Z"
+          "lastLiveUpdate": "2026-11-28T19:30:33Z"
         }
       ],
       [
@@ -2362,7 +2362,7 @@
           "eventId": 210541,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T19:20:36Z"
+          "lastLiveUpdate": "2026-11-28T19:30:33Z"
         }
       ],
       [
@@ -2377,7 +2377,7 @@
           "eventId": 210540,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T19:20:36Z"
+          "lastLiveUpdate": "2026-11-28T19:30:33Z"
         }
       ],
       [
@@ -2392,7 +2392,7 @@
           "eventId": 210542,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T19:20:36Z"
+          "lastLiveUpdate": "2026-11-28T19:30:33Z"
         }
       ],
       [
@@ -2404,7 +2404,7 @@
           "status": "notstarted",
           "live": false,
           "completed": false,
-          "lastLiveUpdate": "2026-11-28T19:20:36Z"
+          "lastLiveUpdate": "2026-11-28T19:30:33Z"
         }
       ]
     ]
