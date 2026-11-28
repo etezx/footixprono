@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T19:40:37Z",
+  "generatedAt": "2026-11-28T19:50:38Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T19:40:37Z",
+      "updatedAt": "2026-11-28T19:50:38Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T19:40:37Z",
+      "updatedAt": "2026-11-28T19:50:38Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -3997,12 +3997,14 @@
       "leagueId": 6,
       "home": "Le Havre",
       "away": "RC Strasbourg",
-      "kickoff": "2026-11-28T19:45:00Z",
+      "kickoff": "2026-11-28T19:45:00+00:00",
       "status": "notstarted",
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:40:37Z"
+      "updatedAt": "2026-11-28T19:50:38Z",
+      "homeScore": 0,
+      "awayScore": 0
     },
     {
       "eventId": 210539,
@@ -4010,11 +4012,17 @@
       "home": "Le Mans",
       "away": "LOSC Lille",
       "kickoff": "2026-11-28T19:45:00Z",
-      "status": "notstarted",
-      "live": false,
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-11-28T19:40:37Z"
+      "period": "1st_half",
+      "updatedAt": "2026-11-28T19:50:38Z",
+      "minute": 4,
+      "homeScore": 0,
+      "awayScore": 0,
+      "actualScorers": [],
+      "scorersVerified": true,
+      "goalIncidents": 0
     },
     {
       "eventId": 210540,
@@ -4022,11 +4030,17 @@
       "home": "OGC Nice",
       "away": "Troyes",
       "kickoff": "2026-11-28T19:45:00Z",
-      "status": "notstarted",
-      "live": false,
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-11-28T19:40:37Z"
+      "period": "1st_half",
+      "updatedAt": "2026-11-28T19:50:38Z",
+      "minute": 4,
+      "homeScore": 0,
+      "awayScore": 0,
+      "actualScorers": [],
+      "scorersVerified": true,
+      "goalIncidents": 0
     },
     {
       "eventId": 210542,
@@ -4034,11 +4048,17 @@
       "home": "Paris Saint-Germain",
       "away": "Lorient",
       "kickoff": "2026-11-28T19:45:00Z",
-      "status": "notstarted",
-      "live": false,
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-11-28T19:40:37Z"
+      "period": "1st_half",
+      "updatedAt": "2026-11-28T19:50:38Z",
+      "minute": 3,
+      "homeScore": 0,
+      "awayScore": 0,
+      "actualScorers": [],
+      "scorersVerified": true,
+      "goalIncidents": 0
     },
     {
       "eventId": 210537,
@@ -4050,7 +4070,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:40:37Z"
+      "updatedAt": "2026-11-28T19:50:38Z"
     },
     {
       "eventId": 210544,
@@ -4062,7 +4082,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:40:37Z"
+      "updatedAt": "2026-11-28T19:50:38Z"
     },
     {
       "eventId": 210541,
@@ -4074,7 +4094,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:40:37Z"
+      "updatedAt": "2026-11-28T19:50:38Z"
     }
   ]
 }
