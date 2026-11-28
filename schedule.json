@@ -2276,7 +2276,7 @@
           "eventId": 210536,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:00:32Z",
+          "lastLiveUpdate": "2026-11-28T21:10:31Z",
           "period": "FT",
           "homeScore": 2,
           "awayScore": 5,
@@ -2299,7 +2299,7 @@
           "eventId": 210537,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:00:32Z"
+          "lastLiveUpdate": "2026-11-28T21:10:31Z"
         }
       ],
       [
@@ -2314,7 +2314,7 @@
           "eventId": 210543,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:00:32Z",
+          "lastLiveUpdate": "2026-11-28T21:10:31Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 0,
@@ -2336,15 +2336,15 @@
           "eventId": 210538,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T21:00:32Z",
+          "lastLiveUpdate": "2026-11-28T21:10:31Z",
           "homeScore": 0,
-          "awayScore": 1,
-          "minute": 48,
+          "awayScore": 2,
+          "minute": 58,
           "period": "2nd_half",
           "actualScorers": [
             "C. Harder"
           ],
-          "scorersVerified": true
+          "scorersVerified": false
         }
       ],
       [
@@ -2370,7 +2370,7 @@
           "eventId": 210541,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:00:32Z"
+          "lastLiveUpdate": "2026-11-28T21:10:31Z"
         }
       ],
       [
@@ -2385,10 +2385,10 @@
           "eventId": 210540,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T21:00:32Z",
-          "minute": 57,
+          "lastLiveUpdate": "2026-11-28T21:10:31Z",
+          "minute": 67,
           "period": "2nd_half",
-          "homeScore": 2,
+          "homeScore": 3,
           "awayScore": 1,
           "actualScorers": [
             "E. Wahi",
@@ -2410,15 +2410,15 @@
           "eventId": 210542,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T21:00:32Z",
-          "minute": 57,
+          "lastLiveUpdate": "2026-11-28T21:10:31Z",
+          "minute": 67,
           "period": "2nd_half",
-          "homeScore": 1,
+          "homeScore": 2,
           "awayScore": 0,
           "actualScorers": [
             "S. Mayulu"
           ],
-          "scorersVerified": true
+          "scorersVerified": false
         }
       ],
       [
@@ -2430,7 +2430,7 @@
           "status": "notstarted",
           "live": false,
           "completed": false,
-          "lastLiveUpdate": "2026-11-28T21:00:32Z"
+          "lastLiveUpdate": "2026-11-28T21:10:31Z"
         }
       ]
     ]
