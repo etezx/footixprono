@@ -2276,11 +2276,11 @@
           "eventId": 210536,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T17:50:31Z",
-          "minute": 73,
+          "lastLiveUpdate": "2026-11-28T18:00:32Z",
+          "minute": 84,
           "period": "2nd_half",
           "homeScore": 2,
-          "awayScore": 3,
+          "awayScore": 5,
           "actualScorers": [
             "A.Sima",
             "A. E. Ouazzani"
@@ -2300,7 +2300,7 @@
           "eventId": 210537,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T17:50:31Z"
+          "lastLiveUpdate": "2026-11-28T18:00:32Z"
         }
       ],
       [
@@ -2315,7 +2315,7 @@
           "eventId": 210543,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T17:50:31Z",
+          "lastLiveUpdate": "2026-11-28T18:00:32Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 0,
@@ -2337,7 +2337,7 @@
           "eventId": 210538,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T17:50:31Z"
+          "lastLiveUpdate": "2026-11-28T18:00:32Z"
         }
       ],
       [
@@ -2363,7 +2363,7 @@
           "eventId": 210541,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T17:50:31Z"
+          "lastLiveUpdate": "2026-11-28T18:00:32Z"
         }
       ],
       [
@@ -2378,7 +2378,7 @@
           "eventId": 210540,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T17:50:31Z"
+          "lastLiveUpdate": "2026-11-28T18:00:32Z"
         }
       ],
       [
@@ -2393,7 +2393,7 @@
           "eventId": 210542,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T17:50:31Z"
+          "lastLiveUpdate": "2026-11-28T18:00:32Z"
         }
       ],
       [
@@ -2405,7 +2405,7 @@
           "status": "notstarted",
           "live": false,
           "completed": false,
-          "lastLiveUpdate": "2026-11-28T17:50:31Z"
+          "lastLiveUpdate": "2026-11-28T18:00:32Z"
         }
       ]
     ]
