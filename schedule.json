@@ -2276,7 +2276,7 @@
           "eventId": 210536,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T20:00:30Z",
+          "lastLiveUpdate": "2026-11-28T20:10:37Z",
           "period": "FT",
           "homeScore": 2,
           "awayScore": 5,
@@ -2299,7 +2299,7 @@
           "eventId": 210537,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T20:00:30Z"
+          "lastLiveUpdate": "2026-11-28T20:10:37Z"
         }
       ],
       [
@@ -2314,7 +2314,7 @@
           "eventId": 210543,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T20:00:30Z",
+          "lastLiveUpdate": "2026-11-28T20:10:37Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 0,
@@ -2336,10 +2336,10 @@
           "eventId": 210538,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T20:00:30Z",
+          "lastLiveUpdate": "2026-11-28T20:10:37Z",
           "homeScore": 0,
           "awayScore": 1,
-          "minute": 10,
+          "minute": 21,
           "period": "1st_half",
           "actualScorers": [
             "C. Harder"
@@ -2370,7 +2370,7 @@
           "eventId": 210541,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T20:00:30Z"
+          "lastLiveUpdate": "2026-11-28T20:10:37Z"
         }
       ],
       [
@@ -2385,12 +2385,13 @@
           "eventId": 210540,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T20:00:30Z",
-          "minute": 14,
+          "lastLiveUpdate": "2026-11-28T20:10:37Z",
+          "minute": 25,
           "period": "1st_half",
           "homeScore": 1,
-          "awayScore": 0,
+          "awayScore": 1,
           "actualScorers": [
+            "M. Diop",
             "Y. Ndayishimiye"
           ],
           "scorersVerified": true
@@ -2408,8 +2409,8 @@
           "eventId": 210542,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T20:00:30Z",
-          "minute": 13,
+          "lastLiveUpdate": "2026-11-28T20:10:37Z",
+          "minute": 24,
           "period": "1st_half",
           "homeScore": 0,
           "awayScore": 0,
@@ -2426,7 +2427,7 @@
           "status": "notstarted",
           "live": false,
           "completed": false,
-          "lastLiveUpdate": "2026-11-28T20:00:30Z"
+          "lastLiveUpdate": "2026-11-28T20:10:37Z"
         }
       ]
     ]

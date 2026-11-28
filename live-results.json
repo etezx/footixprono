@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T20:00:30Z",
+  "generatedAt": "2026-11-28T20:10:37Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T20:00:30Z",
+      "updatedAt": "2026-11-28T20:10:37Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T20:00:30Z",
+      "updatedAt": "2026-11-28T20:10:37Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -4002,10 +4002,10 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T20:00:30Z",
+      "updatedAt": "2026-11-28T20:10:37Z",
       "homeScore": 0,
       "awayScore": 1,
-      "minute": 10,
+      "minute": 21,
       "actualScorers": [
         "C. Harder"
       ],
@@ -4022,8 +4022,8 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T20:00:30Z",
-      "minute": 14,
+      "updatedAt": "2026-11-28T20:10:37Z",
+      "minute": 25,
       "homeScore": 0,
       "awayScore": 0,
       "actualScorers": [],
@@ -4040,15 +4040,16 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T20:00:30Z",
-      "minute": 14,
+      "updatedAt": "2026-11-28T20:10:37Z",
+      "minute": 25,
       "homeScore": 1,
-      "awayScore": 0,
+      "awayScore": 1,
       "actualScorers": [
+        "M. Diop",
         "Y. Ndayishimiye"
       ],
       "scorersVerified": true,
-      "goalIncidents": 1
+      "goalIncidents": 2
     },
     {
       "eventId": 210542,
@@ -4060,8 +4061,8 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T20:00:30Z",
-      "minute": 13,
+      "updatedAt": "2026-11-28T20:10:37Z",
+      "minute": 24,
       "homeScore": 0,
       "awayScore": 0,
       "actualScorers": [],
@@ -4078,7 +4079,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:00:30Z"
+      "updatedAt": "2026-11-28T20:10:37Z"
     },
     {
       "eventId": 210544,
@@ -4090,7 +4091,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:00:30Z"
+      "updatedAt": "2026-11-28T20:10:37Z"
     },
     {
       "eventId": 210541,
@@ -4102,7 +4103,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:00:30Z"
+      "updatedAt": "2026-11-28T20:10:37Z"
     }
   ]
 }
