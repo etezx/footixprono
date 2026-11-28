@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T19:50:38Z",
+  "generatedAt": "2026-11-28T20:00:30Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T19:50:38Z",
+      "updatedAt": "2026-11-28T20:00:30Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T19:50:38Z",
+      "updatedAt": "2026-11-28T20:00:30Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -3997,14 +3997,20 @@
       "leagueId": 6,
       "home": "Le Havre",
       "away": "RC Strasbourg",
-      "kickoff": "2026-11-28T19:45:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-11-28T19:45:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-11-28T19:50:38Z",
+      "period": "1st_half",
+      "updatedAt": "2026-11-28T20:00:30Z",
       "homeScore": 0,
-      "awayScore": 0
+      "awayScore": 1,
+      "minute": 10,
+      "actualScorers": [
+        "C. Harder"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 1
     },
     {
       "eventId": 210539,
@@ -4016,8 +4022,8 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T19:50:38Z",
-      "minute": 4,
+      "updatedAt": "2026-11-28T20:00:30Z",
+      "minute": 14,
       "homeScore": 0,
       "awayScore": 0,
       "actualScorers": [],
@@ -4034,13 +4040,15 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T19:50:38Z",
-      "minute": 4,
-      "homeScore": 0,
+      "updatedAt": "2026-11-28T20:00:30Z",
+      "minute": 14,
+      "homeScore": 1,
       "awayScore": 0,
-      "actualScorers": [],
+      "actualScorers": [
+        "Y. Ndayishimiye"
+      ],
       "scorersVerified": true,
-      "goalIncidents": 0
+      "goalIncidents": 1
     },
     {
       "eventId": 210542,
@@ -4052,8 +4060,8 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T19:50:38Z",
-      "minute": 3,
+      "updatedAt": "2026-11-28T20:00:30Z",
+      "minute": 13,
       "homeScore": 0,
       "awayScore": 0,
       "actualScorers": [],
@@ -4070,7 +4078,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:50:38Z"
+      "updatedAt": "2026-11-28T20:00:30Z"
     },
     {
       "eventId": 210544,
@@ -4082,7 +4090,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:50:38Z"
+      "updatedAt": "2026-11-28T20:00:30Z"
     },
     {
       "eventId": 210541,
@@ -4094,7 +4102,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:50:38Z"
+      "updatedAt": "2026-11-28T20:00:30Z"
     }
   ]
 }
