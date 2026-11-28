@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T20:10:37Z",
+  "generatedAt": "2026-11-28T20:20:37Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T20:10:37Z",
+      "updatedAt": "2026-11-28T20:20:37Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T20:10:37Z",
+      "updatedAt": "2026-11-28T20:20:37Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -4002,10 +4002,10 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T20:10:37Z",
+      "updatedAt": "2026-11-28T20:20:37Z",
       "homeScore": 0,
       "awayScore": 1,
-      "minute": 21,
+      "minute": 31,
       "actualScorers": [
         "C. Harder"
       ],
@@ -4022,8 +4022,8 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T20:10:37Z",
-      "minute": 25,
+      "updatedAt": "2026-11-28T20:20:37Z",
+      "minute": 35,
       "homeScore": 0,
       "awayScore": 0,
       "actualScorers": [],
@@ -4040,8 +4040,8 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T20:10:37Z",
-      "minute": 25,
+      "updatedAt": "2026-11-28T20:20:37Z",
+      "minute": 35,
       "homeScore": 1,
       "awayScore": 1,
       "actualScorers": [
@@ -4061,13 +4061,15 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T20:10:37Z",
-      "minute": 24,
-      "homeScore": 0,
+      "updatedAt": "2026-11-28T20:20:37Z",
+      "minute": 34,
+      "homeScore": 1,
       "awayScore": 0,
-      "actualScorers": [],
+      "actualScorers": [
+        "S. Mayulu"
+      ],
       "scorersVerified": true,
-      "goalIncidents": 0
+      "goalIncidents": 1
     },
     {
       "eventId": 210537,
@@ -4079,7 +4081,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:10:37Z"
+      "updatedAt": "2026-11-28T20:20:37Z"
     },
     {
       "eventId": 210544,
@@ -4091,7 +4093,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:10:37Z"
+      "updatedAt": "2026-11-28T20:20:37Z"
     },
     {
       "eventId": 210541,
@@ -4103,7 +4105,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:10:37Z"
+      "updatedAt": "2026-11-28T20:20:37Z"
     }
   ]
 }
