@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T17:40:34Z",
+  "generatedAt": "2026-11-28T17:50:31Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T17:40:34Z",
+      "updatedAt": "2026-11-28T17:50:31Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,16 +3981,16 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T17:40:34Z",
-      "minute": 63,
+      "updatedAt": "2026-11-28T17:50:31Z",
+      "minute": 73,
       "homeScore": 2,
-      "awayScore": 2,
+      "awayScore": 3,
       "actualScorers": [
-        "A. E. Ouazzani",
-        "A.Sima"
+        "A.Sima",
+        "A. E. Ouazzani"
       ],
-      "scorersVerified": false,
-      "goalIncidents": 3
+      "scorersVerified": true,
+      "goalIncidents": 5
     },
     {
       "eventId": 210538,
@@ -4002,7 +4002,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T17:40:34Z"
+      "updatedAt": "2026-11-28T17:50:31Z"
     },
     {
       "eventId": 210539,
@@ -4014,7 +4014,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T17:40:34Z"
+      "updatedAt": "2026-11-28T17:50:31Z"
     },
     {
       "eventId": 210540,
@@ -4026,7 +4026,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T17:40:34Z"
+      "updatedAt": "2026-11-28T17:50:31Z"
     },
     {
       "eventId": 210542,
@@ -4038,7 +4038,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T17:40:34Z"
+      "updatedAt": "2026-11-28T17:50:31Z"
     },
     {
       "eventId": 210537,
@@ -4050,7 +4050,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T17:40:34Z"
+      "updatedAt": "2026-11-28T17:50:31Z"
     },
     {
       "eventId": 210544,
@@ -4062,7 +4062,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T17:40:34Z"
+      "updatedAt": "2026-11-28T17:50:31Z"
     },
     {
       "eventId": 210541,
@@ -4074,7 +4074,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T17:40:34Z"
+      "updatedAt": "2026-11-28T17:50:31Z"
     }
   ]
 }
