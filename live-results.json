@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T21:23:58Z",
+  "generatedAt": "2026-11-28T21:30:35Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:23:58Z",
+      "updatedAt": "2026-11-28T21:30:35Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:23:58Z",
+      "updatedAt": "2026-11-28T21:30:35Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -4002,10 +4002,10 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:23:58Z",
+      "updatedAt": "2026-11-28T21:30:35Z",
       "homeScore": 0,
       "awayScore": 2,
-      "minute": 71,
+      "minute": 78,
       "actualScorers": [
         "C. Harder"
       ],
@@ -4022,8 +4022,8 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:23:58Z",
-      "minute": 80,
+      "updatedAt": "2026-11-28T21:30:35Z",
+      "minute": 86,
       "homeScore": 1,
       "awayScore": 1,
       "actualScorers": [
@@ -4043,8 +4043,8 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:23:58Z",
-      "minute": 80,
+      "updatedAt": "2026-11-28T21:30:35Z",
+      "minute": 87,
       "homeScore": 4,
       "awayScore": 1,
       "actualScorers": [
@@ -4065,8 +4065,8 @@
       "live": true,
       "completed": false,
       "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:23:58Z",
-      "minute": 80,
+      "updatedAt": "2026-11-28T21:30:35Z",
+      "minute": 87,
       "homeScore": 2,
       "awayScore": 0,
       "actualScorers": [
@@ -4085,7 +4085,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:23:58Z"
+      "updatedAt": "2026-11-28T21:30:35Z"
     },
     {
       "eventId": 210544,
@@ -4097,7 +4097,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:23:58Z"
+      "updatedAt": "2026-11-28T21:30:35Z"
     },
     {
       "eventId": 210541,
@@ -4109,7 +4109,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:23:58Z"
+      "updatedAt": "2026-11-28T21:30:35Z"
     }
   ]
 }
