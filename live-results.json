@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T19:30:33Z",
+  "generatedAt": "2026-11-28T19:40:37Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T19:30:33Z",
+      "updatedAt": "2026-11-28T19:40:37Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T19:30:33Z",
+      "updatedAt": "2026-11-28T19:40:37Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -3997,48 +3997,48 @@
       "leagueId": 6,
       "home": "Le Havre",
       "away": "RC Strasbourg",
-      "kickoff": "2026-11-28T19:45:00+00:00",
+      "kickoff": "2026-11-28T19:45:00Z",
       "status": "notstarted",
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:30:33Z"
+      "updatedAt": "2026-11-28T19:40:37Z"
     },
     {
       "eventId": 210539,
       "leagueId": 6,
       "home": "Le Mans",
       "away": "LOSC Lille",
-      "kickoff": "2026-11-28T19:45:00+00:00",
+      "kickoff": "2026-11-28T19:45:00Z",
       "status": "notstarted",
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:30:33Z"
+      "updatedAt": "2026-11-28T19:40:37Z"
     },
     {
       "eventId": 210540,
       "leagueId": 6,
       "home": "OGC Nice",
       "away": "Troyes",
-      "kickoff": "2026-11-28T19:45:00+00:00",
+      "kickoff": "2026-11-28T19:45:00Z",
       "status": "notstarted",
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:30:33Z"
+      "updatedAt": "2026-11-28T19:40:37Z"
     },
     {
       "eventId": 210542,
       "leagueId": 6,
       "home": "Paris Saint-Germain",
       "away": "Lorient",
-      "kickoff": "2026-11-28T19:45:00+00:00",
+      "kickoff": "2026-11-28T19:45:00Z",
       "status": "notstarted",
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:30:33Z"
+      "updatedAt": "2026-11-28T19:40:37Z"
     },
     {
       "eventId": 210537,
@@ -4050,7 +4050,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:30:33Z"
+      "updatedAt": "2026-11-28T19:40:37Z"
     },
     {
       "eventId": 210544,
@@ -4062,7 +4062,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:30:33Z"
+      "updatedAt": "2026-11-28T19:40:37Z"
     },
     {
       "eventId": 210541,
@@ -4074,7 +4074,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T19:30:33Z"
+      "updatedAt": "2026-11-28T19:40:37Z"
     }
   ]
 }
