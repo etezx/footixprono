@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T16:40:33Z",
+  "generatedAt": "2026-11-28T16:50:32Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T16:40:33Z",
+      "updatedAt": "2026-11-28T16:50:32Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,8 +3981,8 @@
       "live": true,
       "completed": false,
       "period": "1st_half",
-      "updatedAt": "2026-11-28T16:40:33Z",
-      "minute": 23,
+      "updatedAt": "2026-11-28T16:50:32Z",
+      "minute": 34,
       "homeScore": 1,
       "awayScore": 0,
       "actualScorers": [
@@ -4001,7 +4001,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T16:40:33Z"
+      "updatedAt": "2026-11-28T16:50:32Z"
     },
     {
       "eventId": 210539,
@@ -4013,7 +4013,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T16:40:33Z"
+      "updatedAt": "2026-11-28T16:50:32Z"
     },
     {
       "eventId": 210540,
@@ -4025,7 +4025,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T16:40:33Z"
+      "updatedAt": "2026-11-28T16:50:32Z"
     },
     {
       "eventId": 210542,
@@ -4037,7 +4037,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T16:40:33Z"
+      "updatedAt": "2026-11-28T16:50:32Z"
     },
     {
       "eventId": 210537,
@@ -4049,7 +4049,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T16:40:33Z"
+      "updatedAt": "2026-11-28T16:50:32Z"
     },
     {
       "eventId": 210544,
@@ -4061,7 +4061,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T16:40:33Z"
+      "updatedAt": "2026-11-28T16:50:32Z"
     },
     {
       "eventId": 210541,
@@ -4073,7 +4073,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T16:40:33Z"
+      "updatedAt": "2026-11-28T16:50:32Z"
     }
   ]
 }
