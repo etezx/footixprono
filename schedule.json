@@ -2276,7 +2276,7 @@
           "eventId": 210536,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T20:40:35Z",
+          "lastLiveUpdate": "2026-11-28T20:50:32Z",
           "period": "FT",
           "homeScore": 2,
           "awayScore": 5,
@@ -2299,7 +2299,7 @@
           "eventId": 210537,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T20:40:35Z"
+          "lastLiveUpdate": "2026-11-28T20:50:32Z"
         }
       ],
       [
@@ -2314,7 +2314,7 @@
           "eventId": 210543,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T20:40:35Z",
+          "lastLiveUpdate": "2026-11-28T20:50:32Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 0,
@@ -2336,11 +2336,11 @@
           "eventId": 210538,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T20:40:35Z",
+          "lastLiveUpdate": "2026-11-28T20:50:32Z",
           "homeScore": 0,
           "awayScore": 1,
-          "minute": 51,
-          "period": "1st_half",
+          "minute": 45,
+          "period": "halftime",
           "actualScorers": [
             "C. Harder"
           ],
@@ -2370,7 +2370,7 @@
           "eventId": 210541,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T20:40:35Z"
+          "lastLiveUpdate": "2026-11-28T20:50:32Z"
         }
       ],
       [
@@ -2385,9 +2385,9 @@
           "eventId": 210540,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T20:40:35Z",
-          "minute": 45,
-          "period": "halftime",
+          "lastLiveUpdate": "2026-11-28T20:50:32Z",
+          "minute": 47,
+          "period": "2nd_half",
           "homeScore": 2,
           "awayScore": 1,
           "actualScorers": [
@@ -2410,9 +2410,9 @@
           "eventId": 210542,
           "status": "live",
           "live": true,
-          "lastLiveUpdate": "2026-11-28T20:40:35Z",
-          "minute": 45,
-          "period": "halftime",
+          "lastLiveUpdate": "2026-11-28T20:50:32Z",
+          "minute": 47,
+          "period": "2nd_half",
           "homeScore": 1,
           "awayScore": 0,
           "actualScorers": [
@@ -2430,7 +2430,7 @@
           "status": "notstarted",
           "live": false,
           "completed": false,
-          "lastLiveUpdate": "2026-11-28T20:40:35Z"
+          "lastLiveUpdate": "2026-11-28T20:50:32Z"
         }
       ]
     ]

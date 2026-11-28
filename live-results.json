@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T20:40:35Z",
+  "generatedAt": "2026-11-28T20:50:32Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T20:40:35Z",
+      "updatedAt": "2026-11-28T20:50:32Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T20:40:35Z",
+      "updatedAt": "2026-11-28T20:50:32Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -4001,11 +4001,11 @@
       "status": "live",
       "live": true,
       "completed": false,
-      "period": "1st_half",
-      "updatedAt": "2026-11-28T20:40:35Z",
+      "period": "halftime",
+      "updatedAt": "2026-11-28T20:50:32Z",
       "homeScore": 0,
       "awayScore": 1,
-      "minute": 51,
+      "minute": 45,
       "actualScorers": [
         "C. Harder"
       ],
@@ -4021,9 +4021,9 @@
       "status": "live",
       "live": true,
       "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-11-28T20:40:35Z",
-      "minute": 45,
+      "period": "2nd_half",
+      "updatedAt": "2026-11-28T20:50:32Z",
+      "minute": 47,
       "homeScore": 1,
       "awayScore": 0,
       "actualScorers": [
@@ -4041,9 +4041,9 @@
       "status": "live",
       "live": true,
       "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-11-28T20:40:35Z",
-      "minute": 45,
+      "period": "2nd_half",
+      "updatedAt": "2026-11-28T20:50:32Z",
+      "minute": 47,
       "homeScore": 2,
       "awayScore": 1,
       "actualScorers": [
@@ -4063,9 +4063,9 @@
       "status": "live",
       "live": true,
       "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-11-28T20:40:35Z",
-      "minute": 45,
+      "period": "2nd_half",
+      "updatedAt": "2026-11-28T20:50:32Z",
+      "minute": 47,
       "homeScore": 1,
       "awayScore": 0,
       "actualScorers": [
@@ -4084,7 +4084,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:40:35Z"
+      "updatedAt": "2026-11-28T20:50:32Z"
     },
     {
       "eventId": 210544,
@@ -4096,7 +4096,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:40:35Z"
+      "updatedAt": "2026-11-28T20:50:32Z"
     },
     {
       "eventId": 210541,
@@ -4108,7 +4108,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T20:40:35Z"
+      "updatedAt": "2026-11-28T20:50:32Z"
     }
   ]
 }
