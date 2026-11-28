@@ -1718,5 +1718,15 @@
     "id": "34250711",
     "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/r6r5kn1765913979.png",
     "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/kmmoy31765835849.jpg"
+  },
+  "icossier": {
+    "id": "34302725",
+    "cutout": null,
+    "thumb": null
+  },
+  "nobaretin": {
+    "id": "34296693",
+    "cutout": null,
+    "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/8r35lr1791639257.jpg"
   }
 }
