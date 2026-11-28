@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T21:40:32Z",
+  "generatedAt": "2026-11-28T21:50:34Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:40:32Z",
+      "updatedAt": "2026-11-28T21:50:34Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:40:32Z",
+      "updatedAt": "2026-11-28T21:50:34Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -3993,25 +3993,48 @@
       "goalIncidents": 7
     },
     {
+      "eventId": 210542,
+      "leagueId": 6,
+      "home": "Paris Saint-Germain",
+      "away": "Lorient",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-11-28T21:50:34Z",
+      "minute": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "actualScorers": [
+        "O. Dembélé",
+        "S. Mayulu"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
+    },
+    {
       "eventId": 210538,
       "leagueId": 6,
       "home": "Le Havre",
       "away": "RC Strasbourg",
       "kickoff": "2026-11-28T19:45:00Z",
-      "status": "live",
-      "live": true,
-      "completed": false,
-      "period": "2nd_half",
-      "updatedAt": "2026-11-28T21:40:32Z",
-      "homeScore": 0,
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-11-28T21:50:34Z",
+      "homeScore": 1,
       "awayScore": 3,
-      "minute": 88,
+      "minute": null,
       "actualScorers": [
+        "S. Nakamura",
+        "S. E. Mourabet",
         "S. Nanasi",
         "C. Harder"
       ],
-      "scorersVerified": false,
-      "goalIncidents": 2
+      "scorersVerified": true,
+      "goalIncidents": 4
     },
     {
       "eventId": 210539,
@@ -4023,7 +4046,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:40:32Z",
+      "updatedAt": "2026-11-28T21:50:34Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 1,
@@ -4045,7 +4068,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:40:32Z",
+      "updatedAt": "2026-11-28T21:50:34Z",
       "minute": null,
       "homeScore": 4,
       "awayScore": 1,
@@ -4058,27 +4081,6 @@
       "goalIncidents": 5
     },
     {
-      "eventId": 210542,
-      "leagueId": 6,
-      "home": "Paris Saint-Germain",
-      "away": "Lorient",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "finished",
-      "live": false,
-      "completed": true,
-      "period": "FT",
-      "updatedAt": "2026-11-28T21:40:32Z",
-      "minute": null,
-      "homeScore": 2,
-      "awayScore": 0,
-      "actualScorers": [
-        "O. Dembélé",
-        "S. Mayulu"
-      ],
-      "scorersVerified": true,
-      "goalIncidents": 2
-    },
-    {
       "eventId": 210537,
       "leagueId": 6,
       "home": "AJ Auxerre",
@@ -4088,7 +4090,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:40:32Z"
+      "updatedAt": "2026-11-28T21:50:34Z"
     },
     {
       "eventId": 210544,
@@ -4100,7 +4102,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:40:32Z"
+      "updatedAt": "2026-11-28T21:50:34Z"
     },
     {
       "eventId": 210541,
@@ -4112,7 +4114,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:40:32Z"
+      "updatedAt": "2026-11-28T21:50:34Z"
     }
   ]
 }

@@ -24,13 +24,13 @@
         {
           "position": 1,
           "club": "Paris Saint-Germain",
-          "p": 11,
-          "w": 8,
+          "p": 12,
+          "w": 9,
           "d": 2,
           "l": 1,
-          "gf": 25,
+          "gf": 27,
           "ga": 12,
-          "pts": 26,
+          "pts": 29,
           "group": "",
           "zone": {
             "key": "cl",
@@ -75,12 +75,12 @@
         {
           "position": 4,
           "club": "LOSC Lille",
-          "p": 11,
+          "p": 12,
           "w": 6,
           "d": 3,
-          "l": 2,
-          "gf": 14,
-          "ga": 8,
+          "l": 3,
+          "gf": 15,
+          "ga": 10,
           "pts": 21,
           "group": "",
           "zone": {
@@ -108,14 +108,14 @@
         },
         {
           "position": 6,
-          "club": "Olympique de Marseille",
-          "p": 11,
+          "club": "OGC Nice",
+          "p": 12,
           "w": 6,
-          "d": 0,
-          "l": 5,
-          "gf": 24,
-          "ga": 17,
-          "pts": 18,
+          "d": 2,
+          "l": 4,
+          "gf": 21,
+          "ga": 16,
+          "pts": 20,
           "group": "",
           "zone": {
             "key": "uecl",
@@ -125,6 +125,19 @@
         },
         {
           "position": 7,
+          "club": "Olympique de Marseille",
+          "p": 11,
+          "w": 6,
+          "d": 0,
+          "l": 5,
+          "gf": 24,
+          "ga": 17,
+          "pts": 18,
+          "group": "",
+          "zone": null
+        },
+        {
+          "position": 8,
           "club": "RC Lens",
           "p": 12,
           "w": 5,
@@ -132,19 +145,6 @@
           "l": 5,
           "gf": 23,
           "ga": 18,
-          "pts": 17,
-          "group": "",
-          "zone": null
-        },
-        {
-          "position": 8,
-          "club": "OGC Nice",
-          "p": 11,
-          "w": 5,
-          "d": 2,
-          "l": 4,
-          "gf": 17,
-          "ga": 15,
           "pts": 17,
           "group": "",
           "zone": null
@@ -178,12 +178,12 @@
         {
           "position": 11,
           "club": "Lorient",
-          "p": 11,
+          "p": 12,
           "w": 4,
           "d": 4,
-          "l": 3,
+          "l": 4,
           "gf": 10,
-          "ga": 9,
+          "ga": 11,
           "pts": 16,
           "group": "",
           "zone": null
@@ -204,31 +204,18 @@
         {
           "position": 13,
           "club": "Le Mans",
-          "p": 11,
-          "w": 2,
+          "p": 12,
+          "w": 3,
           "d": 5,
           "l": 4,
-          "gf": 15,
-          "ga": 21,
-          "pts": 11,
+          "gf": 17,
+          "ga": 22,
+          "pts": 14,
           "group": "",
           "zone": null
         },
         {
           "position": 14,
-          "club": "Troyes",
-          "p": 11,
-          "w": 3,
-          "d": 2,
-          "l": 6,
-          "gf": 10,
-          "ga": 18,
-          "pts": 11,
-          "group": "",
-          "zone": null
-        },
-        {
-          "position": 15,
           "club": "AJ Auxerre",
           "p": 11,
           "w": 3,
@@ -236,6 +223,19 @@
           "l": 6,
           "gf": 14,
           "ga": 25,
+          "pts": 11,
+          "group": "",
+          "zone": null
+        },
+        {
+          "position": 15,
+          "club": "Troyes",
+          "p": 12,
+          "w": 3,
+          "d": 2,
+          "l": 7,
+          "gf": 11,
+          "ga": 22,
           "pts": 11,
           "group": "",
           "zone": null
@@ -913,6 +913,6 @@
       ]
     }
   },
-  "generatedAt": "2026-11-28T21:40:32Z",
+  "generatedAt": "2026-11-28T21:50:34Z",
   "source": "BSD"
 }

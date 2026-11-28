@@ -2276,7 +2276,7 @@
           "eventId": 210536,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:40:32Z",
+          "lastLiveUpdate": "2026-11-28T21:50:34Z",
           "period": "FT",
           "homeScore": 2,
           "awayScore": 5,
@@ -2299,7 +2299,7 @@
           "eventId": 210537,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:40:32Z"
+          "lastLiveUpdate": "2026-11-28T21:50:34Z"
         }
       ],
       [
@@ -2314,7 +2314,7 @@
           "eventId": 210543,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:40:32Z",
+          "lastLiveUpdate": "2026-11-28T21:50:34Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 0,
@@ -2332,20 +2332,21 @@
           "time": "20:45",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210538,
-          "status": "live",
-          "live": true,
-          "lastLiveUpdate": "2026-11-28T21:40:32Z",
-          "homeScore": 0,
+          "status": "finished",
+          "live": false,
+          "lastLiveUpdate": "2026-11-28T21:50:34Z",
+          "homeScore": 1,
           "awayScore": 3,
-          "minute": 88,
-          "period": "2nd_half",
+          "period": "FT",
           "actualScorers": [
+            "S. Nakamura",
+            "S. E. Mourabet",
             "S. Nanasi",
             "C. Harder"
           ],
-          "scorersVerified": false
+          "scorersVerified": true
         }
       ],
       [
@@ -2371,7 +2372,7 @@
           "eventId": 210541,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:40:32Z"
+          "lastLiveUpdate": "2026-11-28T21:50:34Z"
         }
       ],
       [
@@ -2386,7 +2387,7 @@
           "eventId": 210540,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:40:32Z",
+          "lastLiveUpdate": "2026-11-28T21:50:34Z",
           "period": "FT",
           "homeScore": 4,
           "awayScore": 1,
@@ -2410,7 +2411,7 @@
           "eventId": 210542,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:40:32Z",
+          "lastLiveUpdate": "2026-11-28T21:50:34Z",
           "period": "FT",
           "homeScore": 2,
           "awayScore": 0,
@@ -2430,7 +2431,7 @@
           "status": "notstarted",
           "live": false,
           "completed": false,
-          "lastLiveUpdate": "2026-11-28T21:40:32Z"
+          "lastLiveUpdate": "2026-11-28T21:50:34Z"
         }
       ]
     ]
