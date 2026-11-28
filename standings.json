@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T10:25:57.774502+00:00",
+  "updated_at": "2026-11-28T18:56:47.001217+00:00",
   "source": "ESPN public soccer feed",
   "teams": [
     {
@@ -75,6 +75,18 @@
       "last5": []
     },
     {
+      "club": "Lens",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "p": 12,
+      "w": 5,
+      "d": 2,
+      "l": 5,
+      "gf": 23,
+      "ga": 18,
+      "pts": 17,
+      "last5": []
+    },
+    {
       "club": "Nice",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "p": 11,
@@ -120,18 +132,6 @@
       "gf": 10,
       "ga": 9,
       "pts": 16,
-      "last5": []
-    },
-    {
-      "club": "Lens",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-      "p": 11,
-      "w": 4,
-      "d": 2,
-      "l": 5,
-      "gf": 18,
-      "ga": 16,
-      "pts": 14,
       "last5": []
     },
     {
@@ -197,12 +197,12 @@
     {
       "club": "Angers",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-      "p": 11,
+      "p": 12,
       "w": 2,
       "d": 2,
-      "l": 7,
-      "gf": 9,
-      "ga": 23,
+      "l": 8,
+      "gf": 11,
+      "ga": 28,
       "pts": 8,
       "last5": []
     },
