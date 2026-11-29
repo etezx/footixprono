@@ -2276,7 +2276,7 @@
           "eventId": 210536,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:50:34Z",
+          "lastLiveUpdate": "2026-11-29T19:06:07Z",
           "period": "FT",
           "homeScore": 2,
           "awayScore": 5,
@@ -2295,11 +2295,19 @@
           "time": "15:00",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210537,
-          "status": "notstarted",
+          "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:50:34Z"
+          "lastLiveUpdate": "2026-11-29T19:06:07Z",
+          "period": "FT",
+          "homeScore": 0,
+          "awayScore": 2,
+          "actualScorers": [
+            "I. Paixão",
+            "A. Gouiri"
+          ],
+          "scorersVerified": true
         }
       ],
       [
@@ -2314,7 +2322,7 @@
           "eventId": 210543,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:50:34Z",
+          "lastLiveUpdate": "2026-11-29T19:06:07Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 0,
@@ -2336,7 +2344,7 @@
           "eventId": 210538,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:50:34Z",
+          "lastLiveUpdate": "2026-11-29T19:06:07Z",
           "homeScore": 1,
           "awayScore": 3,
           "period": "FT",
@@ -2372,7 +2380,7 @@
           "eventId": 210541,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:50:34Z"
+          "lastLiveUpdate": "2026-11-29T19:06:07Z"
         }
       ],
       [
@@ -2387,7 +2395,7 @@
           "eventId": 210540,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:50:34Z",
+          "lastLiveUpdate": "2026-11-29T19:06:07Z",
           "period": "FT",
           "homeScore": 4,
           "awayScore": 1,
@@ -2411,7 +2419,7 @@
           "eventId": 210542,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-11-28T21:50:34Z",
+          "lastLiveUpdate": "2026-11-29T19:06:07Z",
           "period": "FT",
           "homeScore": 2,
           "awayScore": 0,
@@ -2428,10 +2436,20 @@
         {
           "source": "bsd",
           "eventId": 210544,
-          "status": "notstarted",
+          "status": "finished",
           "live": false,
-          "completed": false,
-          "lastLiveUpdate": "2026-11-28T21:50:34Z"
+          "completed": true,
+          "lastLiveUpdate": "2026-11-29T19:06:07Z",
+          "period": "FT",
+          "homeScore": 3,
+          "awayScore": 2,
+          "actualScorers": [
+            "E. Lepaul",
+            "T. Jørgensen",
+            "C. Tengstedt",
+            "S. Oppong"
+          ],
+          "scorersVerified": true
         }
       ]
     ]

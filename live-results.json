@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-28T21:50:34Z",
+  "generatedAt": "2026-11-29T19:06:07Z",
   "events": [
     {
       "eventId": 210448,
@@ -3961,7 +3961,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:50:34Z",
+      "updatedAt": "2026-11-29T19:06:07Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 0,
@@ -3981,7 +3981,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:50:34Z",
+      "updatedAt": "2026-11-29T19:06:07Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 5,
@@ -3993,37 +3993,16 @@
       "goalIncidents": 7
     },
     {
-      "eventId": 210542,
+      "eventId": 210538,
       "leagueId": 6,
-      "home": "Paris Saint-Germain",
-      "away": "Lorient",
+      "home": "Le Havre",
+      "away": "RC Strasbourg",
       "kickoff": "2026-11-28T19:45:00+00:00",
       "status": "finished",
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:50:34Z",
-      "minute": null,
-      "homeScore": 2,
-      "awayScore": 0,
-      "actualScorers": [
-        "O. Dembélé",
-        "S. Mayulu"
-      ],
-      "scorersVerified": true,
-      "goalIncidents": 2
-    },
-    {
-      "eventId": 210538,
-      "leagueId": 6,
-      "home": "Le Havre",
-      "away": "RC Strasbourg",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "finished",
-      "live": false,
-      "completed": true,
-      "period": "FT",
-      "updatedAt": "2026-11-28T21:50:34Z",
+      "updatedAt": "2026-11-29T19:06:07Z",
       "homeScore": 1,
       "awayScore": 3,
       "minute": null,
@@ -4041,12 +4020,12 @@
       "leagueId": 6,
       "home": "Le Mans",
       "away": "LOSC Lille",
-      "kickoff": "2026-11-28T19:45:00Z",
+      "kickoff": "2026-11-28T19:45:00+00:00",
       "status": "finished",
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:50:34Z",
+      "updatedAt": "2026-11-29T19:06:07Z",
       "minute": null,
       "homeScore": 2,
       "awayScore": 1,
@@ -4063,12 +4042,12 @@
       "leagueId": 6,
       "home": "OGC Nice",
       "away": "Troyes",
-      "kickoff": "2026-11-28T19:45:00Z",
+      "kickoff": "2026-11-28T19:45:00+00:00",
       "status": "finished",
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-11-28T21:50:34Z",
+      "updatedAt": "2026-11-29T19:06:07Z",
       "minute": null,
       "homeScore": 4,
       "awayScore": 1,
@@ -4081,16 +4060,46 @@
       "goalIncidents": 5
     },
     {
+      "eventId": 210542,
+      "leagueId": 6,
+      "home": "Paris Saint-Germain",
+      "away": "Lorient",
+      "kickoff": "2026-11-28T19:45:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-11-29T19:06:07Z",
+      "minute": null,
+      "homeScore": 2,
+      "awayScore": 0,
+      "actualScorers": [
+        "O. Dembélé",
+        "S. Mayulu"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
+    },
+    {
       "eventId": 210537,
       "leagueId": 6,
       "home": "AJ Auxerre",
       "away": "Olympique de Marseille",
       "kickoff": "2026-11-29T14:00:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "live": false,
-      "completed": false,
-      "period": "",
-      "updatedAt": "2026-11-28T21:50:34Z"
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-11-29T19:06:07Z",
+      "minute": null,
+      "homeScore": 0,
+      "awayScore": 2,
+      "actualScorers": [
+        "I. Paixão",
+        "A. Gouiri"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
     },
     {
       "eventId": 210544,
@@ -4098,11 +4107,22 @@
       "home": "Toulouse",
       "away": "Stade Rennais",
       "kickoff": "2026-11-29T16:15:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "live": false,
-      "completed": false,
-      "period": "",
-      "updatedAt": "2026-11-28T21:50:34Z"
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-11-29T19:06:07Z",
+      "minute": null,
+      "homeScore": 3,
+      "awayScore": 2,
+      "actualScorers": [
+        "E. Lepaul",
+        "T. Jørgensen",
+        "C. Tengstedt",
+        "S. Oppong"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 5
     },
     {
       "eventId": 210541,
@@ -4114,7 +4134,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-11-28T21:50:34Z"
+      "updatedAt": "2026-11-29T19:06:07Z"
     }
   ]
 }
