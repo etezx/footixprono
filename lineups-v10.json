@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:24:53Z",
+  "generated_at": "2026-11-29T16:57:37Z",
   "competition": "Ligue 1",
   "season": "2026-2027",
   "source": "Big Balls + TheSportsDB",
@@ -25451,6 +25451,448 @@
             "source_name": "N. Mbamba",
             "number": 72,
             "position": "M",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          }
+        ]
+      },
+      "stats": []
+    },
+    "12|||ajauxerre|||olympiquedemarseille": {
+      "day": 12,
+      "date": "2026-11-29",
+      "home_name": "AJ AUXERRE",
+      "away_name": "OLYMPIQUE DE MARSEILLE",
+      "bigballs_match_id": "70312bf4-f592-420e-94ea-cc4166387e17",
+      "thesportsdb_event_id": null,
+      "official": true,
+      "home": {
+        "formation": "3-4-2-1",
+        "players": [
+          {
+            "bigballs_player_id": "66ad451b-53ae-4a28-9eea-b11a603b211b",
+            "name": "P. Nardi",
+            "source_name": "P. Nardi",
+            "number": 1,
+            "position": "G",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": "34161763"
+          },
+          {
+            "bigballs_player_id": "e9bc8b47-8322-4022-9915-c370ed0b4b74",
+            "name": "A. Tuanzebe",
+            "source_name": "A. Tuanzebe",
+            "number": 4,
+            "position": "D",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/4u651u1765971647.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/4u651u1765971647.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/2bnmdq1772370161.jpg",
+            "thesportsdb_player_id": "34160942"
+          },
+          {
+            "bigballs_player_id": "bb95a7cb-0aa5-423f-bd00-83024240e2be",
+            "name": "K. Danois",
+            "source_name": "K. Danois",
+            "number": 5,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/ekouta1765920374.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/ekouta1765920374.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/85z4il1765915805.jpg",
+            "thesportsdb_player_id": "34248758"
+          },
+          {
+            "bigballs_player_id": "6c6f7d94-4152-4c3e-9a17-e2361410f02d",
+            "name": "N. Ahamada",
+            "source_name": "N. Ahamada",
+            "number": 8,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/vbcufg1766828153.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/vbcufg1766828153.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/k8ei621772140350.jpg",
+            "thesportsdb_player_id": "34177275"
+          },
+          {
+            "bigballs_player_id": null,
+            "name": "C. Archer",
+            "source_name": "C. Archer",
+            "number": 9,
+            "position": "F",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/y63r191761565164.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/y63r191761565164.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/b6dqlk1507728827.jpg",
+            "thesportsdb_player_id": "34146192"
+          },
+          {
+            "bigballs_player_id": "0630e955-93e9-404e-9c6e-cda1adb45099",
+            "name": "T. Siwe",
+            "source_name": "T. Siwe",
+            "number": 13,
+            "position": "D",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/2r1jc41756020748.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/2r1jc41756020748.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/u6u1q31756020784.jpg",
+            "thesportsdb_player_id": "34179445"
+          },
+          {
+            "bigballs_player_id": null,
+            "name": "P. Ekwah",
+            "source_name": "P. Ekwah",
+            "number": 17,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/39fric1727952405.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/39fric1727952405.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/w4ki0m1695925683.jpg",
+            "thesportsdb_player_id": "34215703"
+          },
+          {
+            "bigballs_player_id": "0a542ea4-7360-4531-9ebd-3b567b4401a8",
+            "name": "S. Diomandé",
+            "source_name": "S. Diomandé",
+            "number": 20,
+            "position": "D",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/uvwsxu1424733776.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/uvwsxu1424733776.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/sweq311549733768.jpg",
+            "thesportsdb_player_id": "34152472"
+          },
+          {
+            "bigballs_player_id": "df1fa5ac-f268-4398-ba92-763f53847f06",
+            "name": "R. Faivre",
+            "source_name": "R. Faivre",
+            "number": 21,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/5ifaw31757018972.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/5ifaw31757018972.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/b2j71v1607793474.jpg",
+            "thesportsdb_player_id": "34173385"
+          },
+          {
+            "bigballs_player_id": "217d60ac-a593-4f89-bf85-0a8d6383d530",
+            "name": "F. Oppegård",
+            "source_name": "F. Oppegård",
+            "number": 22,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/e3yfnh1765920649.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/e3yfnh1765920649.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/o0jwoz1679497248.jpg",
+            "thesportsdb_player_id": "34197249"
+          },
+          {
+            "bigballs_player_id": "65138b67-1cf7-47cf-b0a8-6e567d1c9b41",
+            "name": "M. Senaya",
+            "source_name": "M. Senaya",
+            "number": 29,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/scdnlk1765920733.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/scdnlk1765920733.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/a9wwjo1660839704.jpg",
+            "thesportsdb_player_id": "34200204"
+          }
+        ],
+        "bench": [
+          {
+            "bigballs_player_id": "0729db85-bfbf-40b7-a9a6-b9db3f8312c9",
+            "name": "R. Labeau Lascary",
+            "source_name": "R. Labeau Lascary",
+            "number": 3,
+            "position": "F",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "67436694-8b2b-4b7e-97a4-8305e4ca2289",
+            "name": "C. Makosso",
+            "source_name": "C. Makosso",
+            "number": 15,
+            "position": "D",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "7e8d6777-5dbf-4293-a83f-b589e2aa8a28",
+            "name": "M. Diop",
+            "source_name": "M. Diop",
+            "number": 23,
+            "position": "G",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": null,
+            "name": "R. Mandengue",
+            "source_name": "R. Mandengue",
+            "number": 32,
+            "position": "D",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": null,
+            "name": "L. Dioubate",
+            "source_name": "L. Dioubate",
+            "number": 34,
+            "position": "M",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "43c2ba45-c524-42d2-8cbf-891cab8e3533",
+            "name": "A. Piedfort",
+            "source_name": "A. Piedfort",
+            "number": 46,
+            "position": "M",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "c1a5d4a8-d47d-42d1-8ace-64cae866a550",
+            "name": "Aristide Zossou",
+            "source_name": "Aristide Zossou",
+            "number": 77,
+            "position": "M",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "b07bd6ff-0af7-4367-acd4-c31046c531f1",
+            "name": "C. Akpa",
+            "source_name": "C. Akpa",
+            "number": 92,
+            "position": "D",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          }
+        ]
+      },
+      "away": {
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "bigballs_player_id": "4abc655a-7e35-44e8-aa46-9a0bcb2b561a",
+            "name": "J. de Lange",
+            "source_name": "J. de Lange",
+            "number": 1,
+            "position": "G",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/n1kkw41767097667.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/n1kkw41767097667.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/67ecsl1717949518.jpg",
+            "thesportsdb_player_id": "34153520"
+          },
+          {
+            "bigballs_player_id": "cd7e1d54-04ce-42a3-baa2-b64940b8cb28",
+            "name": "C. Egan-Riley",
+            "source_name": "C. Egan-Riley",
+            "number": 4,
+            "position": "D",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/k47qnr1766153107.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/k47qnr1766153107.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/axdi7g1658260779.jpg",
+            "thesportsdb_player_id": "34196747"
+          },
+          {
+            "bigballs_player_id": "6547fa7e-984d-4226-ac39-04d2d24576e0",
+            "name": "T. Nnadi",
+            "source_name": "T. Nnadi",
+            "number": 6,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/6q0bl81774717870.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/6q0bl81774717870.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/oficpj1602671923.jpg",
+            "thesportsdb_player_id": "34172718"
+          },
+          {
+            "bigballs_player_id": "bfa33d6a-5282-45f0-bb09-ba7625a1f9fe",
+            "name": "H. Abdelli",
+            "source_name": "H. Abdelli",
+            "number": 8,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/yaf2kv1765913883.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/yaf2kv1765913883.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/jukdzi1678358408.jpg",
+            "thesportsdb_player_id": "34174949"
+          },
+          {
+            "bigballs_player_id": "d1030916-b603-4218-b837-16d734c8c716",
+            "name": "A. Gouiri",
+            "source_name": "A. Gouiri",
+            "number": 9,
+            "position": "F",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/74eam91766152411.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/74eam91766152411.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/xl6as41534013643.jpg",
+            "thesportsdb_player_id": "34163672"
+          },
+          {
+            "bigballs_player_id": "6bcbd38a-31b3-416b-86c2-8bfbd297f319",
+            "name": "Igor Paixão",
+            "source_name": "Igor Paixão",
+            "number": 14,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/ub2by81766153450.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/ub2by81766153450.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/6vfpwl1679241239.jpg",
+            "thesportsdb_player_id": "34216743"
+          },
+          {
+            "bigballs_player_id": "7d69d6e2-1052-4b9e-8683-01819de3e8d0",
+            "name": "N. Aguerd",
+            "source_name": "N. Aguerd",
+            "number": 21,
+            "position": "D",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/aqw7ba1766151823.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/aqw7ba1766151823.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/ajcdez1779838792.jpg",
+            "thesportsdb_player_id": "34165631"
+          },
+          {
+            "bigballs_player_id": "5a48ea8e-54e3-4d0b-8120-a06b8db1366f",
+            "name": "T. Weah",
+            "source_name": "T. Weah",
+            "number": 22,
+            "position": "D",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/0pfcow1640301905.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/0pfcow1640301905.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/1wso0o1640301867.jpg",
+            "thesportsdb_player_id": "34161248"
+          },
+          {
+            "bigballs_player_id": "8d52172e-7460-41f6-afcd-addf574b191b",
+            "name": "P. Højbjerg",
+            "source_name": "P. Højbjerg",
+            "number": 23,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/kdktqx1766152430.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/kdktqx1766152430.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/01g3a01509973757.jpg",
+            "thesportsdb_player_id": "34146701"
+          },
+          {
+            "bigballs_player_id": "f5d39329-c7ac-48cf-976d-e5c8870a2a58",
+            "name": "U. Garcia",
+            "source_name": "U. Garcia",
+            "number": 25,
+            "position": "D",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/7b88xv1603316416.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/7b88xv1603316416.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/q20jbn1532078673.jpg",
+            "thesportsdb_player_id": "34146469"
+          },
+          {
+            "bigballs_player_id": "1bbe68af-c681-4c06-990e-9ea27c1cd32a",
+            "name": "A. Harit",
+            "source_name": "A. Harit",
+            "number": 77,
+            "position": "M",
+            "portrait": "https://r2.thesportsdb.com/images/media/player/cutout/tn1y8q1724525279.png",
+            "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/tn1y8q1724525279.png",
+            "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/qesln41724525017.jpg",
+            "thesportsdb_player_id": "34163487"
+          }
+        ],
+        "bench": [
+          {
+            "bigballs_player_id": "e8ed4434-5e72-4b8f-bfb7-b20b0bb1c0ea",
+            "name": "A. Gomes",
+            "source_name": "A. Gomes",
+            "number": 7,
+            "position": "M",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "2f3a8897-b96f-4579-b7ba-0e84fc00afc7",
+            "name": "N. Maupay",
+            "source_name": "N. Maupay",
+            "number": 11,
+            "position": "F",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": null,
+            "name": "B. Meité",
+            "source_name": "B. Meité",
+            "number": 18,
+            "position": "D",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "bbd6f935-994e-4095-b054-99ac228ee89a",
+            "name": "E. Mbondo",
+            "source_name": "E. Mbondo",
+            "number": 46,
+            "position": "D",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "ba182ca9-3c4b-48dc-b47b-a77e177a3084",
+            "name": "K. Abdallah",
+            "source_name": "K. Abdallah",
+            "number": 48,
+            "position": "F",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": null,
+            "name": "K. Bezahaf",
+            "source_name": "K. Bezahaf",
+            "number": 74,
+            "position": "D",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "070f0045-aa30-4962-898b-61a262a10b7d",
+            "name": "U. Lamare El Kadmiri",
+            "source_name": "U. Lamare El Kadmiri",
+            "number": 84,
+            "position": "F",
+            "portrait": null,
+            "cutout": null,
+            "thumb": null,
+            "thesportsdb_player_id": null
+          },
+          {
+            "bigballs_player_id": "b51cc42f-6664-440f-bad4-ecb4c4dd8679",
+            "name": "T. Vermot",
+            "source_name": "T. Vermot",
+            "number": 92,
+            "position": "G",
             "portrait": null,
             "cutout": null,
             "thumb": null,
