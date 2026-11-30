@@ -1728,5 +1728,15 @@
     "id": "34296693",
     "cutout": null,
     "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/8r35lr1791639257.jpg"
+  },
+  "fbalogun": {
+    "id": "34172986",
+    "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/ic7kq51781348516.png",
+    "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/uc8q1x1781348667.jpg"
+  },
+  "cmawissaelebi": {
+    "id": "34203118",
+    "cutout": "https://r2.thesportsdb.com/images/media/player/cutout/znr18c1766238182.png",
+    "thumb": "https://r2.thesportsdb.com/images/media/player/thumb/6z1xme1681644617.jpg"
   }
 }
