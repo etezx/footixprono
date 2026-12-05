@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-04T17:57:14.857873+00:00",
+  "updated_at": "2026-12-05T00:57:11.609198+00:00",
   "source": "ESPN public soccer feed",
   "teams": [
     {
       "club": "Paris Saint-Germain",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-      "p": 12,
-      "w": 9,
+      "p": 13,
+      "w": 10,
       "d": 2,
       "l": 1,
-      "gf": 27,
+      "gf": 29,
       "ga": 12,
-      "pts": 29,
+      "pts": 32,
       "last5": []
     },
     {
@@ -113,12 +113,12 @@
     {
       "club": "Toulouse",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-      "p": 12,
+      "p": 13,
       "w": 4,
       "d": 5,
-      "l": 3,
+      "l": 4,
       "gf": 19,
-      "ga": 17,
+      "ga": 19,
       "pts": 17,
       "last5": []
     },
