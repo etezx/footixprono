@@ -24,13 +24,13 @@
         {
           "position": 1,
           "club": "Paris Saint-Germain",
-          "p": 12,
-          "w": 9,
+          "p": 13,
+          "w": 10,
           "d": 2,
           "l": 1,
-          "gf": 27,
+          "gf": 29,
           "ga": 12,
-          "pts": 29,
+          "pts": 32,
           "group": "",
           "zone": {
             "key": "cl",
@@ -57,6 +57,23 @@
         },
         {
           "position": 3,
+          "club": "LOSC Lille",
+          "p": 13,
+          "w": 6,
+          "d": 4,
+          "l": 3,
+          "gf": 16,
+          "ga": 11,
+          "pts": 22,
+          "group": "",
+          "zone": {
+            "key": "cl",
+            "label": "Champions League",
+            "type": "qualification"
+          }
+        },
+        {
+          "position": 4,
           "club": "Olympique de Marseille",
           "p": 12,
           "w": 7,
@@ -67,13 +84,13 @@
           "pts": 21,
           "group": "",
           "zone": {
-            "key": "cl",
-            "label": "Champions League",
+            "key": "clq",
+            "label": "Champions League Qualification",
             "type": "qualification"
           }
         },
         {
-          "position": 4,
+          "position": 5,
           "club": "Stade Brestois",
           "p": 12,
           "w": 6,
@@ -84,23 +101,6 @@
           "pts": 21,
           "group": "",
           "zone": {
-            "key": "clq",
-            "label": "Champions League Qualification",
-            "type": "qualification"
-          }
-        },
-        {
-          "position": 5,
-          "club": "LOSC Lille",
-          "p": 12,
-          "w": 6,
-          "d": 3,
-          "l": 3,
-          "gf": 15,
-          "ga": 10,
-          "pts": 21,
-          "group": "",
-          "zone": {
             "key": "el",
             "label": "Europa League",
             "type": "qualification"
@@ -108,13 +108,13 @@
         },
         {
           "position": 6,
-          "club": "Olympique Lyonnais",
-          "p": 11,
+          "club": "OGC Nice",
+          "p": 12,
           "w": 6,
           "d": 2,
-          "l": 3,
-          "gf": 16,
-          "ga": 9,
+          "l": 4,
+          "gf": 21,
+          "ga": 16,
           "pts": 20,
           "group": "",
           "zone": {
@@ -125,19 +125,32 @@
         },
         {
           "position": 7,
-          "club": "OGC Nice",
+          "club": "Olympique Lyonnais",
           "p": 12,
           "w": 6,
           "d": 2,
           "l": 4,
-          "gf": 21,
-          "ga": 16,
+          "gf": 17,
+          "ga": 12,
           "pts": 20,
           "group": "",
           "zone": null
         },
         {
           "position": 8,
+          "club": "AS Monaco",
+          "p": 12,
+          "w": 5,
+          "d": 5,
+          "l": 2,
+          "gf": 17,
+          "ga": 13,
+          "pts": 20,
+          "group": "",
+          "zone": null
+        },
+        {
+          "position": 9,
           "club": "RC Lens",
           "p": 12,
           "w": 5,
@@ -150,27 +163,14 @@
           "zone": null
         },
         {
-          "position": 9,
-          "club": "Toulouse",
-          "p": 12,
-          "w": 4,
-          "d": 5,
-          "l": 3,
-          "gf": 19,
-          "ga": 17,
-          "pts": 17,
-          "group": "",
-          "zone": null
-        },
-        {
           "position": 10,
-          "club": "AS Monaco",
-          "p": 11,
+          "club": "Toulouse",
+          "p": 13,
           "w": 4,
           "d": 5,
-          "l": 2,
-          "gf": 14,
-          "ga": 12,
+          "l": 4,
+          "gf": 19,
+          "ga": 19,
           "pts": 17,
           "group": "",
           "zone": null
@@ -229,6 +229,19 @@
         },
         {
           "position": 15,
+          "club": "AJ Auxerre",
+          "p": 13,
+          "w": 3,
+          "d": 3,
+          "l": 7,
+          "gf": 15,
+          "ga": 28,
+          "pts": 12,
+          "group": "",
+          "zone": null
+        },
+        {
+          "position": 16,
           "club": "Troyes",
           "p": 12,
           "w": 3,
@@ -236,19 +249,6 @@
           "l": 7,
           "gf": 11,
           "ga": 22,
-          "pts": 11,
-          "group": "",
-          "zone": null
-        },
-        {
-          "position": 16,
-          "club": "AJ Auxerre",
-          "p": 12,
-          "w": 3,
-          "d": 2,
-          "l": 7,
-          "gf": 14,
-          "ga": 27,
           "pts": 11,
           "group": "",
           "zone": {
@@ -913,6 +913,6 @@
       ]
     }
   },
-  "generatedAt": "2026-11-29T19:06:07Z",
+  "generatedAt": "2026-12-05T21:34:01Z",
   "source": "BSD"
 }

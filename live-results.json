@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-11-29T19:06:07Z",
+  "generatedAt": "2026-12-05T21:34:01Z",
   "events": [
     {
       "eventId": 210448,
@@ -4135,6 +4135,163 @@
       "completed": false,
       "period": "",
       "updatedAt": "2026-11-29T19:06:07Z"
+    },
+    {
+      "eventId": 210552,
+      "leagueId": 6,
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "kickoff": "2026-12-04T19:45:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "minute": null,
+      "period": "FT",
+      "homeScore": 0,
+      "awayScore": 2,
+      "updatedAt": "2026-12-05T21:34:01Z",
+      "actualScorers": [
+        "F. Torres",
+        "M. McKenzie"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
+    },
+    {
+      "eventId": 210546,
+      "leagueId": 6,
+      "home": "LOSC Lille",
+      "away": "AJ Auxerre",
+      "kickoff": "2026-12-05T16:15:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "minute": null,
+      "period": "FT",
+      "homeScore": 1,
+      "awayScore": 1,
+      "updatedAt": "2026-12-05T21:34:01Z",
+      "actualScorers": [
+        "A. Ueda",
+        "C. Archer"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
+    },
+    {
+      "eventId": 210545,
+      "leagueId": 6,
+      "home": "AS Monaco",
+      "away": "Angers",
+      "kickoff": "2026-12-05T19:45:00Z",
+      "status": "live",
+      "live": true,
+      "completed": false,
+      "minute": 88,
+      "period": "2nd_half",
+      "homeScore": 1,
+      "awayScore": 1,
+      "updatedAt": "2026-12-05T21:34:01Z",
+      "actualScorers": [
+        "M. Abline",
+        "A. E. Ouazzani"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
+    },
+    {
+      "eventId": 210548,
+      "leagueId": 6,
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "kickoff": "2026-12-05T19:45:00Z",
+      "status": "live",
+      "live": true,
+      "completed": false,
+      "minute": 91,
+      "period": "2nd_half",
+      "homeScore": 0,
+      "awayScore": 0,
+      "updatedAt": "2026-12-05T21:34:01Z",
+      "actualScorers": [],
+      "scorersVerified": true,
+      "goalIncidents": 0
+    },
+    {
+      "eventId": 210549,
+      "leagueId": 6,
+      "home": "RC Lens",
+      "away": "Le Havre",
+      "kickoff": "2026-12-05T19:45:00Z",
+      "status": "live",
+      "live": true,
+      "completed": false,
+      "minute": 90,
+      "period": "2nd_half",
+      "homeScore": 0,
+      "awayScore": 1,
+      "updatedAt": "2026-12-05T21:34:01Z",
+      "actualScorers": [
+        "V. Sasso"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 1
+    },
+    {
+      "eventId": 210550,
+      "leagueId": 6,
+      "home": "RC Strasbourg",
+      "away": "Lorient",
+      "kickoff": "2026-12-05T19:45:00Z",
+      "status": "live",
+      "live": true,
+      "completed": false,
+      "minute": 92,
+      "period": "2nd_half",
+      "homeScore": 0,
+      "awayScore": 2,
+      "updatedAt": "2026-12-05T21:34:01Z",
+      "actualScorers": [
+        "M. Koné"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
+    },
+    {
+      "eventId": 210553,
+      "leagueId": 6,
+      "home": "Troyes",
+      "away": "Olympique Lyonnais",
+      "kickoff": "2026-12-06T14:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-05T21:34:01Z"
+    },
+    {
+      "eventId": 210551,
+      "leagueId": 6,
+      "home": "Stade Rennais",
+      "away": "Stade Brestois",
+      "kickoff": "2026-12-06T16:15:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-05T21:34:01Z"
+    },
+    {
+      "eventId": 210547,
+      "leagueId": 6,
+      "home": "Olympique de Marseille",
+      "away": "OGC Nice",
+      "kickoff": "2026-12-06T19:45:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-05T21:34:01Z"
     }
   ]
 }

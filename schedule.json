@@ -2465,8 +2465,20 @@
           "date": "2026-12-05",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": false,
+          "eventId": 210549,
+          "status": "live",
+          "live": true,
+          "minute": 90,
+          "period": "2nd_half",
+          "homeScore": 0,
+          "awayScore": 1,
+          "actualScorers": [
+            "V. Sasso"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-05T21:34:01Z"
         }
       ],
       [
@@ -2487,8 +2499,12 @@
           "date": "2026-12-05",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": false,
+          "eventId": 210547,
+          "status": "notstarted",
+          "live": false,
+          "lastLiveUpdate": "2026-12-05T21:34:01Z"
         }
       ],
       [
@@ -2498,8 +2514,21 @@
           "date": "2026-12-05",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": false,
+          "eventId": 210545,
+          "status": "live",
+          "live": true,
+          "minute": 88,
+          "period": "2nd_half",
+          "homeScore": 1,
+          "awayScore": 1,
+          "actualScorers": [
+            "M. Abline",
+            "A. E. Ouazzani"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-05T21:34:01Z"
         }
       ],
       [
@@ -2509,13 +2538,31 @@
           "date": "2026-12-05",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": false,
+          "eventId": 210548,
+          "status": "live",
+          "live": true,
+          "minute": 91,
+          "period": "2nd_half",
+          "homeScore": 0,
+          "awayScore": 0,
+          "actualScorers": [],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-05T21:34:01Z"
         }
       ],
       [
         "STADE RENNAIS FC",
-        "STADE BRESTOIS 29"
+        "STADE BRESTOIS 29",
+        {
+          "source": "bsd",
+          "eventId": 210551,
+          "status": "notstarted",
+          "live": false,
+          "completed": false,
+          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+        }
       ],
       [
         "RC STRASBOURG ALSACE",
@@ -2524,8 +2571,20 @@
           "date": "2026-12-05",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": false,
+          "eventId": 210550,
+          "status": "live",
+          "live": true,
+          "minute": 92,
+          "period": "2nd_half",
+          "homeScore": 0,
+          "awayScore": 2,
+          "actualScorers": [
+            "M. Koné"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-05T21:34:01Z"
         }
       ],
       [
@@ -2535,8 +2594,20 @@
           "date": "2026-12-05",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": true,
+          "eventId": 210552,
+          "status": "finished",
+          "live": false,
+          "period": "FT",
+          "homeScore": 0,
+          "awayScore": 2,
+          "actualScorers": [
+            "F. Torres",
+            "M. McKenzie"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-05T21:34:01Z"
         }
       ],
       [
@@ -2546,8 +2617,12 @@
           "date": "2026-12-05",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": false,
+          "eventId": 210553,
+          "status": "notstarted",
+          "live": false,
+          "lastLiveUpdate": "2026-12-05T21:34:01Z"
         }
       ]
     ]
