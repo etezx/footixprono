@@ -2466,19 +2466,18 @@
           "time": "21:00",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210549,
-          "status": "live",
-          "live": true,
-          "minute": 90,
-          "period": "2nd_half",
+          "status": "finished",
+          "live": false,
+          "period": "FT",
           "homeScore": 0,
           "awayScore": 1,
           "actualScorers": [
             "V. Sasso"
           ],
           "scorersVerified": true,
-          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+          "lastLiveUpdate": "2026-12-06T19:09:09Z"
         }
       ],
       [
@@ -2504,7 +2503,7 @@
           "eventId": 210547,
           "status": "notstarted",
           "live": false,
-          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+          "lastLiveUpdate": "2026-12-06T19:09:09Z"
         }
       ],
       [
@@ -2515,20 +2514,19 @@
           "time": "21:00",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210545,
-          "status": "live",
-          "live": true,
-          "minute": 88,
-          "period": "2nd_half",
-          "homeScore": 1,
+          "status": "finished",
+          "live": false,
+          "period": "FT",
+          "homeScore": 2,
           "awayScore": 1,
           "actualScorers": [
             "M. Abline",
             "A. E. Ouazzani"
           ],
           "scorersVerified": true,
-          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+          "lastLiveUpdate": "2026-12-06T19:09:09Z"
         }
       ],
       [
@@ -2539,17 +2537,16 @@
           "time": "21:00",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210548,
-          "status": "live",
-          "live": true,
-          "minute": 91,
-          "period": "2nd_half",
+          "status": "finished",
+          "live": false,
+          "period": "FT",
           "homeScore": 0,
           "awayScore": 0,
           "actualScorers": [],
           "scorersVerified": true,
-          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+          "lastLiveUpdate": "2026-12-06T19:09:09Z"
         }
       ],
       [
@@ -2558,10 +2555,22 @@
         {
           "source": "bsd",
           "eventId": 210551,
-          "status": "notstarted",
+          "status": "finished",
           "live": false,
-          "completed": false,
-          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+          "completed": true,
+          "lastLiveUpdate": "2026-12-06T19:09:09Z",
+          "period": "FT",
+          "homeScore": 4,
+          "awayScore": 3,
+          "actualScorers": [
+            "G. Lloris",
+            "A. Nordin",
+            "L. Ajorque",
+            "E. Lepaul",
+            "E. Mayenda",
+            "G. Versini"
+          ],
+          "scorersVerified": true
         }
       ],
       [
@@ -2572,19 +2581,18 @@
           "time": "21:00",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210550,
-          "status": "live",
-          "live": true,
-          "minute": 92,
-          "period": "2nd_half",
+          "status": "finished",
+          "live": false,
+          "period": "FT",
           "homeScore": 0,
           "awayScore": 2,
           "actualScorers": [
             "M. Koné"
           ],
           "scorersVerified": true,
-          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+          "lastLiveUpdate": "2026-12-06T19:09:09Z"
         }
       ],
       [
@@ -2607,7 +2615,7 @@
             "M. McKenzie"
           ],
           "scorersVerified": true,
-          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+          "lastLiveUpdate": "2026-12-06T19:09:09Z"
         }
       ],
       [
@@ -2618,11 +2626,20 @@
           "time": "21:00",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210553,
-          "status": "notstarted",
+          "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-12-05T21:34:01Z"
+          "lastLiveUpdate": "2026-12-06T19:09:09Z",
+          "period": "FT",
+          "homeScore": 1,
+          "awayScore": 2,
+          "actualScorers": [
+            "L. Maronnier",
+            "R. Himbert",
+            "A. G. Rodriguez"
+          ],
+          "scorersVerified": true
         }
       ]
     ]
