@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:30:36.803837+00:00",
+  "updated_at": "2026-12-06T17:07:33.441122+00:00",
   "source": "ESPN public soccer feed",
   "teams": [
     {
@@ -24,6 +24,18 @@
       "gf": 21,
       "ga": 11,
       "pts": 24,
+      "last5": []
+    },
+    {
+      "club": "Lyon",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+      "p": 13,
+      "w": 7,
+      "d": 2,
+      "l": 4,
+      "gf": 19,
+      "ga": 13,
+      "pts": 23,
       "last5": []
     },
     {
@@ -83,18 +95,6 @@
       "l": 4,
       "gf": 21,
       "ga": 16,
-      "pts": 20,
-      "last5": []
-    },
-    {
-      "club": "Lyon",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-      "p": 12,
-      "w": 6,
-      "d": 2,
-      "l": 4,
-      "gf": 17,
-      "ga": 12,
       "pts": 20,
       "last5": []
     },
@@ -185,12 +185,12 @@
     {
       "club": "Troyes",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-      "p": 12,
+      "p": 13,
       "w": 3,
       "d": 2,
-      "l": 7,
-      "gf": 11,
-      "ga": 22,
+      "l": 8,
+      "gf": 12,
+      "ga": 24,
       "pts": 11,
       "last5": []
     },
