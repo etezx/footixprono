@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:39:30.568444+00:00",
+  "updated_at": "2026-12-06T14:38:56.293167+00:00",
   "source": "ESPN rosters · milieux et attaquants",
   "clubs": {
     "OLYMPIQUE DE MARSEILLE": [
@@ -90,6 +90,7 @@
       "Josh Maja",
       "Junior Mwanga",
       "Kaito Mizuta",
+      "Louis Moussier",
       "Mathéo Bodmer",
       "Mbwana Samatta",
       "Rassoul Ndiaye",
@@ -337,5 +338,5 @@
     ]
   },
   "clubs_updated": 18,
-  "players_fetched": 297
+  "players_fetched": 298
 }
