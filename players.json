@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:38:56.293167+00:00",
+  "updated_at": "2026-12-07T17:28:22.284579+00:00",
   "source": "ESPN rosters · milieux et attaquants",
   "clubs": {
     "OLYMPIQUE DE MARSEILLE": [
@@ -182,6 +182,7 @@
       "Danny Namaso",
       "Kévin Danois",
       "Lamfia Dioubaté",
+      "Mamadou Diop",
       "Mamoudou Cissokho",
       "Naouirou Ahamada",
       "Pierre Ekwah",
@@ -338,5 +339,5 @@
     ]
   },
   "clubs_updated": 18,
-  "players_fetched": 298
+  "players_fetched": 299
 }
