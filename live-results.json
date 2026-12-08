@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-12-06T19:09:09Z",
+  "generatedAt": "2026-12-08T20:54:40Z",
   "events": [
     {
       "eventId": 210448,
@@ -4267,7 +4267,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-12-06T19:09:09Z",
+      "updatedAt": "2026-12-08T20:54:40Z",
       "minute": null,
       "homeScore": 1,
       "awayScore": 2,
@@ -4289,7 +4289,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-12-06T19:09:09Z",
+      "updatedAt": "2026-12-08T20:54:40Z",
       "minute": null,
       "homeScore": 4,
       "awayScore": 3,
@@ -4310,11 +4310,19 @@
       "home": "Olympique de Marseille",
       "away": "OGC Nice",
       "kickoff": "2026-12-06T19:45:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "live": false,
-      "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": null,
+      "homeScore": 1,
+      "awayScore": 0,
+      "actualScorers": [
+        "P. Højbjerg"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 1
     },
     {
       "eventId": 601137,
@@ -4322,11 +4330,23 @@
       "home": "Viking FK",
       "away": "Feyenoord",
       "kickoff": "2026-12-08T17:45:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "live": false,
-      "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": null,
+      "homeScore": 3,
+      "awayScore": 2,
+      "actualScorers": [
+        "L. Valente",
+        "G. Stensness",
+        "G. Read",
+        "P. Christiansen",
+        "K. Askildsen"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 5
     },
     {
       "eventId": 601161,
@@ -4334,95 +4354,273 @@
       "home": "Villarreal",
       "away": "Sabah FK",
       "kickoff": "2026-12-08T17:45:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "live": false,
-      "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": null,
+      "homeScore": 4,
+      "awayScore": 2,
+      "actualScorers": [
+        "G. Mikautadze",
+        "P. Gueye",
+        "S. Solvet",
+        "V. Simić",
+        "A. Pérez"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 6
     },
     {
       "eventId": 601023,
       "leagueId": 7,
       "home": "FC Barcelona",
       "away": "Manchester City",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "period": "halftime",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": 45,
+      "homeScore": 1,
+      "awayScore": 0,
+      "actualScorers": [
+        "F. López"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 1
     },
     {
       "eventId": 601053,
       "leagueId": 7,
       "home": "Aston Villa",
       "away": "Paris Saint-Germain",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "period": "halftime",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": 45,
+      "homeScore": 1,
+      "awayScore": 0,
+      "actualScorers": [
+        "L. Goretzka"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 1
     },
     {
       "eventId": 601057,
       "leagueId": 7,
       "home": "Manchester United",
       "away": "RB Leipzig",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "period": "halftime",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": 45,
+      "homeScore": 1,
+      "awayScore": 0,
+      "actualScorers": [
+        "M. Mount"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 1
     },
     {
       "eventId": 601068,
       "leagueId": 7,
       "home": "FC Bayern München",
       "away": "SK Slavia Praha",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "period": "halftime",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": 45,
+      "homeScore": 1,
+      "awayScore": 3,
+      "actualScorers": [
+        "D. Jurásek",
+        "O. Kubiak",
+        "H. Itō"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 4
     },
     {
       "eventId": 601075,
       "leagueId": 7,
       "home": "AS Roma",
       "away": "Sporting CP",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "period": "halftime",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": 45,
+      "homeScore": 0,
+      "awayScore": 0,
+      "actualScorers": [],
+      "scorersVerified": true,
+      "goalIncidents": 0
     },
     {
       "eventId": 601104,
       "leagueId": 7,
       "home": "AEK Athens",
       "away": "Galatasaray",
-      "kickoff": "2026-12-08T20:00:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "period": "halftime",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": 45,
+      "homeScore": 1,
+      "awayScore": 1,
+      "actualScorers": [
+        "L. Torreira",
+        "L. Jović"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
     },
     {
       "eventId": 601121,
       "leagueId": 7,
       "home": "SSC Napoli",
       "away": "Club Brugge KV",
-      "kickoff": "2026-12-08T20:00:00+00:00",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "live",
+      "live": true,
+      "completed": false,
+      "period": "halftime",
+      "updatedAt": "2026-12-08T20:54:40Z",
+      "minute": 45,
+      "homeScore": 1,
+      "awayScore": 1,
+      "actualScorers": [
+        "N. Tresoldi",
+        "R. Højlund"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 2
+    },
+    {
+      "eventId": 601082,
+      "leagueId": 7,
+      "home": "Real Betis",
+      "away": "Como",
+      "kickoff": "2026-12-09T17:45:00+00:00",
       "status": "notstarted",
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-12-06T19:09:09Z"
+      "updatedAt": "2026-12-08T20:54:40Z"
+    },
+    {
+      "eventId": 601164,
+      "leagueId": 7,
+      "home": "ŠK Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "kickoff": "2026-12-09T17:45:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-08T20:54:40Z"
+    },
+    {
+      "eventId": 601043,
+      "leagueId": 7,
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-08T20:54:40Z"
+    },
+    {
+      "eventId": 601052,
+      "leagueId": 7,
+      "home": "Liverpool FC",
+      "away": "FC Porto",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-08T20:54:40Z"
+    },
+    {
+      "eventId": 601066,
+      "leagueId": 7,
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-08T20:54:40Z"
+    },
+    {
+      "eventId": 601095,
+      "leagueId": 7,
+      "home": "PSV Eindhoven",
+      "away": "Atlético Madrid",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-08T20:54:40Z"
+    },
+    {
+      "eventId": 601118,
+      "leagueId": 7,
+      "home": "RC Lens",
+      "away": "Bodø/Glimt",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-08T20:54:40Z"
+    },
+    {
+      "eventId": 601134,
+      "leagueId": 7,
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-08T20:54:40Z"
+    },
+    {
+      "eventId": 601145,
+      "leagueId": 7,
+      "home": "VfB Stuttgart",
+      "away": "LOSC Lille",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-08T20:54:40Z"
     }
   ]
 }

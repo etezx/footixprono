@@ -2499,11 +2499,18 @@
           "time": "21:00",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210547,
-          "status": "notstarted",
+          "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-12-06T19:09:09Z"
+          "lastLiveUpdate": "2026-12-08T20:54:40Z",
+          "period": "FT",
+          "homeScore": 1,
+          "awayScore": 0,
+          "actualScorers": [
+            "P. Højbjerg"
+          ],
+          "scorersVerified": true
         }
       ],
       [
@@ -2558,7 +2565,7 @@
           "status": "finished",
           "live": false,
           "completed": true,
-          "lastLiveUpdate": "2026-12-06T19:09:09Z",
+          "lastLiveUpdate": "2026-12-08T20:54:40Z",
           "period": "FT",
           "homeScore": 4,
           "awayScore": 3,
@@ -2630,7 +2637,7 @@
           "eventId": 210553,
           "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-12-06T19:09:09Z",
+          "lastLiveUpdate": "2026-12-08T20:54:40Z",
           "period": "FT",
           "homeScore": 1,
           "awayScore": 2,
