@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:22:27.368824+00:00",
+  "updated_at": "2026-12-08T18:58:28.213235+00:00",
   "query": "mercato Ligue 1 when:7d",
   "items": [
     {
@@ -9,16 +9,10 @@
       "source": "Eurosport"
     },
     {
-      "title": "Droits TV : la Ligue 1 est de moins en moins regardée en France - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlZ4dWdJbVV4RnRWMWd4YVh5ZE1fV3FKQnM5NFpqb2haSnlnVjRBRlBWVlcyU2QwcC05UnZoaVJ2R25GT1BiNjRZQXhYTHc1eVg2bmhqbzFmZmp4NkV6cHF6ejFwTjVIOUVjNlRqM3BaWjJYWnpNOG9LWi1GZmVtZ3ZBbUZpT0UyamozVy1YNmMyR1Q0NTU3LS1WbWVyZnZhVVhEaE1NN0FUQ2pUcW9r?oc=5",
-      "published": "2026-12-05T17:32:39+00:00",
+      "title": "Droits TV Ligue 1 : la LFP reporte sa décision pour l’attribution de la Ligue 1 pour 2027-2032 - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdGZxcjZ3dWN4SnlKbE9mUEZLYXRDYVppOGtZaW5GVGFZbmZsVHluT0tWck9YdnE0MFJMMFpVSjU1Z01FdkQ2cUFiMlRIYjAwaDJfX29xRGR2VmlsOHA1aW5XQ3hieGhTc1V0ZUJaM1hPcUN6Zk5PMEtKS0gxSUlwR29TakFfZ0wzV05fNTlOR29GdXlWc2lQRjItMG9GUDk0a3NESXE2NGtCXzZjMzVDOTFKWGNZZGNMdTNMTGI1TXFHUXJyZlJWVG80WUdYakE3WGoyNFU1OA?oc=5",
+      "published": "2026-12-04T21:46:15+00:00",
       "source": "Foot Mercato"
-    },
-    {
-      "title": "Mercato:le PSG sur les traces d'un central de Ligue 1 à 60M€ ? - Canal Supporters PSG 24-7",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmc0WS1VTG9rVzFiNEdrSUdKM3Y3VTNPLTB0X0NEc2RYZHlwaUN5Sm1fUEctZzhVd1poWWlIM0hrMW9TTndqWjgyNm1WeHBZZG03dktPMlp2V1pmcVo5aEtfUnJOVWp6VlQ0WGd4aGN3UlRzaTgwaVp3c1RubDVkc0NsdTlzRmdVeWxvOGpBSlhMaG_SAZgBQVVfeXFMT01XZkdsUEsyalN1RFVYOTNTWWtuLTNXdV9XMFRnMGJXUWN4UDJLMXNJVF9KYmt2ZVVJaEVuX2x0LVNTRmNuaVV4SnEyMTA0M0ZpbHFnVEtYcVRFZlRDMDhLN2xTeHRoeTFITlFISElnUWZJclpkZ21ncmNfQlAzdklmcS1WelZuT1dfZXZDQS1kQ3lYbDlZT0s?oc=5",
-      "published": "2026-12-02T19:29:39+00:00",
-      "source": "Canal Supporters PSG 24-7"
     },
     {
       "title": "PSG : ambitions, mercato… Pourquoi l’éclosion de Mika Godts pourrait tout changer - Le Figaro",
@@ -27,21 +21,39 @@
       "source": "Le Figaro"
     },
     {
-      "title": "Didier Deschamps de retour en Ligue 1 ? - Sports.fr",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeTI4VGZYUXdESjBwX2dZeTcxX0tIeVdFM21sTllmSGlXdW9ieWN3QU80bzd2ZU9EWUZqZFJacXJRRmtGRGJDTmVOd3UzY0Itc1dyaXBFR1BqZElXcC1CQWgyRWlEWGJvWDJjRW85ZnhGZHVQQlZ5LUNtOG9WN2tLdkdKd1Y0VmtLd1VCQVh0VTFIc2s?oc=5",
-      "published": "2026-12-01T10:31:03+00:00",
-      "source": "Sports.fr"
+      "title": "Mercato:le PSG sur les traces d'un central de Ligue 1 à 60M€ ? - Canal Supporters PSG 24-7",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmc0WS1VTG9rVzFiNEdrSUdKM3Y3VTNPLTB0X0NEc2RYZHlwaUN5Sm1fUEctZzhVd1poWWlIM0hrMW9TTndqWjgyNm1WeHBZZG03dktPMlp2V1pmcVo5aEtfUnJOVWp6VlQ0WGd4aGN3UlRzaTgwaVp3c1RubDVkc0NsdTlzRmdVeWxvOGpBSlhMaG_SAZgBQVVfeXFMT01XZkdsUEsyalN1RFVYOTNTWWtuLTNXdV9XMFRnMGJXUWN4UDJLMXNJVF9KYmt2ZVVJaEVuX2x0LVNTRmNuaVV4SnEyMTA0M0ZpbHFnVEtYcVRFZlRDMDhLN2xTeHRoeTFITlFISElnUWZJclpkZ21ncmNfQlAzdklmcS1WelZuT1dfZXZDQS1kQ3lYbDlZT0s?oc=5",
+      "published": "2026-12-02T19:29:39+00:00",
+      "source": "Canal Supporters PSG 24-7"
     },
     {
-      "title": "Mercato OM - La direction marseillaise à pris une décision pour Nayef Aguerd, Pierre-Emile Højbjerg et Amine Gouiri ! - MadeInFoot",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMjZWX0dkaG5HMk94eFVINXFpRDZCTFNScXRlOXVCSGppMW40SmpWbVdOUHhWemRKVDdnREVjb2xXUEFfa1NHVXFrOEZnaE9BZXNXVFRHNk5TTmVPVnRWT0xmeXhvY2Q3WUNqZnY2YVFERFQ3cDM1c2tGMk9GVWlhd21IcU41dHRUZzUyRG9vUGhydHJHbHNPeWNnOG41VkFSQmtPSEJSTmQ1SEp0bW1DRThBTlNMY2lKVWxmMTBFUUNOTGE3Tk9VRXdWVlQ3U0V0dXpHQ2dWWmgzM1o4QUlIRkFvNHBIay1HdkxMR1BkWkJRUml6R0RjR19DME5oSU01TllB?oc=5",
-      "published": "2026-12-01T08:44:00+00:00",
+      "title": "Avant d'affronter Aston Villa en Ligue des champions, Luis Enrique écarte le sujet du mercato du PSG : « On reste ouverts, comme d'habitude... » - L'Équipe",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQnF6clRuYjV5ckpFelM5TVRoM2dydThPY2pxeGJLYmFvUTMwTDk4dFZyYzNLeVpVSTdRaWRicWNaRUk1V09LTFJ6dXFfWmkwY3lvaG5aY0NtUEw0X1BtUWVSZ1NsSmFyanRCRzVoRGVaZ0xwY18xdHhSTHFXY0JBWGJRbUZJTENQTVhmZVRRYTRPV0hPb3NGQUNEOVJYU281WDY0YXNxNkppaVY3dXlMdE9XM2RJekkweWJzVmY5R2tGUWJtdUYxaUtSeWVScXNTRXkwa1dUT0twNlNJWERRZmtGSFVpMXkzRlVNOGs4d1VualhPVW5XaWp2Rmd0QXI2azZVOFhiMkc0eWdsbExpeTJ3?oc=5",
+      "published": "2026-12-07T18:48:51+00:00",
+      "source": "L'Équipe"
+    },
+    {
+      "title": "Ligue 1 - Les arbitres des matchs de la 14ème journée de Ligue 1 - MadeInFoot",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGVaLXdMQXk4eGhxYmkzNVpwckJ2ZExMSXF3cFVhdDJBblNTV19BYm9EOVNRV2cxTjBXTlVjZnhuTC0xdGdYNnJIQkRPZ0pvcW1wT2xVTGZSUWZYak1WbVhUS043REp5MlIzQWp3NVJVQWxJa3lRV2tvUHBsQ3FmNzVZM1FHalN6cmdLUVpDUGNGbVpYTXRWdVpGMmhzeW1zM3ZzZEFHQ0NKcTNaaEZjV2xQUmtuSXNiWFBjNk5vSzk?oc=5",
+      "published": "2026-12-08T08:20:00+00:00",
       "source": "MadeInFoot"
     },
     {
-      "title": "Droits TV Ligue 1 : la LFP reporte sa décision pour l’attribution de la Ligue 1 pour 2027-2032 - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdGZxcjZ3dWN4SnlKbE9mUEZLYXRDYVppOGtZaW5GVGFZbmZsVHluT0tWck9YdnE0MFJMMFpVSjU1Z01FdkQ2cUFiMlRIYjAwaDJfX29xRGR2VmlsOHA1aW5XQ3hieGhTc1V0ZUJaM1hPcUN6Zk5PMEtKS0gxSUlwR29TakFfZ0wzV05fNTlOR29GdXlWc2lQRjItMG9GUDk0a3NESXE2NGtCXzZjMzVDOTFKWGNZZGNMdTNMTGI1TXFHUXJyZlJWVG80WUdYakE3WGoyNFU1OA?oc=5",
-      "published": "2026-12-04T21:46:15+00:00",
+      "title": "Droits TV : verdict attendu ce soir pour la Ligue 1 - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0hERXowVzllTzh2dG1VZ09qQjVBQVgxMTMzRS12cGpqaXRYV0pmVG56cFdOOWZkaUdCdlZaLUV2dTc4anpqeENITDZja0xITnY4SHR2NjJ2T2g0NzBORHBFd3o2OUY1ZVlFOHBHbzltYlJXcjY5MGJHM0RoNXlTcm9tRm9ONVgzVzE4V2VGaHNCSDMxeFZ5eUpsTFAwYUU?oc=5",
+      "published": "2026-12-08T16:36:40+00:00",
+      "source": "Foot Mercato"
+    },
+    {
+      "title": "Transferts - Arnaud Pouille proche d'un départ de Rennes (Ligue 1), Olivier Cloarec favori pour le remplacer - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNakFsakxwZC0wc3RTZGM4bHVJc1pIWm9XUmNzQzZ6LUdnMlE3YnNlTVdnNWFibGZTR3d1Q0dVTG1wQ1BXU2hkWFBwRENWWFFZd1BQNVRoWGhGNExCZVZLM1FMWFl3NHpwZTBNVmJxOGFLUjZTU0pJcUNLd05zSEVKclp2UnAtQ0loVFdRQldsU0doSzl4VWJzRkxtLTdMUzM1eE0wZXNnOXhXVVhmUDlLY1F5WXNPN3hQRjdjWEFTNk1NZElKaXBBSmJoUm1JSHJxN0I1bjg2SUVXdVZYWTRrTjRYaV9pZlYzZTQtQnZtRjF0Qi1jZHpoLWdSRWd1WkNBYng4RWZIaENxUQ?oc=5",
+      "published": "2026-12-08T17:40:00+00:00",
+      "source": "Eurosport"
+    },
+    {
+      "title": "Droits TV : la Ligue 1 est de moins en moins regardée en France - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlZ4dWdJbVV4RnRWMWd4YVh5ZE1fV3FKQnM5NFpqb2haSnlnVjRBRlBWVlcyU2QwcC05UnZoaVJ2R25GT1BiNjRZQXhYTHc1eVg2bmhqbzFmZmp4NkV6cHF6ejFwTjVIOUVjNlRqM3BaWjJYWnpNOG9LWi1GZmVtZ3ZBbUZpT0UyamozVy1YNmMyR1Q0NTU3LS1WbWVyZnZhVVhEaE1NN0FUQ2pUcW9r?oc=5",
+      "published": "2026-12-05T17:32:39+00:00",
       "source": "Foot Mercato"
     },
     {
@@ -51,9 +63,9 @@
       "source": "Eurosport"
     },
     {
-      "title": "Droits TV Ligue 1 : beIN SPORTS rappelle son soutien au foot français - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0I1LU1BZHk2V1lQdms4eUNaNWJ1NnFKa2J6WVJkV3IxZVVQV0JPRWZCanY0R3JCbGRacHNoRXJVYnZCbm1WeDEzaUJIRnZZWmtUZHVrN0ZiZGV3aVprUkhBb0hzWDZBZXFpTFNfMDRBNmlwc1ctc1ZqU1FVRHNNemN5ODh2OEt3ZlhxWEVLamVxTGlDSWlZTzZWZDA5MUhOMGdtclBudC1JUE5mVnBwYXZabVJRUQ?oc=5",
-      "published": "2026-12-03T15:19:33+00:00",
+      "title": "Droits TV : beIN Sports fait un gros effort pour récupérer la Ligue 1 - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2w3NnNsaUY3dF9rWTdIWGpIN1I4RWdScWc1eS1oQUs0UmdfUkhidVdFTFdsdHhFWEw1a2x0MmpwRjQ5X1BFOGFyZmtwc3VNT0ZMN3pzU3FpdHhqUzVILTBpN0hWWGxzS1oyQm03TUpWZlRCZlJNeVhQWDZVQ0YxNDhXWWNKcXRJS2lKRlRDNzRzQV9QcFNLWk9lMmFybGdENXRrblh2cEYxWUxOdmNhajRUVFFIYlU?oc=5",
+      "published": "2026-12-08T10:00:19+00:00",
       "source": "Foot Mercato"
     },
     {
@@ -61,18 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbGxFNVZINW5QNmdxN2lkV0JiS3pPVTFiY2M5aS1ZSjU5bUZmeDhTM0J5YzhWMXFBRDczdUREMmYwOWpfRkpPRjdSZnk3a2hIZDdiZHptbVNmZlJVTzVZZFVybDh2OF8xMUNkZ3hTd0puanpyVUhmQTNNRzZ3NTF1VWQxRjh2QVNUNFRucmF2c1FIWndGel9FVXA5R0F5T2o4TjFCeTdib0N1aFQwSm9TdnZTbmM5LTZyMVBydjZYLXVYWkF6NEc5V1dUaEs5VGwzQXozbmdhbDg0NmhNRXB3aDJHNFpSSjU2NExGVUxDT1RmdlRVd1RqZUlHTTNpbDN2a1V3ZmVjdkZiRWwwME1MWWlwX0VoUnViWWc?oc=5",
       "published": "2026-12-06T08:53:00+00:00",
       "source": "Eurosport"
-    },
-    {
-      "title": "Droits TV, Ligue 1 : les chiffres des offres de beIN SPORTS et Disney+ dévoilés - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUlhZUWxqR1JmZmNEcXNlYmRVM0xZLXJmby0tTWp3RU9oQ3NjdGUxcGVReXQ1Z2V4S0thYkRoR3hRNlVQWHlkUDd0c0ZBdEJHa3lKRVVfN1JETTRTa2RCY3F5M2lEU3V1Z1R3MVVpOXlxLXE4NXJGRURPVTF1S3F4ZlY4QWZnejdpZ3lHLVlBQ3B2LXZXQU9VWEpMOUt0UkxJQjFIOHdBZEtIOERYeHRnMFVaVnE5WC0tb2hNRnVvN2xtZw?oc=5",
-      "published": "2026-12-05T09:50:13+00:00",
-      "source": "Foot Mercato"
-    },
-    {
-      "title": "La LFP a reçu deux offres pour les droits TV de la Ligue 1 - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTBqTkE1OEhybHpJN2xIUzRJbXFQUHRkSHhONFh5TXRrTnlMeXRiMndYNmtPdTFuYzFNQld1TGFpaWVWYU1BcV8xTm5VZUJGMUh1RE1vdW9aRU10MGZaeVZJcE1FZ01hMzNXQUtjRHVhYUU2NjdOdFFxdUJFa0o2bWpyajc1bllDX01oTzl4cXRJeW5vVVFUN0NKTVRiUmJ6eFNCcERGb3FCYW8?oc=5",
-      "published": "2026-12-03T10:43:58+00:00",
-      "source": "Foot Mercato"
     }
   ]
 }
