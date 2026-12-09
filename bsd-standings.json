@@ -348,6 +348,23 @@
       "teams": [
         {
           "position": 1,
+          "club": "FC Barcelona",
+          "p": 6,
+          "w": 5,
+          "d": 0,
+          "l": 1,
+          "gf": 20,
+          "ga": 8,
+          "pts": 15,
+          "group": "",
+          "zone": {
+            "key": "playoff",
+            "label": "Playoffs",
+            "type": "playoff"
+          }
+        },
+        {
+          "position": 2,
           "club": "Real Madrid",
           "p": 5,
           "w": 5,
@@ -364,32 +381,15 @@
           }
         },
         {
-          "position": 2,
-          "club": "Paris Saint-Germain",
-          "p": 5,
-          "w": 4,
-          "d": 1,
-          "l": 0,
-          "gf": 22,
-          "ga": 7,
-          "pts": 13,
-          "group": "",
-          "zone": {
-            "key": "playoff",
-            "label": "Playoffs",
-            "type": "playoff"
-          }
-        },
-        {
           "position": 3,
-          "club": "Como",
-          "p": 5,
+          "club": "Paris Saint-Germain",
+          "p": 6,
           "w": 4,
-          "d": 0,
-          "l": 1,
-          "gf": 20,
-          "ga": 6,
-          "pts": 12,
+          "d": 2,
+          "l": 0,
+          "gf": 23,
+          "ga": 8,
+          "pts": 14,
           "group": "",
           "zone": {
             "key": "playoff",
@@ -399,13 +399,13 @@
         },
         {
           "position": 4,
-          "club": "FC Barcelona",
+          "club": "Como",
           "p": 5,
           "w": 4,
           "d": 0,
           "l": 1,
-          "gf": 18,
-          "ga": 7,
+          "gf": 20,
+          "ga": 6,
           "pts": 12,
           "group": "",
           "zone": {
@@ -467,14 +467,14 @@
         },
         {
           "position": 8,
-          "club": "Manchester City",
-          "p": 5,
+          "club": "Sporting CP",
+          "p": 6,
           "w": 3,
-          "d": 1,
+          "d": 2,
           "l": 1,
-          "gf": 14,
-          "ga": 9,
-          "pts": 10,
+          "gf": 10,
+          "ga": 6,
+          "pts": 11,
           "group": "",
           "zone": {
             "key": "playoff",
@@ -484,13 +484,13 @@
         },
         {
           "position": 9,
-          "club": "Sporting CP",
-          "p": 5,
+          "club": "Aston Villa",
+          "p": 6,
           "w": 3,
           "d": 1,
-          "l": 1,
-          "gf": 10,
-          "ga": 6,
+          "l": 2,
+          "gf": 13,
+          "ga": 8,
           "pts": 10,
           "group": "",
           "zone": {
@@ -501,6 +501,23 @@
         },
         {
           "position": 10,
+          "club": "Manchester City",
+          "p": 6,
+          "w": 3,
+          "d": 1,
+          "l": 2,
+          "gf": 15,
+          "ga": 11,
+          "pts": 10,
+          "group": "",
+          "zone": {
+            "key": "playoff",
+            "label": "Qualification Playoffs",
+            "type": "playoff"
+          }
+        },
+        {
+          "position": 11,
           "club": "Borussia Dortmund",
           "p": 5,
           "w": 3,
@@ -517,15 +534,15 @@
           }
         },
         {
-          "position": 11,
-          "club": "Aston Villa",
-          "p": 5,
+          "position": 12,
+          "club": "Galatasaray",
+          "p": 6,
           "w": 3,
-          "d": 0,
+          "d": 1,
           "l": 2,
           "gf": 12,
-          "ga": 7,
-          "pts": 9,
+          "ga": 12,
+          "pts": 10,
           "group": "",
           "zone": {
             "key": "playoff",
@@ -534,7 +551,7 @@
           }
         },
         {
-          "position": 12,
+          "position": 13,
           "club": "Inter",
           "p": 5,
           "w": 3,
@@ -551,31 +568,14 @@
           }
         },
         {
-          "position": 13,
-          "club": "Club Brugge KV",
-          "p": 5,
-          "w": 3,
-          "d": 0,
-          "l": 2,
-          "gf": 11,
-          "ga": 10,
-          "pts": 9,
-          "group": "",
-          "zone": {
-            "key": "playoff",
-            "label": "Qualification Playoffs",
-            "type": "playoff"
-          }
-        },
-        {
           "position": 14,
-          "club": "Galatasaray",
-          "p": 5,
+          "club": "Club Brugge KV",
+          "p": 6,
           "w": 3,
           "d": 0,
-          "l": 2,
-          "gf": 9,
-          "ga": 9,
+          "l": 3,
+          "gf": 12,
+          "ga": 12,
           "pts": 9,
           "group": "",
           "zone": {
@@ -604,12 +604,12 @@
         {
           "position": 16,
           "club": "FC Bayern München",
-          "p": 5,
+          "p": 6,
           "w": 2,
           "d": 2,
-          "l": 1,
-          "gf": 13,
-          "ga": 7,
+          "l": 2,
+          "gf": 16,
+          "ga": 12,
           "pts": 8,
           "group": "",
           "zone": {
@@ -620,6 +620,23 @@
         },
         {
           "position": 17,
+          "club": "Manchester United",
+          "p": 6,
+          "w": 2,
+          "d": 2,
+          "l": 2,
+          "gf": 11,
+          "ga": 11,
+          "pts": 8,
+          "group": "",
+          "zone": {
+            "key": "playoff",
+            "label": "Qualification Playoffs",
+            "type": "playoff"
+          }
+        },
+        {
+          "position": 18,
           "club": "Fenerbahçe",
           "p": 5,
           "w": 2,
@@ -636,7 +653,7 @@
           }
         },
         {
-          "position": 18,
+          "position": 19,
           "club": "VfB Stuttgart",
           "p": 5,
           "w": 2,
@@ -653,7 +670,7 @@
           }
         },
         {
-          "position": 19,
+          "position": 20,
           "club": "Atlético Madrid",
           "p": 5,
           "w": 2,
@@ -661,23 +678,6 @@
           "l": 2,
           "gf": 6,
           "ga": 5,
-          "pts": 7,
-          "group": "",
-          "zone": {
-            "key": "playoff",
-            "label": "Qualification Playoffs",
-            "type": "playoff"
-          }
-        },
-        {
-          "position": 20,
-          "club": "Manchester United",
-          "p": 5,
-          "w": 2,
-          "d": 1,
-          "l": 2,
-          "gf": 10,
-          "ga": 10,
           "pts": 7,
           "group": "",
           "zone": {
@@ -705,6 +705,40 @@
         },
         {
           "position": 22,
+          "club": "SSC Napoli",
+          "p": 6,
+          "w": 2,
+          "d": 1,
+          "l": 3,
+          "gf": 10,
+          "ga": 14,
+          "pts": 7,
+          "group": "",
+          "zone": {
+            "key": "playoff",
+            "label": "Qualification Playoffs",
+            "type": "playoff"
+          }
+        },
+        {
+          "position": 23,
+          "club": "RB Leipzig",
+          "p": 6,
+          "w": 2,
+          "d": 1,
+          "l": 3,
+          "gf": 9,
+          "ga": 13,
+          "pts": 7,
+          "group": "",
+          "zone": {
+            "key": "playoff",
+            "label": "Qualification Playoffs",
+            "type": "playoff"
+          }
+        },
+        {
+          "position": 24,
           "club": "Bodø/Glimt",
           "p": 5,
           "w": 2,
@@ -721,7 +755,20 @@
           }
         },
         {
-          "position": 23,
+          "position": 25,
+          "club": "AS Roma",
+          "p": 6,
+          "w": 1,
+          "d": 3,
+          "l": 2,
+          "gf": 12,
+          "ga": 10,
+          "pts": 6,
+          "group": "",
+          "zone": null
+        },
+        {
+          "position": 26,
           "club": "LASK",
           "p": 5,
           "w": 2,
@@ -731,14 +778,10 @@
           "ga": 10,
           "pts": 6,
           "group": "",
-          "zone": {
-            "key": "playoff",
-            "label": "Qualification Playoffs",
-            "type": "playoff"
-          }
+          "zone": null
         },
         {
-          "position": 24,
+          "position": 27,
           "club": "FC Porto",
           "p": 5,
           "w": 2,
@@ -748,40 +791,10 @@
           "ga": 7,
           "pts": 6,
           "group": "",
-          "zone": {
-            "key": "playoff",
-            "label": "Qualification Playoffs",
-            "type": "playoff"
-          }
-        },
-        {
-          "position": 25,
-          "club": "RB Leipzig",
-          "p": 5,
-          "w": 2,
-          "d": 0,
-          "l": 3,
-          "gf": 8,
-          "ga": 12,
-          "pts": 6,
-          "group": "",
           "zone": null
         },
         {
-          "position": 26,
-          "club": "AS Roma",
-          "p": 5,
-          "w": 1,
-          "d": 2,
-          "l": 2,
-          "gf": 12,
-          "ga": 10,
-          "pts": 5,
-          "group": "",
-          "zone": null
-        },
-        {
-          "position": 27,
+          "position": 28,
           "club": "Shakhtar Donetsk",
           "p": 5,
           "w": 1,
@@ -794,20 +807,20 @@
           "zone": null
         },
         {
-          "position": 28,
-          "club": "SSC Napoli",
-          "p": 5,
+          "position": 29,
+          "club": "SK Slavia Praha",
+          "p": 6,
           "w": 1,
           "d": 1,
-          "l": 3,
-          "gf": 8,
+          "l": 4,
+          "gf": 10,
           "ga": 13,
           "pts": 4,
           "group": "",
           "zone": null
         },
         {
-          "position": 29,
+          "position": 30,
           "club": "LOSC Lille",
           "p": 5,
           "w": 1,
@@ -820,7 +833,7 @@
           "zone": null
         },
         {
-          "position": 30,
+          "position": 31,
           "club": "PSV Eindhoven",
           "p": 5,
           "w": 1,
@@ -833,20 +846,20 @@
           "zone": null
         },
         {
-          "position": 31,
+          "position": 32,
           "club": "AEK Athens",
-          "p": 5,
+          "p": 6,
           "w": 1,
-          "d": 0,
+          "d": 1,
           "l": 4,
-          "gf": 5,
-          "ga": 12,
-          "pts": 3,
+          "gf": 8,
+          "ga": 15,
+          "pts": 4,
           "group": "",
           "zone": null
         },
         {
-          "position": 32,
+          "position": 33,
           "club": "Feyenoord",
           "p": 6,
           "w": 1,
@@ -859,7 +872,7 @@
           "zone": null
         },
         {
-          "position": 33,
+          "position": 34,
           "club": "Sabah FK",
           "p": 6,
           "w": 1,
@@ -872,7 +885,7 @@
           "zone": null
         },
         {
-          "position": 34,
+          "position": 35,
           "club": "RC Lens",
           "p": 5,
           "w": 1,
@@ -881,19 +894,6 @@
           "gf": 5,
           "ga": 19,
           "pts": 3,
-          "group": "",
-          "zone": null
-        },
-        {
-          "position": 35,
-          "club": "SK Slavia Praha",
-          "p": 5,
-          "w": 0,
-          "d": 1,
-          "l": 4,
-          "gf": 5,
-          "ga": 10,
-          "pts": 1,
           "group": "",
           "zone": null
         },
@@ -913,6 +913,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-08T20:54:40Z",
+  "generatedAt": "2026-12-09T19:18:43Z",
   "source": "BSD"
 }

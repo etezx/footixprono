@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-12-08T20:54:40Z",
+  "generatedAt": "2026-12-09T19:18:43Z",
   "events": [
     {
       "eventId": 210448,
@@ -4334,7 +4334,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-12-08T20:54:40Z",
+      "updatedAt": "2026-12-09T19:18:43Z",
       "minute": null,
       "homeScore": 3,
       "awayScore": 2,
@@ -4358,7 +4358,7 @@
       "live": false,
       "completed": true,
       "period": "FT",
-      "updatedAt": "2026-12-08T20:54:40Z",
+      "updatedAt": "2026-12-09T19:18:43Z",
       "minute": null,
       "homeScore": 4,
       "awayScore": 2,
@@ -4377,95 +4377,102 @@
       "leagueId": 7,
       "home": "FC Barcelona",
       "away": "Manchester City",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "status": "live",
-      "live": true,
-      "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-12-08T20:54:40Z",
-      "minute": 45,
-      "homeScore": 1,
-      "awayScore": 0,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": null,
+      "homeScore": 2,
+      "awayScore": 1,
       "actualScorers": [
+        "Raphinha",
+        "E. Haaland",
         "F. López"
       ],
       "scorersVerified": true,
-      "goalIncidents": 1
+      "goalIncidents": 3
     },
     {
       "eventId": 601053,
       "leagueId": 7,
       "home": "Aston Villa",
       "away": "Paris Saint-Germain",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "status": "live",
-      "live": true,
-      "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-12-08T20:54:40Z",
-      "minute": 45,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": null,
       "homeScore": 1,
-      "awayScore": 0,
+      "awayScore": 1,
       "actualScorers": [
+        "W. Pacho",
         "L. Goretzka"
       ],
       "scorersVerified": true,
-      "goalIncidents": 1
+      "goalIncidents": 2
     },
     {
       "eventId": 601057,
       "leagueId": 7,
       "home": "Manchester United",
       "away": "RB Leipzig",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "status": "live",
-      "live": true,
-      "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-12-08T20:54:40Z",
-      "minute": 45,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": null,
       "homeScore": 1,
-      "awayScore": 0,
+      "awayScore": 1,
       "actualScorers": [
+        "R. Baku",
         "M. Mount"
       ],
       "scorersVerified": true,
-      "goalIncidents": 1
+      "goalIncidents": 2
     },
     {
       "eventId": 601068,
       "leagueId": 7,
       "home": "FC Bayern München",
       "away": "SK Slavia Praha",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "status": "live",
-      "live": true,
-      "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-12-08T20:54:40Z",
-      "minute": 45,
-      "homeScore": 1,
-      "awayScore": 3,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": null,
+      "homeScore": 3,
+      "awayScore": 5,
       "actualScorers": [
-        "D. Jurásek",
+        "M. Suleiman",
+        "M. Olise",
         "O. Kubiak",
+        "L. Karl",
+        "D. Jurásek",
         "H. Itō"
       ],
       "scorersVerified": true,
-      "goalIncidents": 4
+      "goalIncidents": 8
     },
     {
       "eventId": 601075,
       "leagueId": 7,
       "home": "AS Roma",
       "away": "Sporting CP",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "status": "live",
-      "live": true,
-      "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-12-08T20:54:40Z",
-      "minute": 45,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": null,
       "homeScore": 0,
       "awayScore": 0,
       "actualScorers": [],
@@ -4477,66 +4484,85 @@
       "leagueId": 7,
       "home": "AEK Athens",
       "away": "Galatasaray",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "status": "live",
-      "live": true,
-      "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-12-08T20:54:40Z",
-      "minute": 45,
-      "homeScore": 1,
-      "awayScore": 1,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": null,
+      "homeScore": 3,
+      "awayScore": 3,
       "actualScorers": [
+        "Zini",
+        "B. A. Yılmaz",
         "L. Torreira",
         "L. Jović"
       ],
       "scorersVerified": true,
-      "goalIncidents": 2
+      "goalIncidents": 6
     },
     {
       "eventId": 601121,
       "leagueId": 7,
       "home": "SSC Napoli",
       "away": "Club Brugge KV",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "status": "live",
-      "live": true,
-      "completed": false,
-      "period": "halftime",
-      "updatedAt": "2026-12-08T20:54:40Z",
-      "minute": 45,
-      "homeScore": 1,
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "period": "FT",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": null,
+      "homeScore": 2,
       "awayScore": 1,
       "actualScorers": [
+        "K. De Bruyne",
         "N. Tresoldi",
         "R. Højlund"
       ],
       "scorersVerified": true,
-      "goalIncidents": 2
+      "goalIncidents": 3
     },
     {
       "eventId": 601082,
       "leagueId": 7,
       "home": "Real Betis",
       "away": "Como",
-      "kickoff": "2026-12-09T17:45:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-12-09T17:45:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "period": "2nd_half",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": 76,
+      "homeScore": 0,
+      "awayScore": 0,
+      "actualScorers": [],
+      "scorersVerified": true,
+      "goalIncidents": 0
     },
     {
       "eventId": 601164,
       "leagueId": 7,
       "home": "ŠK Slovan Bratislava",
       "away": "Shakhtar Donetsk",
-      "kickoff": "2026-12-09T17:45:00+00:00",
-      "status": "notstarted",
-      "live": false,
+      "kickoff": "2026-12-09T17:45:00Z",
+      "status": "live",
+      "live": true,
       "completed": false,
-      "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "period": "2nd_half",
+      "updatedAt": "2026-12-09T19:18:43Z",
+      "minute": 76,
+      "homeScore": 0,
+      "awayScore": 3,
+      "actualScorers": [
+        "L. O. Meirelles",
+        "M. Gomes",
+        "Alisson"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 3
     },
     {
       "eventId": 601043,
@@ -4548,7 +4574,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "updatedAt": "2026-12-09T19:18:43Z"
     },
     {
       "eventId": 601052,
@@ -4560,7 +4586,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "updatedAt": "2026-12-09T19:18:43Z"
     },
     {
       "eventId": 601066,
@@ -4572,7 +4598,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "updatedAt": "2026-12-09T19:18:43Z"
     },
     {
       "eventId": 601095,
@@ -4584,7 +4610,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "updatedAt": "2026-12-09T19:18:43Z"
     },
     {
       "eventId": 601118,
@@ -4596,7 +4622,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "updatedAt": "2026-12-09T19:18:43Z"
     },
     {
       "eventId": 601134,
@@ -4608,7 +4634,7 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "updatedAt": "2026-12-09T19:18:43Z"
     },
     {
       "eventId": 601145,
@@ -4620,7 +4646,19 @@
       "live": false,
       "completed": false,
       "period": "",
-      "updatedAt": "2026-12-08T20:54:40Z"
+      "updatedAt": "2026-12-09T19:18:43Z"
+    },
+    {
+      "eventId": 210555,
+      "leagueId": 6,
+      "home": "AJ Auxerre",
+      "away": "Toulouse",
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2026-12-09T19:18:43Z"
     }
   ]
 }

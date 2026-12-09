@@ -2673,8 +2673,12 @@
           "date": "2026-12-12",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": false,
+          "eventId": 210555,
+          "status": "notstarted",
+          "live": false,
+          "lastLiveUpdate": "2026-12-09T19:18:43Z"
         }
       ],
       [
