@@ -1,19 +1,7 @@
 {
-  "updated_at": "2026-12-09T21:35:56.423870+00:00",
+  "updated_at": "2026-12-10T10:43:31.388310+00:00",
   "query": "mercato Ligue 1 when:7d",
   "items": [
-    {
-      "title": "Mercato : Aubameyang déjà de retour en Ligue 1 ? Deux clubs sur le coup - Sport.fr",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGRTRXQ0bnkwNUxObW1XeTVTSW5DWEdlaGQ0OFRCVWp5SDFiUTRIeHVVeHcxaGlhUEpfYkVHb2F4QjRnYjU1VHlNel9fSWxTQkhzNHd4aFBJbXlUM2ZXcUtIWV9abFMta3RuWFR2QWlZUWY0S0RNaWtfZDN1aTdNVVNucXVUeWVzZ21VWW9nTmVrbEk4cXdDSHQyODR1WFhSTWJtYlY4NXhLcjg2WjNN?oc=5",
-      "published": "2026-12-09T15:45:00+00:00",
-      "source": "Sport.fr"
-    },
-    {
-      "title": "Droits TV Ligue 1 : l’OL et l’OM chargent Vincent Labrune et la LFP - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3QzNWtLSDdEMlVnN0RaUVNFTUdGWGZGSkxydklQUHNJR3hZcHVYQ2FBN3V2VlVLTnFtdWM3NnlvMnliTlV1bGRkTWVMcTJVMHcyUGMxSFhNamg2RXU5N0tDR1d3aHFVT0dGcWZhZlctSVE3YVlYNk1HZnJrWS00cWVIYzlxMTF5eHRTT2YwR29QSDhLeXlpa0NfS3BhSFBFUVZLU0NJLXU4Njh3eWtzag?oc=5",
-      "published": "2026-12-09T15:02:12+00:00",
-      "source": "Foot Mercato"
-    },
     {
       "title": "Ligue 1: OL, décision annoncée pour le mercato - Sports.fr",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnlvbEUzZ0Z0OGlWb2E0c3VEOHZuT3Z1OFQ0eEZabF9GcnVFb0QzeXZhS3I3RWowNWtYTmF5MEliUmdhNDhjc0ZTbXNQRE5SaEJMOWxfeXZxSW9NNHJfM2ZhRENOSmZSZWJ2NU1qenBXdnVhWHRZY2dIWkFCV2staVJ1VnpiTHZzbWFkYkNqUmlIZw?oc=5",
@@ -21,22 +9,10 @@
       "source": "Sports.fr"
     },
     {
-      "title": "Le Real Madrid fixe le prix de Vinicius : les 4 infos mercato de lundi - Eurosport",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWTNGNnV6N2xsMXhzTjk1WGNfdWtsc19rbk1kVWhQNXVqaU96T1FiYTlobHh5RHRTajRpOW8zYXV4Ylk1MTU1TVUtdTNXRlJTLU9tZEdzbVFFMk1zMVFtQWxsR1J1aUxnMmRZOXF5OVB2alB4S29wU0NrT2xCWmRBTnl2aVM3V2p3aXk2dEhGb3laSTYzWHV4aFB3eDBiNmVMdFR0V2dGbFJFWFpDbHNIUFNNemZNb0pYR2ZDQnVFamh0Z0ZkdDlyc1pfUlBkVmQ5b0xQZnVyRHI5TkhFWWFVbmpLajZWa19wcWJRdTRJaV9kZVNtcWpNRjdDeDd3Ti14SEwxR2RPbXhjckFRZE96M0pMSUJCTjlMazlqaw?oc=5",
-      "published": "2026-12-07T07:46:00+00:00",
-      "source": "Eurosport"
-    },
-    {
-      "title": "Ligue 1: une bonne nouvelle venue de la DNCG pour Monaco avant le mercato - RMC Sport",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUno2YTRTTmlncXZQUC1rakJOa2hMWTVjMVppRkRrWU0yQWN0SnBURUtEYmFYUVJJaWZ2cm5KbDh4Z3dvaHZzV1EyaDI0V0VMOC1ONTNOUVFLY20wZzFjc3RuNjVpVlAzcXdsUjBFVkRmMjVnNDgwT3hsNlBnbnZTbHJmQXZqNFo2SjB3ZjBRU3c1aFZZNFF3andwcTBpUENxZzhBSkNBV2k5ZVhhQ1dYbmNkdzY1SnBMMFB5TnRGOHpHdVZ0X3lnVEVZUlVqM3Y5V2Nj?oc=5",
-      "published": "2026-12-08T20:59:19+00:00",
-      "source": "RMC Sport"
-    },
-    {
-      "title": "Ligue 1 - Les arbitres des matchs de la 14ème journée de Ligue 1 - MadeInFoot",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGVaLXdMQXk4eGhxYmkzNVpwckJ2ZExMSXF3cFVhdDJBblNTV19BYm9EOVNRV2cxTjBXTlVjZnhuTC0xdGdYNnJIQkRPZ0pvcW1wT2xVTGZSUWZYak1WbVhUS043REp5MlIzQWp3NVJVQWxJa3lRV2tvUHBsQ3FmNzVZM1FHalN6cmdLUVpDUGNGbVpYTXRWdVpGMmhzeW1zM3ZzZEFHQ0NKcTNaaEZjV2xQUmtuSXNiWFBjNk5vSzk?oc=5",
-      "published": "2026-12-08T08:20:00+00:00",
-      "source": "MadeInFoot"
+      "title": "Mercato : Aubameyang déjà de retour en Ligue 1 ? Deux clubs sur le coup - Sport.fr",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGRTRXQ0bnkwNUxObW1XeTVTSW5DWEdlaGQ0OFRCVWp5SDFiUTRIeHVVeHcxaGlhUEpfYkVHb2F4QjRnYjU1VHlNel9fSWxTQkhzNHd4aFBJbXlUM2ZXcUtIWV9abFMta3RuWFR2QWlZUWY0S0RNaWtfZDN1aTdNVVNucXVUeWVzZ21VWW9nTmVrbEk4cXdDSHQyODR1WFhSTWJtYlY4NXhLcjg2WjNN?oc=5",
+      "published": "2026-12-09T15:45:00+00:00",
+      "source": "Sport.fr"
     },
     {
       "title": "Mercato : Pierre-Emerick Aubameyang ne laisse pas insensible 2 clubs de Ligue 1 - Foot Mercato",
@@ -45,21 +21,39 @@
       "source": "Foot Mercato"
     },
     {
-      "title": "Transferts - Arnaud Pouille proche d'un départ de Rennes (Ligue 1), Olivier Cloarec favori pour le remplacer - Eurosport",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNakFsakxwZC0wc3RTZGM4bHVJc1pIWm9XUmNzQzZ6LUdnMlE3YnNlTVdnNWFibGZTR3d1Q0dVTG1wQ1BXU2hkWFBwRENWWFFZd1BQNVRoWGhGNExCZVZLM1FMWFl3NHpwZTBNVmJxOGFLUjZTU0pJcUNLd05zSEVKclp2UnAtQ0loVFdRQldsU0doSzl4VWJzRkxtLTdMUzM1eE0wZXNnOXhXVVhmUDlLY1F5WXNPN3hQRjdjWEFTNk1NZElKaXBBSmJoUm1JSHJxN0I1bjg2SUVXdVZYWTRrTjRYaV9pZlYzZTQtQnZtRjF0Qi1jZHpoLWdSRWd1WkNBYng4RWZIaENxUQ?oc=5",
-      "published": "2026-12-08T17:40:00+00:00",
+      "title": "Ligue 1: une bonne nouvelle venue de la DNCG pour Monaco avant le mercato - RMC Sport",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUno2YTRTTmlncXZQUC1rakJOa2hMWTVjMVppRkRrWU0yQWN0SnBURUtEYmFYUVJJaWZ2cm5KbDh4Z3dvaHZzV1EyaDI0V0VMOC1ONTNOUVFLY20wZzFjc3RuNjVpVlAzcXdsUjBFVkRmMjVnNDgwT3hsNlBnbnZTbHJmQXZqNFo2SjB3ZjBRU3c1aFZZNFF3andwcTBpUENxZzhBSkNBV2k5ZVhhQ1dYbmNkdzY1SnBMMFB5TnRGOHpHdVZ0X3lnVEVZUlVqM3Y5V2Nj?oc=5",
+      "published": "2026-12-08T20:59:19+00:00",
+      "source": "RMC Sport"
+    },
+    {
+      "title": "Le Real Madrid fixe le prix de Vinicius : les 4 infos mercato de lundi - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWTNGNnV6N2xsMXhzTjk1WGNfdWtsc19rbk1kVWhQNXVqaU96T1FiYTlobHh5RHRTajRpOW8zYXV4Ylk1MTU1TVUtdTNXRlJTLU9tZEdzbVFFMk1zMVFtQWxsR1J1aUxnMmRZOXF5OVB2alB4S29wU0NrT2xCWmRBTnl2aVM3V2p3aXk2dEhGb3laSTYzWHV4aFB3eDBiNmVMdFR0V2dGbFJFWFpDbHNIUFNNemZNb0pYR2ZDQnVFamh0Z0ZkdDlyc1pfUlBkVmQ5b0xQZnVyRHI5TkhFWWFVbmpLajZWa19wcWJRdTRJaV9kZVNtcWpNRjdDeDd3Ti14SEwxR2RPbXhjckFRZE96M0pMSUJCTjlMazlqaw?oc=5",
+      "published": "2026-12-07T12:50:00+00:00",
       "source": "Eurosport"
     },
     {
-      "title": "Droits TV Ligue 1 : la LFP reporte sa décision pour l’attribution de la Ligue 1 pour 2027-2032 - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdGZxcjZ3dWN4SnlKbE9mUEZLYXRDYVppOGtZaW5GVGFZbmZsVHluT0tWck9YdnE0MFJMMFpVSjU1Z01FdkQ2cUFiMlRIYjAwaDJfX29xRGR2VmlsOHA1aW5XQ3hieGhTc1V0ZUJaM1hPcUN6Zk5PMEtKS0gxSUlwR29TakFfZ0wzV05fNTlOR29GdXlWc2lQRjItMG9GUDk0a3NESXE2NGtCXzZjMzVDOTFKWGNZZGNMdTNMTGI1TXFHUXJyZlJWVG80WUdYakE3WGoyNFU1OA?oc=5",
-      "published": "2026-12-04T21:46:15+00:00",
+      "title": "Ligue 1 - Les arbitres des matchs de la 14ème journée de Ligue 1 - MadeInFoot",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGVaLXdMQXk4eGhxYmkzNVpwckJ2ZExMSXF3cFVhdDJBblNTV19BYm9EOVNRV2cxTjBXTlVjZnhuTC0xdGdYNnJIQkRPZ0pvcW1wT2xVTGZSUWZYak1WbVhUS043REp5MlIzQWp3NVJVQWxJa3lRV2tvUHBsQ3FmNzVZM1FHalN6cmdLUVpDUGNGbVpYTXRWdVpGMmhzeW1zM3ZzZEFHQ0NKcTNaaEZjV2xQUmtuSXNiWFBjNk5vSzk?oc=5",
+      "published": "2026-12-08T08:20:00+00:00",
+      "source": "MadeInFoot"
+    },
+    {
+      "title": "Droits TV Ligue 1 : l’OL et l’OM chargent Vincent Labrune et la LFP - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3QzNWtLSDdEMlVnN0RaUVNFTUdGWGZGSkxydklQUHNJR3hZcHVYQ2FBN3V2VlVLTnFtdWM3NnlvMnliTlV1bGRkTWVMcTJVMHcyUGMxSFhNamg2RXU5N0tDR1d3aHFVT0dGcWZhZlctSVE3YVlYNk1HZnJrWS00cWVIYzlxMTF5eHRTT2YwR29QSDhLeXlpa0NfS3BhSFBFUVZLU0NJLXU4Njh3eWtzag?oc=5",
+      "published": "2026-12-10T08:46:02+00:00",
       "source": "Foot Mercato"
     },
     {
-      "title": "Le Barça rêve d'Upamecano : Les 5 infos mercato de vendredi - Eurosport",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNb2lkTld3ZlNPU0ZUdTRhc1hHSGNHRlFQU3BuYmtxcVo3RUdOVGFvUmUtcFZYNi0wdmFiNmN0OHRiRVJaREpyQ3hNczVQck5Felk1SFBxTjhSM2RyLUVlSWR5ZFdLVGJ4djY5dVNfc2tCY0t1SmZPVUs4QTZUb3Q3TjNhX25QUDNfcF9MSjJvQ0h2b1ktc0lrYVYwZEVpX2hmeUN3Q3lQRXkwd0hralJDQ21hQW11ZFIzS1pULXUwNFpFOEh4RTFKNnJWSWJsQ1FGME1lRHhvaTVDSnRaX3dJSVBWd1ZIUkIxQXQ0TWttaDVkUGtCWjBZRV8tazZEQ1dTWGFj?oc=5",
-      "published": "2026-12-04T07:22:00+00:00",
+      "title": "Mercato : Deux clubs de Ligue 1 font une proposition à Aubameyang pour janvier ! - Sport.fr",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTNXMU5hUjhMZHB1bXotb2NYYWJHRWN3YzdjM1lvdHo4TVFDSHVDcDVxRHNQd2hSdXhJbEM3d05ldmo2WFFTSk9TWUlCeFFtd0RJbnVVenB5OEUyMzBoUVlSRUVMMVA3a2pVRFU0akpaZmFOR2Q4dDJWcVN2Tjl2TTlRVElQNTZrRFpxUXB1YWhJd0tGdVZ4LTJJZFFBY3FMNWpwZUg1QlhfQUE2bmU2ejVRVjV5cVRGWUhR?oc=5",
+      "published": "2026-12-10T09:32:00+00:00",
+      "source": "Sport.fr"
+    },
+    {
+      "title": "Transferts - Arnaud Pouille proche d'un départ de Rennes (Ligue 1), Olivier Cloarec favori pour le remplacer - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNakFsakxwZC0wc3RTZGM4bHVJc1pIWm9XUmNzQzZ6LUdnMlE3YnNlTVdnNWFibGZTR3d1Q0dVTG1wQ1BXU2hkWFBwRENWWFFZd1BQNVRoWGhGNExCZVZLM1FMWFl3NHpwZTBNVmJxOGFLUjZTU0pJcUNLd05zSEVKclp2UnAtQ0loVFdRQldsU0doSzl4VWJzRkxtLTdMUzM1eE0wZXNnOXhXVVhmUDlLY1F5WXNPN3hQRjdjWEFTNk1NZElKaXBBSmJoUm1JSHJxN0I1bjg2SUVXdVZYWTRrTjRYaV9pZlYzZTQtQnZtRjF0Qi1jZHpoLWdSRWd1WkNBYng4RWZIaENxUQ?oc=5",
+      "published": "2026-12-08T17:40:00+00:00",
       "source": "Eurosport"
     },
     {
@@ -69,9 +63,15 @@
       "source": "Foot Mercato"
     },
     {
-      "title": "Droits TV : la Ligue 1 est de moins en moins regardée en France - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlZ4dWdJbVV4RnRWMWd4YVh5ZE1fV3FKQnM5NFpqb2haSnlnVjRBRlBWVlcyU2QwcC05UnZoaVJ2R25GT1BiNjRZQXhYTHc1eVg2bmhqbzFmZmp4NkV6cHF6ejFwTjVIOUVjNlRqM3BaWjJYWnpNOG9LWi1GZmVtZ3ZBbUZpT0UyamozVy1YNmMyR1Q0NTU3LS1WbWVyZnZhVVhEaE1NN0FUQ2pUcW9r?oc=5",
-      "published": "2026-12-05T17:32:39+00:00",
+      "title": "Le Barça rêve d'Upamecano : Les 5 infos mercato de vendredi - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNb2lkTld3ZlNPU0ZUdTRhc1hHSGNHRlFQU3BuYmtxcVo3RUdOVGFvUmUtcFZYNi0wdmFiNmN0OHRiRVJaREpyQ3hNczVQck5Felk1SFBxTjhSM2RyLUVlSWR5ZFdLVGJ4djY5dVNfc2tCY0t1SmZPVUs4QTZUb3Q3TjNhX25QUDNfcF9MSjJvQ0h2b1ktc0lrYVYwZEVpX2hmeUN3Q3lQRXkwd0hralJDQ21hQW11ZFIzS1pULXUwNFpFOEh4RTFKNnJWSWJsQ1FGME1lRHhvaTVDSnRaX3dJSVBWd1ZIUkIxQXQ0TWttaDVkUGtCWjBZRV8tazZEQ1dTWGFj?oc=5",
+      "published": "2026-12-04T07:22:00+00:00",
+      "source": "Eurosport"
+    },
+    {
+      "title": "Droits TV Ligue 1 : la LFP reporte sa décision pour l’attribution de la Ligue 1 pour 2027-2032 - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdGZxcjZ3dWN4SnlKbE9mUEZLYXRDYVppOGtZaW5GVGFZbmZsVHluT0tWck9YdnE0MFJMMFpVSjU1Z01FdkQ2cUFiMlRIYjAwaDJfX29xRGR2VmlsOHA1aW5XQ3hieGhTc1V0ZUJaM1hPcUN6Zk5PMEtKS0gxSUlwR29TakFfZ0wzV05fNTlOR29GdXlWc2lQRjItMG9GUDk0a3NESXE2NGtCXzZjMzVDOTFKWGNZZGNMdTNMTGI1TXFHUXJyZlJWVG80WUdYakE3WGoyNFU1OA?oc=5",
+      "published": "2026-12-04T21:46:15+00:00",
       "source": "Foot Mercato"
     }
   ]
