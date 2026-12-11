@@ -1,13 +1,7 @@
 {
-  "updated_at": "2026-12-11T06:06:18.721948+00:00",
+  "updated_at": "2026-12-11T23:51:54.527136+00:00",
   "query": "mercato Ligue 1 when:7d",
   "items": [
-    {
-      "title": "Ligue 1: OL, décision annoncée pour le mercato - Sports.fr",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnlvbEUzZ0Z0OGlWb2E0c3VEOHZuT3Z1OFQ0eEZabF9GcnVFb0QzeXZhS3I3RWowNWtYTmF5MEliUmdhNDhjc0ZTbXNQRE5SaEJMOWxfeXZxSW9NNHJfM2ZhRENOSmZSZWJ2NU1qenBXdnVhWHRZY2dIWkFCV2staVJ1VnpiTHZzbWFkYkNqUmlIZw?oc=5",
-      "published": "2026-12-09T15:45:48+00:00",
-      "source": "Sports.fr"
-    },
     {
       "title": "Mercato : Aubameyang déjà de retour en Ligue 1 ? Deux clubs sur le coup - Sport.fr",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGRTRXQ0bnkwNUxObW1XeTVTSW5DWEdlaGQ0OFRCVWp5SDFiUTRIeHVVeHcxaGlhUEpfYkVHb2F4QjRnYjU1VHlNel9fSWxTQkhzNHd4aFBJbXlUM2ZXcUtIWV9abFMta3RuWFR2QWlZUWY0S0RNaWtfZDN1aTdNVVNucXVUeWVzZ21VWW9nTmVrbEk4cXdDSHQyODR1WFhSTWJtYlY4NXhLcjg2WjNN?oc=5",
@@ -15,10 +9,22 @@
       "source": "Sport.fr"
     },
     {
+      "title": "Ligue 1: OL, décision annoncée pour le mercato - Sports.fr",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnlvbEUzZ0Z0OGlWb2E0c3VEOHZuT3Z1OFQ0eEZabF9GcnVFb0QzeXZhS3I3RWowNWtYTmF5MEliUmdhNDhjc0ZTbXNQRE5SaEJMOWxfeXZxSW9NNHJfM2ZhRENOSmZSZWJ2NU1qenBXdnVhWHRZY2dIWkFCV2staVJ1VnpiTHZzbWFkYkNqUmlIZw?oc=5",
+      "published": "2026-12-09T15:45:48+00:00",
+      "source": "Sports.fr"
+    },
+    {
       "title": "Mercato : Pierre-Emerick Aubameyang ne laisse pas insensible 2 clubs de Ligue 1 - Foot Mercato",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzVMbF9pOHFtLU1aZWd0cFItYXgwYmV4eV9DZmNZcVA2cHRVQjlzY0ktSzBJTERreHVzbmhCZUlvUzNMQUZoLW9FSkRFemJ5cmgySko4S3RsNGdBY2RZeFF3SGgwQTFGNnY0cWd6VmR4by1EVEJzSHpVN1NnWnh0M3ZHN2hxVURBSERrVmlVclVYZmR3Mmh5R3ZFNW9laDJVa2Z2UGQxWWgwWGZxb2VfNVJXX1lKOElCS2pXQU1CQTBiX1h5?oc=5",
-      "published": "2026-12-10T09:53:02+00:00",
+      "published": "2026-12-09T11:45:46+00:00",
       "source": "Foot Mercato"
+    },
+    {
+      "title": "Le Real Madrid fixe le prix de Vinicius : les 4 infos mercato de lundi - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWTNGNnV6N2xsMXhzTjk1WGNfdWtsc19rbk1kVWhQNXVqaU96T1FiYTlobHh5RHRTajRpOW8zYXV4Ylk1MTU1TVUtdTNXRlJTLU9tZEdzbVFFMk1zMVFtQWxsR1J1aUxnMmRZOXF5OVB2alB4S29wU0NrT2xCWmRBTnl2aVM3V2p3aXk2dEhGb3laSTYzWHV4aFB3eDBiNmVMdFR0V2dGbFJFWFpDbHNIUFNNemZNb0pYR2ZDQnVFamh0Z0ZkdDlyc1pfUlBkVmQ5b0xQZnVyRHI5TkhFWWFVbmpLajZWa19wcWJRdTRJaV9kZVNtcWpNRjdDeDd3Ti14SEwxR2RPbXhjckFRZE96M0pMSUJCTjlMazlqaw?oc=5",
+      "published": "2026-12-07T12:50:00+00:00",
+      "source": "Eurosport"
     },
     {
       "title": "Ligue 1: une bonne nouvelle venue de la DNCG pour Monaco avant le mercato - RMC Sport",
@@ -27,34 +33,22 @@
       "source": "RMC Sport"
     },
     {
-      "title": "Mercato : Aubameyang pourrait faire son retour en Ligue 1 - Peuple-Vert.fr",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JaHVSRXpLRzRLYVZsanlSZGZNdTdjZENZdTRoc2x5MzR1YmJSUHFSOGVINzFwVFA2RUNKd0xsVzF5djJQSnFLNGZjUHh3VHItR2EyTVFtc0NUT19Udko4d2Vud3NiTzFKTGE3VWM5UEZCNmNBUjZUbVBDWGtQdw?oc=5",
-      "published": "2026-12-10T08:06:10+00:00",
-      "source": "Peuple-Vert.fr"
-    },
-    {
-      "title": "PSG : ambitions, mercato… Pourquoi l’éclosion de Mika Godts pourrait tout changer - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ28yTkhkRHViaWxfZHlpRmhVMW1sWk51SE5RS3Y1Wlp3MWpUQ1lKdmd5aUxLY0hKdzdwVmY5QXNJcHZQVlhNNGdhd2VzZ3lHaFBuek95VTBvdVYtMTFrRXRSWG1DUXgyLVc1eVlTYjA0SEVXV255X0tYQ0ZqXzhTaGdFTmtETVoyZl9UMy02cWhQeXhQRjJWeEQ5NlZOWnJNQlFrZW1zT0QtNVV4TmNCYTc0T09UYzBEYjNkMmxqYktSaHdBS1RaT0ZVNTRjdFU?oc=5",
-      "published": "2026-12-04T06:22:04+00:00",
-      "source": "Le Figaro"
-    },
-    {
-      "title": "Droits TV - Que vont toucher les clubs de Ligue 1 à partir de la saison 2027-2028 grâce à beIN Sports ? - MadeInFoot",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYTd5Z3B6Y1dfNHoxdS1VSnlMc3QxcVVrQi1zUUtiVnJodm5TWGNPMTNwWXJIRENIXzI2d2RRMTYzeS1CMjZaOG14eHBGTno2dXBXNWVPYmVScjNTUlB6bGZUZmxFQ1RVTnlkV1FHM0E0eU1KY21YdGN0ajIzZXUzZ1FlN3J0OU1kQkVhRkd5eGlIRm10d3loSVJ3cFJ6Um9uUWdWVlBSWG5DZ2w3MndmVG84VF9qWnctYm5QbjJENjlBZjhOaW9oTlBKOGNZSHd5YlVsSE5ETENWOGRWNU9JdDJwblRzb3U2bjAxWWtuUmJMZw?oc=5",
-      "published": "2026-12-09T08:00:00+00:00",
-      "source": "MadeInFoot"
-    },
-    {
       "title": "Mercato : Deux clubs de Ligue 1 font une proposition à Aubameyang pour janvier ! - Sport.fr",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTNXMU5hUjhMZHB1bXotb2NYYWJHRWN3YzdjM1lvdHo4TVFDSHVDcDVxRHNQd2hSdXhJbEM3d05ldmo2WFFTSk9TWUlCeFFtd0RJbnVVenB5OEUyMzBoUVlSRUVMMVA3a2pVRFU0akpaZmFOR2Q4dDJWcVN2Tjl2TTlRVElQNTZrRFpxUXB1YWhJd0tGdVZ4LTJJZFFBY3FMNWpwZUg1QlhfQUE2bmU2ejVRVjV5cVRGWUhR?oc=5",
       "published": "2026-12-10T09:32:00+00:00",
       "source": "Sport.fr"
     },
     {
-      "title": "Droits TV Ligue 1 : la LFP reporte sa décision pour l’attribution de la Ligue 1 pour 2027-2032 - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdGZxcjZ3dWN4SnlKbE9mUEZLYXRDYVppOGtZaW5GVGFZbmZsVHluT0tWck9YdnE0MFJMMFpVSjU1Z01FdkQ2cUFiMlRIYjAwaDJfX29xRGR2VmlsOHA1aW5XQ3hieGhTc1V0ZUJaM1hPcUN6Zk5PMEtKS0gxSUlwR29TakFfZ0wzV05fNTlOR29GdXlWc2lQRjItMG9GUDk0a3NESXE2NGtCXzZjMzVDOTFKWGNZZGNMdTNMTGI1TXFHUXJyZlJWVG80WUdYakE3WGoyNFU1OA?oc=5",
-      "published": "2026-12-04T21:46:15+00:00",
+      "title": "Droits TV : la LFP a choisi beIN Sports comme nouveau diffuseur de la Ligue 1 ! - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQktYYVh5UVdTT0lDc0lON1JabldzTm9PcF8tMDg5THZRVndPeS1iTmoxUFUzYm9HdVpIaHZPVVJQSGZIc29lRUZtWDhMdlNlaHc4Q04xQkJoTHNkcko4MzV5bXJmMG5UQUg0b2htWG5qTUFnWEhId1BOcU8wb1Rlbm1hUGhGMXJEVzRGWTIxMFZLSFFpWUFROXF4S3hCSDJCSlNwdGo5XzFUYnFtNlljZUZSclI3YjkzSEhvUU5mWEVDZw?oc=5",
+      "published": "2026-12-09T16:18:32+00:00",
       "source": "Foot Mercato"
+    },
+    {
+      "title": "Regragui et Rennes, ce serait imminent - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVWhicVFUY2lRdkZ0Z2FSVFZGX3VrdF8yRkxaUlREZUI4cnJPakRjenhPV1lxTlZUcEdSSzdpcnZiUVozYmZGVFloV3cxcmN4TnNFUHY5WkJ5bnV4QTFkN1dWUlpZSlJHQVpMQTh4Zk9hVndtaUZLZWQ1Rm9JU0FGUDFVRUR3dG4zMjJuVmRseEk4cllla1dwbnBtR0tFRkNNWkY2bTZJZ05RMDFHSkR3UkRsTDNOT0FES2ozSllCX2xLd3B5amV3Q1g1blBRV2FNTTJURmFnSDBzam9zQU56TzlRUTREUmV1ckZFcTZ1Ny1uTWgyM3RocDRBdGdrNlNVMWFpWnFUbFRtSGZROUloYlVBbWFrWjRxcXMxaUx5Mkd6YV9BTW5uMTdEQU9mU2Nhc1lJZndHVQ?oc=5",
+      "published": "2026-12-10T21:23:00+00:00",
+      "source": "Eurosport"
     },
     {
       "title": "Mercato Stade Rennais : Le remplaçant de Lepaul trouvé en Ligue 1 - Sport.fr",
@@ -63,15 +57,21 @@
       "source": "Sport.fr"
     },
     {
-      "title": "Droits TV Ligue 1 : l’OL et l’OM chargent Vincent Labrune et la LFP - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3QzNWtLSDdEMlVnN0RaUVNFTUdGWGZGSkxydklQUHNJR3hZcHVYQ2FBN3V2VlVLTnFtdWM3NnlvMnliTlV1bGRkTWVMcTJVMHcyUGMxSFhNamg2RXU5N0tDR1d3aHFVT0dGcWZhZlctSVE3YVlYNk1HZnJrWS00cWVIYzlxMTF5eHRTT2YwR29QSDhLeXlpa0NfS3BhSFBFUVZLU0NJLXU4Njh3eWtzag?oc=5",
-      "published": "2026-12-09T15:02:12+00:00",
+      "title": "Droits TV : beIN Sports fait un gros effort pour récupérer la Ligue 1 - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2w3NnNsaUY3dF9rWTdIWGpIN1I4RWdScWc1eS1oQUs0UmdfUkhidVdFTFdsdHhFWEw1a2x0MmpwRjQ5X1BFOGFyZmtwc3VNT0ZMN3pzU3FpdHhqUzVILTBpN0hWWGxzS1oyQm03TUpWZlRCZlJNeVhQWDZVQ0YxNDhXWWNKcXRJS2lKRlRDNzRzQV9QcFNLWk9lMmFybGdENXRrblh2cEYxWUxOdmNhajRUVFFIYlU?oc=5",
+      "published": "2026-12-09T17:30:01+00:00",
       "source": "Foot Mercato"
     },
     {
-      "title": "Droits TV : beIN Sports fait un gros effort pour récupérer la Ligue 1 - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2w3NnNsaUY3dF9rWTdIWGpIN1I4RWdScWc1eS1oQUs0UmdfUkhidVdFTFdsdHhFWEw1a2x0MmpwRjQ5X1BFOGFyZmtwc3VNT0ZMN3pzU3FpdHhqUzVILTBpN0hWWGxzS1oyQm03TUpWZlRCZlJNeVhQWDZVQ0YxNDhXWWNKcXRJS2lKRlRDNzRzQV9QcFNLWk9lMmFybGdENXRrblh2cEYxWUxOdmNhajRUVFFIYlU?oc=5",
-      "published": "2026-12-08T10:00:19+00:00",
+      "title": "Droits TV : la Ligue 1 est de moins en moins regardée en France - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlZ4dWdJbVV4RnRWMWd4YVh5ZE1fV3FKQnM5NFpqb2haSnlnVjRBRlBWVlcyU2QwcC05UnZoaVJ2R25GT1BiNjRZQXhYTHc1eVg2bmhqbzFmZmp4NkV6cHF6ejFwTjVIOUVjNlRqM3BaWjJYWnpNOG9LWi1GZmVtZ3ZBbUZpT0UyamozVy1YNmMyR1Q0NTU3LS1WbWVyZnZhVVhEaE1NN0FUQ2pUcW9r?oc=5",
+      "published": "2026-12-05T17:32:39+00:00",
+      "source": "Foot Mercato"
+    },
+    {
+      "title": "Droits TV : un autre gros club de Ligue 1 cartonne la LFP - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObTRLMl8zUkdfcGxEMmtrdkR2czRfRmJLM3IyYkdUUkswbmJ5MnhZQTNsaXRTYkd0N3IxVDdkalAtNXdaM3pRRlZvRTg0bllYT0h4Qmk2cGZKNHhnNktlOTZ0MnVHdXJhN2R6OUtMdVZldEJmWDNtU2FpTmtLazd3bjkzemZuM0N4M3Fkc3BqanZMN1VERmJydUdVN2NhbV9ZMGZoY1NsTQ?oc=5",
+      "published": "2026-12-11T08:18:32+00:00",
       "source": "Foot Mercato"
     }
   ]
