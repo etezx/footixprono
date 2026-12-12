@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:19:19.550217+00:00",
+  "updated_at": "2026-12-12T20:59:16.268198+00:00",
   "source": "ESPN rosters · milieux et attaquants",
   "clubs": {
     "OLYMPIQUE DE MARSEILLE": [
@@ -169,6 +169,7 @@
       "Mezian Soares",
       "Michaël Cuisance",
       "Michal Skoras",
+      "Moussa Diarra",
       "Odsonne Édouard",
       "Thorgan Hazard",
       "Yassine Titraoui"
@@ -339,5 +340,5 @@
     ]
   },
   "clubs_updated": 18,
-  "players_fetched": 299
+  "players_fetched": 300
 }
