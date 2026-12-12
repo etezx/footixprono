@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:51:23.499005+00:00",
+  "updated_at": "2026-12-12T11:04:00.539486+00:00",
   "source": "ESPN public soccer feed",
   "teams": [
     {
@@ -123,6 +123,18 @@
       "last5": []
     },
     {
+      "club": "Toulouse",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "p": 14,
+      "w": 4,
+      "d": 6,
+      "l": 4,
+      "gf": 20,
+      "ga": 20,
+      "pts": 18,
+      "last5": []
+    },
+    {
       "club": "Lens",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "p": 13,
@@ -130,18 +142,6 @@
       "d": 2,
       "l": 6,
       "gf": 23,
-      "ga": 19,
-      "pts": 17,
-      "last5": []
-    },
-    {
-      "club": "Toulouse",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-      "p": 13,
-      "w": 4,
-      "d": 5,
-      "l": 4,
-      "gf": 19,
       "ga": 19,
       "pts": 17,
       "last5": []
@@ -173,13 +173,13 @@
     {
       "club": "AJ Auxerre",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-      "p": 13,
+      "p": 14,
       "w": 3,
-      "d": 3,
+      "d": 4,
       "l": 7,
-      "gf": 15,
-      "ga": 28,
-      "pts": 12,
+      "gf": 16,
+      "ga": 29,
+      "pts": 13,
       "last5": []
     },
     {
