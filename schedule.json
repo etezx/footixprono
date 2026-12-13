@@ -2662,8 +2662,19 @@
           "date": "2026-12-12",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": true,
+          "eventId": 210554,
+          "status": "finished",
+          "live": false,
+          "period": "FT",
+          "homeScore": 1,
+          "awayScore": 0,
+          "actualScorers": [
+            "A. E. Ouazzani"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-13T13:47:55Z"
         }
       ],
       [
@@ -2674,11 +2685,19 @@
           "time": "21:00",
           "official": true,
           "source": "bsd",
-          "completed": false,
+          "completed": true,
           "eventId": 210555,
-          "status": "notstarted",
+          "status": "finished",
           "live": false,
-          "lastLiveUpdate": "2026-12-09T19:18:43Z"
+          "lastLiveUpdate": "2026-12-13T13:47:55Z",
+          "period": "FT",
+          "homeScore": 1,
+          "awayScore": 1,
+          "actualScorers": [
+            "C. Tapé",
+            "I. Diallo"
+          ],
+          "scorersVerified": true
         }
       ],
       [
@@ -2688,8 +2707,19 @@
           "date": "2026-12-12",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": true,
+          "eventId": 210561,
+          "status": "finished",
+          "live": false,
+          "period": "FT",
+          "homeScore": 0,
+          "awayScore": 1,
+          "actualScorers": [
+            "K. Diawara"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-13T13:47:55Z"
         }
       ],
       [
@@ -2699,8 +2729,20 @@
           "date": "2026-12-12",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": true,
+          "eventId": 210556,
+          "status": "finished",
+          "live": false,
+          "period": "FT",
+          "homeScore": 2,
+          "awayScore": 0,
+          "actualScorers": [
+            "I. Bouneb",
+            "J. Maja"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-13T13:47:55Z"
         }
       ],
       [
@@ -2721,8 +2763,12 @@
           "date": "2026-12-13",
           "time": "20:45",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": false,
+          "eventId": 210559,
+          "status": "notstarted",
+          "live": false,
+          "lastLiveUpdate": "2026-12-13T13:47:55Z"
         }
       ],
       [
@@ -2732,8 +2778,21 @@
           "date": "2026-12-12",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": true,
+          "eventId": 210558,
+          "status": "finished",
+          "live": false,
+          "period": "FT",
+          "homeScore": 1,
+          "awayScore": 2,
+          "actualScorers": [
+            "J. Clauss",
+            "S. Baidoo",
+            "F. Sotoca"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-13T13:47:55Z"
         }
       ],
       [
@@ -2743,13 +2802,33 @@
           "date": "2026-12-12",
           "time": "21:00",
           "official": true,
-          "source": "ESPN public scoreboard",
-          "completed": false
+          "source": "bsd",
+          "completed": true,
+          "eventId": 210560,
+          "status": "finished",
+          "live": false,
+          "period": "FT",
+          "homeScore": 2,
+          "awayScore": 0,
+          "actualScorers": [
+            "Q. Ndjantou",
+            "Vitinha"
+          ],
+          "scorersVerified": true,
+          "lastLiveUpdate": "2026-12-13T13:47:55Z"
         }
       ],
       [
         "STADE RENNAIS FC",
-        "AS MONACO"
+        "AS MONACO",
+        {
+          "source": "bsd",
+          "eventId": 210562,
+          "status": "notstarted",
+          "live": false,
+          "completed": false,
+          "lastLiveUpdate": "2026-12-13T13:47:55Z"
+        }
       ]
     ]
   },
