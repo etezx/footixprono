@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:16:34.275054+00:00",
+  "updated_at": "2026-12-17T11:52:33.229751+00:00",
   "source": "ESPN rosters · milieux et attaquants",
   "clubs": {
     "OLYMPIQUE DE MARSEILLE": [
@@ -270,11 +270,13 @@
     ],
     "TOULOUSE FC": [
       "Abu Francis",
+      "Adam El Ouali",
       "Alexis Vossah",
       "Aron Donnum",
       "Aymen Ammaouch",
       "Casper Tengstedt",
       "Cristian Cásseres Jr.",
+      "Darris Zema",
       "Ilyas Azizi",
       "Jacen Russell-Rowe",
       "Julián Vignolo",
@@ -284,7 +286,8 @@
       "Rafik Messali",
       "Santiago Hidalgo",
       "Sion Oppong",
-      "Thomas Jørgensen"
+      "Thomas Jørgensen",
+      "Wassim Dardake"
     ],
     "OLYMPIQUE LYONNAIS": [
       "Adil Hamdani",
@@ -341,5 +344,5 @@
     ]
   },
   "clubs_updated": 18,
-  "players_fetched": 301
+  "players_fetched": 304
 }
