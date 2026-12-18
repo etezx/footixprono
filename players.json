@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:52:33.229751+00:00",
+  "updated_at": "2026-12-18T11:33:54.145912+00:00",
   "source": "ESPN rosters · milieux et attaquants",
   "clubs": {
     "OLYMPIQUE DE MARSEILLE": [
@@ -127,7 +127,7 @@
       "Adnane Hamza Kharroubi",
       "Alexandre Lauray",
       "Antoine Rabillard",
-      "Brahimi Bilal",
+      "Bilal Brahimi",
       "Dame Guèye",
       "Daouda Traoré",
       "Edwin Quarshie",
@@ -154,7 +154,6 @@
       "Ludovic Ajorque",
       "Mama Baldé",
       "Mamady Diambou",
-      "Mathis Lainé",
       "Noah Edjouma",
       "Pathé Mboup"
     ],
@@ -170,6 +169,7 @@
       "Mezian Soares",
       "Michaël Cuisance",
       "Michal Skoras",
+      "Moussa Diarra",
       "Odsonne Édouard",
       "Thorgan Hazard",
       "Yassine Titraoui"
@@ -314,6 +314,7 @@
       "Christ Batola",
       "Dermane Karim",
       "Hugo Picard",
+      "Ibrahim Traoré",
       "Idrissa Soukouna",
       "Iron Gomis",
       "Jeremy Le Douaron",
@@ -344,5 +345,5 @@
     ]
   },
   "clubs_updated": 18,
-  "players_fetched": 304
+  "players_fetched": 305
 }
