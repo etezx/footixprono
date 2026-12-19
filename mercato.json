@@ -1,13 +1,7 @@
 {
-  "updated_at": "2026-12-19T05:39:50.343616+00:00",
+  "updated_at": "2026-12-19T12:41:53.392386+00:00",
   "query": "mercato Ligue 1 when:7d",
   "items": [
-    {
-      "title": "Mercato : Aubameyang déjà de retour en Ligue 1 ? - Sport.fr",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWdsNlRoX1pxVWNMRTlpNnF4aHU5WGxkMHlieHBaY0VaS0FpZ2dhTGN6c3psQllKRE9pUGU4NC1DdmdMUzZwTG1XcVBBTmhFeVFFcDNFRHlXVmpzbDdPVjRtLWZicEVpNjgxM1lHbmFmdU9FVV9kWnBHcm5iWFJpZF9UV1N0LTdyWFR0ZkU4MzM?oc=5",
-      "published": "2026-12-16T23:45:00+00:00",
-      "source": "Sport.fr"
-    },
     {
       "title": "Droits TV : bientôt plus de magazines en clair sur la Ligue 1 - Foot Mercato",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbERWcTQyck0xMmtPaTlSX1dXSmdsbnlDYzE4NkdmMkVKeW1rSEFGYTVNc0NsUjFxa1JaVldBRS1aNlBPZ0NwM2NVdHpPWXAtTHgwLWJvZzFBNUNHWkMxdVRTd21JMTcwS0xTU0k2WTRtb1RxSDF5RlNOT3pvcnJGc2hFWnlhZWlleGwzV25HdXlEYm9peFV1aXFxb1BCZkhxRlJ5d3BlSVZob0xl?oc=5",
@@ -34,21 +28,9 @@
     },
     {
       "title": "Ligue 1 : actu, transferts et résultats en direct - Onze Mondial",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZVGF3bm5XVjZGRlhJUlJjRkdieGFLaEIwQ2JyTEpxQlNPek83R3JQYXp3QVdZMGlpQjN3ZXluM3F4NUVtNENlaFBTODUzRnFxdGZ2QmdvSks?oc=5",
-      "published": "2026-12-18T17:39:07+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Jem9NZW8xM3owX0cxdEFTb0xJVjg1M2E0SkhxNW9xeGxZY19BNFlXb1lWR3daX2luLW9CVU5kaHVSTHFnR0VuWENwS1gyZlo1VUtSNHJJSDk?oc=5",
+      "published": "2026-12-17T05:37:45+00:00",
       "source": "Onze Mondial"
-    },
-    {
-      "title": "Ligue 1: PSG, une cible du mercato s’éloigne déjà - Sports.fr",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzh4eHZyU2JTb3RfMEVTTlAzRW5nc3picWxYM2RUVFotVjRaaXhzTnF0ck1YQWNUdDZfOFd4NzJ0cGtUUTB0U2tsVnNpQlMyOF91aU1oM0MzekZnRFBIbHJKMXZUTXo4WWpLZmROVzItdXhCNlNhQzZMSUc1TXUzUFdfdFc2VHFBOHNnZDE2dHlTckN4?oc=5",
-      "published": "2026-12-17T18:06:19+00:00",
-      "source": "Sports.fr"
-    },
-    {
-      "title": "Mercato : le classement des effectifs les plus chers de Ligue 1, avec un bond de près de 30 millions pour le TFC - LesViolets.Com",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMERxSC1DWF9sNjlGYXVIcXpJUHljMUV6SHJqUGZhM2UwOFAydXAwejNfNG4yN0RWRnhsb3RvWndKREdVVFpqS24tYkNYclU0N0RGZml4b3pHR1l4ajhIWlFGX0R1X3U2Sng4c3lzOHY2LWlOZ2c4NGRwT1plNzlyVVUxcVJnT3RMNjlIUXpZS0hSTS12NkZEd29TaHRnSGNRUlo5Q1M2Rk1YRGZHbzdhbFp6T3k1RmZKSkJlZWNXc2J4QkdGMm9LaUNuX0kwM3RCUkRuUDV1LWtKNDNnMFU5bUVDU1c2YWM?oc=5",
-      "published": "2026-12-14T17:38:00+00:00",
-      "source": "LesViolets.Com"
     },
     {
       "title": "Mercato : Rennes et le Paris FC doivent-ils recruter pour assommer la concurrence ? - RMC Sport",
@@ -57,22 +39,40 @@
       "source": "RMC Sport"
     },
     {
-      "title": "Mercato : Antonio Nusa bien placé dans la short-list du PSG, à la recherche d'un ailier après les graves blessures de Désiré Doué et de Khvitcha Kvaratskhelia - L'Équipe",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNektDOEg3X1g3cTh6QUs3ek13TzRJTUFneWZCdUFlSC15alpyT0lqUEUxQVVzcVZNOVVCRmN5SG9HOG5lN2JtendHaUhGcDZiTjkwUV9yNDRhOTQtUjZ2bHlLUWFoVGZsNGpFOVNRRXZqYW95bkdVcWlrTUhWTVc3dHdsdGhOblNRNjBiTUtvZ1ZPb1F5Y25Ia1J4UnhOUWg2OU5RcjhHNlhFa0w0WkdRRFdRNGE4c1NBNGxKSTRrN0NoNVBfdFIxUzdMMkIzd2JRdGxCOWEyRWhYVzR0VzZraTBYdWJGZW11NG4walFjQkt4WDhHUFpDSWNxUHNBdG1MazFRZnlnZlA5Q3NYNmc5VFZCNTBtdw?oc=5",
-      "published": "2026-12-14T16:55:13+00:00",
-      "source": "L'Équipe"
+      "title": "Ligue 1: PSG, une cible du mercato s’éloigne déjà - Sports.fr",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzh4eHZyU2JTb3RfMEVTTlAzRW5nc3picWxYM2RUVFotVjRaaXhzTnF0ck1YQWNUdDZfOFd4NzJ0cGtUUTB0U2tsVnNpQlMyOF91aU1oM0MzekZnRFBIbHJKMXZUTXo4WWpLZmROVzItdXhCNlNhQzZMSUc1TXUzUFdfdFc2VHFBOHNnZDE2dHlTckN4?oc=5",
+      "published": "2026-12-17T18:06:19+00:00",
+      "source": "Sports.fr"
     },
     {
-      "title": "Mercato: Romelu Lukaku en Ligue 1, gros coup en préparation - Football.fr",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHpPZGtLdGlvNVpOZk1UaUg5MUJQYVR0ZENGcU5zRXo3NE5oN0s1NDdLTkRzMVVyZVo1cXpibFdCdmFRWWpWRGItYkN4MGJtMXkxZFU5Rm1tTEl5N29wLUNsWGhsUmRhaFBiNndFTlNwYTM5a1dFMUgzcEE4UUxtd0FWNkZPbVJTRmE5NUdWdU1jelE4TWRpUFRYcV9wdmhvdHdF?oc=5",
-      "published": "2026-12-16T05:17:45+00:00",
+      "title": "Mercato: PSG, Lucas Chevalier annoncé dans un autre club de Ligue 1 - Football.fr",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZF9pUTljaE1tMDdzaVJYelNFS0xzVGMxcUFpOFNJOGJSRllrS0g4TXVWVUVvTmZCOUxGdDM1U0RwQzlvOWVObDhleC04SklyUXlBbDh6aU4wVkNhSzhlX0VjeDB3UW9TekRfanpTcTVENVVhLXExTG9tRFBrcWNfMUl0WGQ0RnU0SG9UMUxWZlg0M29DalBfM1I4TUt2dVRpd1VreFFnOU9YbWFCeXc?oc=5",
+      "published": "2026-12-13T10:56:00+00:00",
       "source": "Football.fr"
+    },
+    {
+      "title": "Ligue 1 : la DNCG retire un point à l'OM... mais l'autorise à recruter lors du prochain mercato - TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdW1KWFNSRzNLdDEwTVVXc09URkVVZlQwcGlFeFlnams0MGJxVTFhNExqTDZYOGN2b25qa1dDNktOWHVsYmhWeWpuSTBhVGhoVjAySTNqbVNtemdFdVJSUEI5ckM3MEtqdzhoWnY1UWh2TnpPT244NWF1TmxVM0ZDRXQ5M0dSN3VQUkxwbFh6RkQyRTR3WlY0VEhjZDVjY0xrQllUOTJuMnJJcjk4LWhld2drQ09xYXBPUDNoa2xkeWJhWDEtQTJTQTVJUm4?oc=5",
+      "published": "2026-12-17T21:52:10+00:00",
+      "source": "TF1 Info"
     },
     {
       "title": "Ligue 1 : l’OM réalise un gros coup à Lyon ! - Foot Mercato",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWc0ZUM4eTRmaWRSQ3VBSjNXTU0xSk9wc0twSERjUUxJaFE0Wk5IQkd6b3lBdk01SGR2alU2ZTBBNnp0M1FjTkNpVTRDYzU0dy1yV21ZWnh4cW5uMnRwcDA5ai1DLTllOTBDVTVuakNkLTZjSFFPTkxRaDBFSGgwWVJQR1hLWkxTajlBSDFGU2xWZw?oc=5",
       "published": "2026-12-13T21:38:59+00:00",
       "source": "Foot Mercato"
+    },
+    {
+      "title": "Mercato - OM : un ancien goleador de Ligue 1 à zéro euro visé par Lorenzi ? - Onze Mondial",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEgyQWVYY0dLVm45S3otTXI1dGZaNFJpd3JiZjZadVlLQlNqajBXajl5blpsd1pOY2EyTE9sb3lwa0RkdXViczdVOG9KWFIwYlY5MjlHN1N3ODJlZU9PVHhVcm1FczF1bHptZ3RBMEQ2TVB6V1JUVG90bC0tNUs4bFE4ck13LTVJSDMzU2t5TVMxRjM2Q3lsVXFNak9ZWkV4TXlpMFlXamdsRGc4QUxFYnR5OEFRWTg?oc=5",
+      "published": "2026-12-16T10:32:00+00:00",
+      "source": "Onze Mondial"
+    },
+    {
+      "title": "Mercato: Romelu Lukaku en Ligue 1, gros coup en préparation - Football.fr",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHpPZGtLdGlvNVpOZk1UaUg5MUJQYVR0ZENGcU5zRXo3NE5oN0s1NDdLTkRzMVVyZVo1cXpibFdCdmFRWWpWRGItYkN4MGJtMXkxZFU5Rm1tTEl5N29wLUNsWGhsUmRhaFBiNndFTlNwYTM5a1dFMUgzcEE4UUxtd0FWNkZPbVJTRmE5NUdWdU1jelE4TWRpUFRYcV9wdmhvdHdF?oc=5",
+      "published": "2026-12-16T05:17:45+00:00",
+      "source": "Football.fr"
     }
   ]
 }
