@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:57:42.714049+00:00",
+  "updated_at": "2026-12-20T11:04:18.948532+00:00",
   "source": "ESPN rosters · milieux et attaquants",
   "clubs": {
     "OLYMPIQUE DE MARSEILLE": [
@@ -155,7 +155,8 @@
       "Mama Baldé",
       "Mamady Diambou",
       "Noah Edjouma",
-      "Pathé Mboup"
+      "Pathé Mboup",
+      "Samba Hane Diop"
     ],
     "RC LENS": [
       "Abdallah Sima",
@@ -313,6 +314,7 @@
       "Christ Batola",
       "Dermane Karim",
       "Hugo Picard",
+      "Ibrahim Traoré",
       "Idrissa Soukouna",
       "Iron Gomis",
       "Jeremy Le Douaron",
@@ -343,5 +345,5 @@
     ]
   },
   "clubs_updated": 18,
-  "players_fetched": 303
+  "players_fetched": 305
 }
