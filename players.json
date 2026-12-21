@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:04:18.948532+00:00",
+  "updated_at": "2026-12-21T13:27:56.821311+00:00",
   "source": "ESPN rosters · milieux et attaquants",
   "clubs": {
     "OLYMPIQUE DE MARSEILLE": [
@@ -263,6 +263,7 @@
       "Issa Soumaré",
       "Ludovic Blas",
       "Mahdi Camara",
+      "Melvin Jambry",
       "Mousa Al-Tamari",
       "Przemyslaw Frankowski",
       "Sebastian Szymanski",
@@ -345,5 +346,5 @@
     ]
   },
   "clubs_updated": 18,
-  "players_fetched": 305
+  "players_fetched": 306
 }
