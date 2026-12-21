@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:10:33.539774+00:00",
+  "updated_at": "2026-12-21T16:03:13.348342+00:00",
   "query": "mercato Ligue 1 when:7d",
   "items": [
     {
@@ -27,22 +27,16 @@
       "source": "Ouest-France"
     },
     {
+      "title": "Mercato - OM : un ancien goleador de Ligue 1 à zéro euro visé par Lorenzi ? - Onze Mondial",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEgyQWVYY0dLVm45S3otTXI1dGZaNFJpd3JiZjZadVlLQlNqajBXajl5blpsd1pOY2EyTE9sb3lwa0RkdXViczdVOG9KWFIwYlY5MjlHN1N3ODJlZU9PVHhVcm1FczF1bHptZ3RBMEQ2TVB6V1JUVG90bC0tNUs4bFE4ck13LTVJSDMzU2t5TVMxRjM2Q3lsVXFNak9ZWkV4TXlpMFlXamdsRGc4QUxFYnR5OEFRWTg?oc=5",
+      "published": "2026-12-16T10:32:00+00:00",
+      "source": "Onze Mondial"
+    },
+    {
       "title": "Ligue 1. Prêt « cassé » pour Essugo, dégraissage, opportunités de marché... Quel mercato d'hiver pour le Racing Club de Strasbourg ? - Les Dernières Nouvelles d'Alsace",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQTN1eDVTenJrWWROLVFvbThkWUZHeW9yQXdiUWhONS1YRGVmYkFySGJQSnpoZW5zS2lESmhZZVZ1M3FVLWQ5b09ydTRWbFhkQ0Y1Z2d4dlVYZHZzMjk2Q1h6ekpDQ1RvOENVSDdRUkl3SWdHN19hQUdQdUxZTlRobkloMTBBSEkySHk5ajI3bHYxMTkxNzI1Um1FLU9tTVFNRUd1S1dYLUxOeDFHZGdRQkM1cmdyYXo3a1VzN1ZmWjc0TTloNlZjVThic3ctbUlINzV5OGRuZUxEWDdQVFRMUDlR?oc=5",
       "published": "2026-12-16T05:05:00+00:00",
       "source": "Les Dernières Nouvelles d'Alsace"
-    },
-    {
-      "title": "Ligue 1 : actu, transferts et résultats en direct - Onze Mondial",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RZ0pYcWRlNy1JUmkxRXhCVl9PNnV6Njg3bGQtblZJVW9pZzd6U3dZRktScDFsSlRYbHRjblRXekYwa2xLRDRTQUtLTS1hcDBYWkF0SUN2SXI?oc=5",
-      "published": "2026-12-20T00:08:52+00:00",
-      "source": "Onze Mondial"
-    },
-    {
-      "title": "Ligue 1: PSG, une cible du mercato s’éloigne déjà - Sports.fr",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzh4eHZyU2JTb3RfMEVTTlAzRW5nc3picWxYM2RUVFotVjRaaXhzTnF0ck1YQWNUdDZfOFd4NzJ0cGtUUTB0U2tsVnNpQlMyOF91aU1oM0MzekZnRFBIbHJKMXZUTXo4WWpLZmROVzItdXhCNlNhQzZMSUc1TXUzUFdfdFc2VHFBOHNnZDE2dHlTckN4?oc=5",
-      "published": "2026-12-17T18:06:19+00:00",
-      "source": "Sports.fr"
     },
     {
       "title": "Mercato: Romelu Lukaku en Ligue 1, gros coup en préparation - Football.fr",
@@ -57,10 +51,10 @@
       "source": "LesViolets.Com"
     },
     {
-      "title": "Ligue 1 : « Ce point va nous manquer pour être champion », la sanction de l’OM fait parler - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObEs5M0wyVXE3OGc0SE1xOHZuU2pob1BCTTNxb2l6NTd2U1VySFFSNDFhbGVWS19KSHFVYl9zd1k2VmRYN05UaWtYNk1xMU9paHp1RGpkX3RHbi1XeVRfWjN4aWotNHplSjVYN0ZsOGktb0xwRnR2d2RNYkExVjhzUGFVbllidEdyY0ViNHhadWlYVXNLLXMxQ3g1VGdrZzdMYXJIUW84c3p2cmtKV3AyMlYwQjdiTVZWSW95OW5ZR18zWm1UM1FaOXRjOA?oc=5",
-      "published": "2026-12-18T23:00:00+00:00",
-      "source": "Foot Mercato"
+      "title": "Ligue 1 : la DNCG retire un point à l'OM... mais l'autorise à recruter lors du prochain mercato - TF1 Info",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdW1KWFNSRzNLdDEwTVVXc09URkVVZlQwcGlFeFlnams0MGJxVTFhNExqTDZYOGN2b25qa1dDNktOWHVsYmhWeWpuSTBhVGhoVjAySTNqbVNtemdFdVJSUEI5ckM3MEtqdzhoWnY1UWh2TnpPT244NWF1TmxVM0ZDRXQ5M0dSN3VQUkxwbFh6RkQyRTR3WlY0VEhjZDVjY0xrQllUOTJuMnJJcjk4LWhld2drQ09xYXBPUDNoa2xkeWJhWDEtQTJTQTVJUm4?oc=5",
+      "published": "2026-12-17T21:52:10+00:00",
+      "source": "TF1 Info"
     },
     {
       "title": "Et maintenant, quel mercato pour l'OM ? - Eurosport",
@@ -69,9 +63,15 @@
       "source": "Eurosport"
     },
     {
-      "title": "Mercato - OM : un ancien goleador de Ligue 1 à zéro euro visé par Lorenzi ? - Onze Mondial",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEgyQWVYY0dLVm45S3otTXI1dGZaNFJpd3JiZjZadVlLQlNqajBXajl5blpsd1pOY2EyTE9sb3lwa0RkdXViczdVOG9KWFIwYlY5MjlHN1N3ODJlZU9PVHhVcm1FczF1bHptZ3RBMEQ2TVB6V1JUVG90bC0tNUs4bFE4ck13LTVJSDMzU2t5TVMxRjM2Q3lsVXFNak9ZWkV4TXlpMFlXamdsRGc4QUxFYnR5OEFRWTg?oc=5",
-      "published": "2026-12-16T10:32:00+00:00",
+      "title": "Ligue 1 : « Ce point va nous manquer pour être champion », la sanction de l’OM fait parler - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObEs5M0wyVXE3OGc0SE1xOHZuU2pob1BCTTNxb2l6NTd2U1VySFFSNDFhbGVWS19KSHFVYl9zd1k2VmRYN05UaWtYNk1xMU9paHp1RGpkX3RHbi1XeVRfWjN4aWotNHplSjVYN0ZsOGktb0xwRnR2d2RNYkExVjhzUGFVbllidEdyY0ViNHhadWlYVXNLLXMxQ3g1VGdrZzdMYXJIUW84c3p2cmtKV3AyMlYwQjdiTVZWSW95OW5ZR18zWm1UM1FaOXRjOA?oc=5",
+      "published": "2026-12-18T23:00:00+00:00",
+      "source": "Foot Mercato"
+    },
+    {
+      "title": "Ligue 1 : actu, transferts et résultats en direct - Onze Mondial",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RZ0pYcWRlNy1JUmkxRXhCVl9PNnV6Njg3bGQtblZJVW9pZzd6U3dZRktScDFsSlRYbHRjblRXekYwa2xLRDRTQUtLTS1hcDBYWkF0SUN2SXI?oc=5",
+      "published": "2026-12-20T00:08:52+00:00",
       "source": "Onze Mondial"
     }
   ]
