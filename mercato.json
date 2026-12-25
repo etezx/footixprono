@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-25T06:52:37.549351+00:00",
+  "updated_at": "2026-12-25T15:56:20.551947+00:00",
   "query": "mercato Ligue 1 when:7d",
   "items": [
-    {
-      "title": "Spécial mercato d'hiver : découvrez les tendances pour chaque club de Ligue 1 grâce à notre carte interactive - L'Équipe",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNWEwem1hT21IVTRqZExOZUt3M1M3c0lYV1c2Mk83WndRamhaZHJYUEJrYk5kZGdNU3oxTEJ0LW5PYkdTa2hfcnJ1eUpmMVFKdDhDTmlOWG1aU0NDOW92Z19nSHhoMEdCaVdmYnIwQmVyNGR2S3I0aDJjc2VVQ2d5MUwweGVuc1QxWHh5ajZVenQ1MzBOMlRBQXlib1dtNnFDN0F6a0U1cjV3aVFJMFpQOHZkVWRjT3dOTnk0endWbWl6OXNjQ3B3YTNpZW45cnFfVnZweXhMWjhpMDV5cXpRdnpseVNLclRyWW9HWWctdFhHOEE?oc=5",
-      "published": "2026-12-22T07:00:00+00:00",
-      "source": "L'Équipe"
-    },
-    {
-      "title": "Mercato OL – Lens : Arnaud Kalimuendo de retour en Ligue 1 - Sport.fr",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNempUcjBkWVAwOFJzazZxTnYyX21HejlqTlNIbGluaTY3U0tMWUV4Um1rcENxS2ZqOWlPZVEwOXh2em1BRTBnZzBYWHNTOC1wRlVOT0JxTnoyTm9CZzFmd2NYNFZTNms1THZ4OXFGTkRqMW9SWnlma0VqcWo2VmE5eFQ3aFRkNHhBTHZkOUJkRTM4QjIxSW1qVEVjNlJEUQ?oc=5",
-      "published": "2026-12-20T17:02:00+00:00",
-      "source": "Sport.fr"
-    },
-    {
-      "title": "L’OL, l’OM et Rennes se disputent Lucas Calodat, la révélation du Mans ! - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT2xlUlZ0VlU1NTRXNHJOUmhqQUJXMmlKQmpGWW9RQjh4OEFlb0t6NnU1VGcyTFg3dkt0U3VzeFNTSzRxOV82OThQOTFOTXJyUF9naXlNYzlMOFFNbDVTYlI2T0FPVWxDQ3VKbzJtX1Bfd25yc2s0QUtKQVN1Nm92a0xkUmd2V3d5TDZtZERKTWVOVGlmVGlXN0xmVllnVDhkaVY4LUkyZnVqOUpzS2h3Y3RhMHVXZw?oc=5",
-      "published": "2026-12-22T12:31:28+00:00",
-      "source": "Foot Mercato"
-    },
     {
       "title": "Mercato : Il crève l'écran en Ligue 1, l'OL double l'OM et Rennes - Foot01",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYW5JY2dFQVNVWW9UMUppeElBQkdvZlRhX3BQdmdwdkxPSjExUUZkWDBXU1VNVjZfOU5TaVJMM19namJqdjhSRlc4LXJuaHlNRGM4MV96VlRXQlNTVmxfUEN1SnZ4YmJNMW1oMkt3MERwcnNOaXliblo2TWNTb1BleGV3U25lVWtkMUZtSm5n?oc=5",
@@ -33,6 +15,18 @@
       "source": "MadeInFoot"
     },
     {
+      "title": "Mercato : les grands dilemmes du Paris FC - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWxBNWtFcFY3VE1sV2RkVDQ2M0l6VlpucGM5OFhDOGlZdmVEUjM5aHFJR0N2ODktU1NuUkFYR0lMZTJ4V3dqUWFWS0U3dVN4VllkN0NIRWxoZkpiVDd6N1dqTmtVN3ViMnU2c1BBcWhHdXR6R2lRSHhxQy1FbGw5aUFfR19jZnJOekVyVTlKSlVDQQ?oc=5",
+      "published": "2026-12-22T08:31:44+00:00",
+      "source": "Foot Mercato"
+    },
+    {
+      "title": "Arsenal fonce sur Vinicius, Fonseca pioche en Ligue 1, Endrick tient tête au Real... les 10 rumeurs mercato du 25 décembre 2026 - RMC Sport",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOZUlxNmEwOExjS0RYQWc0bjNCZ1JUcVd2Tm5BOVBtamlGeGZCeDNLVWN5ems0WnBxOVNkOUp3VjU2OXMyWnJRU1VXZWF4ZWdHTW54Y243OUgzaVZTZExVWEotM1pNOE9wUlhIQ3ZpTXNNbEtYUElwUm1fZTFOWWhrUi1KN09lRGNfd0ZqTXBGY3FZN2szbVNWS1NJQUE0c3psNkFwOWxOSFI1LXV4bmVsWWJwMEFiVFp5MXlqMFlYRHlXLTJWX05FWkVkM2F3ZWNZbG0zVTFFYkFBUjlXV05kVzZ6T1FVOW1DVjB4STkteG1FZDBHRkVTakZlaGhXaURBU3N1eTNxSkVBRmhrQm90b0RNSDByY25aX1E?oc=5",
+      "published": "2026-12-25T13:04:21+00:00",
+      "source": "RMC Sport"
+    },
+    {
       "title": "Mercato : quels clubs de Ligue 1 ont le plus d’argent pour recruter cet hiver ? - LesViolets.Com",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYkZIUHg4OHhGYmJWbzNSY284WTdkeU91LVUxLWlmSk1VWVhheFFUWFNCZGdCd2h2X1U0OVJQUnZDRVluTTBuUFVVRzZIcmRwcDJ2Mk5fQjBaeEZIdEZPN1hWb2FaM2NGazlrZTNUeFNYZ0dfd2otODdyVjVKd1VUbzdhNDdMSkRuQmZERFV5NTZ4cHBUancyZlU4YUlJY3gxT1M2UFNrT1pRRV8wSFMzdThQVkdpeXBI?oc=5",
       "published": "2026-12-23T10:35:00+00:00",
@@ -41,8 +35,14 @@
     {
       "title": "Chevalier, comment se relever ? \"Il ne doit pas confondre son statut actuel avec sa valeur réelle\" - Eurosport",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxON3dHUUJhSzFWNUhVYjhkaFdFdElYcm1MMG93dGhjWVNtdmV2RDdxRFBkQ0RPazU4ckNsYUZwTXBYcjVQV2VENldxV1BsTVZRbV9QNWRPQ2dKWG1oTzM4MmlON09ZblJmelkzVGFfb0pwb3lGejFKZ0lld3A0Zm9CR19KT0lLbjRURFM5NUo4aXhQdHpVVW1aVUlCcXYtNnJUVDJDM3pRNkJNUGtTUUxmSWtOWEVrYjRYNEhSQUpmRFR6ZHc1ZnduT0FqVjRzRks3c2JqNjBaaTllNDNFUWJWdS1XYXd3THZ0aUFtZUROS2xrMTIySklwZW1tR2x4aTFENUpFMm9DNmZldWFRekxkX1hQdzhJcnhj?oc=5",
-      "published": "2026-12-24T19:30:00+00:00",
+      "published": "2026-12-24T20:37:00+00:00",
       "source": "Eurosport"
+    },
+    {
+      "title": "Mercato 2026 : la Ligue 1 a vendu pour 1,33 milliard, un été fou - Sport.fr",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNelc3MEE1SDByRHdIRGFfUjgxT1pkOXBTV1JCZnJZMEZuOHpLbmJqSDlaUGVXUzFGeVNBTlVyVS1KQ2lhTDNCcUtaLTc2VFA4bGJ2YlJ6c3hDdFV5eDFMaVpCSVh4dUlReHFQemFUWUVZRDNfSURVWXpxWDRhTWlseDBTSGlWY25MY1ZxVElpeXZxcjJPa2hpY0xWN251Z3RUdTNFdHhB?oc=5",
+      "published": "2026-12-24T11:15:15+00:00",
+      "source": "Sport.fr"
     },
     {
       "title": "🚨[News-Pros] Ligue 1 : les dates du mercato hivernal 2027 dévoilées (L’Equipe) - Les Titis du PSG",
@@ -51,16 +51,16 @@
       "source": "Les Titis du PSG"
     },
     {
+      "title": "Kvaratskhelia, Drogba, Payet... Le onze des meilleures recrues hivernales de l'histoire de la Ligue 1 - L'Équipe",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTlMWlUwak1qeVA1ekFOMEdFYm5jZW1samRlNUxBVnBuUlBTbmxpZGVOeE5kcDNYdlMtcXBtcERqcjNJV2pkWGpNNkwwaXk2NThjLWprS2FEVDB0dl9wRUNXNDF6UTAzbVpaS3dxbE9zLVZlTGVKa0JuRTdiSGYxa0RqZC1TYS1qcFdpWUlSNXZzaUVMMFJNYUtkenh3aGV1ZVMwQkxQQXgwLVZzTUpCdWFRcXkxT0RocTk4bWkxS09PUDlId3ZxVHNkTDBnWHZXTXg2aDBMdFFjb1ZmN195ZzJCcm1LUXJ5OWJ4VzMtVl8yUWhqdDVsUWt4dnB4cFgy?oc=5",
+      "published": "2026-12-24T17:32:00+00:00",
+      "source": "L'Équipe"
+    },
+    {
       "title": "Ligue 1: PSG, grosse activité mercato confirmée - Sports.fr",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ1ptS0Q2aGg3LTgxM3FTTlJWbHYweklnS1ZOUmJkb1RYSUd6QjNEZF9SV09IZTZPSVVGTEtBY3lORzFlc2NWRVVfa0Jqc2ZqMURxZDZ2Yl96VXNMcUxfdkxoX1BfWGY3d2stdnRTZ3p0TlZKRWJqM0tkUUo5SXBLWTNyR3ROaXZGMjBpeUJabHNIaE0?oc=5",
       "published": "2026-12-22T10:54:41+00:00",
       "source": "Sports.fr"
-    },
-    {
-      "title": "Mercato: la Juventus a deux joueurs de l'OM dans le viseur - RMC Sport",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNERWZHdtbC1yWjRVbjFadEoxbUZUOFFSSWttOUFjOWFjZnJjaHJJZjJtc05qSzdmNXQ4bS16SXNhM1dsb3l5RnJsWFk4Q3hDQzdIbER1elg5NENUTnY4X1oyV0pTMmRMRGVDcHlnYXZUdDNCVi1TYU5rM09Idk9pZlg2ODlGLXZnUEt6aF9FamtWVDJSU0tmQzdjRzlUcWNnbENVa1BpUlZ1QnNkb1NVeVJ4VUpwMXlhMGY1dnZWU1Vva28?oc=5",
-      "published": "2026-12-23T07:20:46+00:00",
-      "source": "RMC Sport"
     },
     {
       "title": "« On a besoin d’arrivées, tout le monde en est conscient » : à quoi faut-il s’attendre lors du mercato hivernal de l’AJA ? - L'Yonne Républicaine",
@@ -69,9 +69,9 @@
       "source": "L'Yonne Républicaine"
     },
     {
-      "title": "Mercato : les grands dilemmes du Paris FC - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWxBNWtFcFY3VE1sV2RkVDQ2M0l6VlpucGM5OFhDOGlZdmVEUjM5aHFJR0N2ODktU1NuUkFYR0lMZTJ4V3dqUWFWS0U3dVN4VllkN0NIRWxoZkpiVDd6N1dqTmtVN3ViMnU2c1BBcWhHdXR6R2lRSHhxQy1FbGw5aUFfR19jZnJOekVyVTlKSlVDQQ?oc=5",
-      "published": "2026-12-22T08:31:44+00:00",
+      "title": "L’OL, l’OM et Rennes se disputent Lucas Calodat, la révélation du Mans ! - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT2xlUlZ0VlU1NTRXNHJOUmhqQUJXMmlKQmpGWW9RQjh4OEFlb0t6NnU1VGcyTFg3dkt0U3VzeFNTSzRxOV82OThQOTFOTXJyUF9naXlNYzlMOFFNbDVTYlI2T0FPVWxDQ3VKbzJtX1Bfd25yc2s0QUtKQVN1Nm92a0xkUmd2V3d5TDZtZERKTWVOVGlmVGlXN0xmVllnVDhkaVY4LUkyZnVqOUpzS2h3Y3RhMHVXZw?oc=5",
+      "published": "2026-12-23T16:38:32+00:00",
       "source": "Foot Mercato"
     }
   ]
