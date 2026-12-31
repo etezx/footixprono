@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T01:16:11.015740+00:00",
+  "updated_at": "2026-12-31T09:47:53.571918+00:00",
   "query": "mercato Ligue 1 when:7d",
   "items": [
     {
-      "title": "Les dates du mercato d'hiver - ligue1.com",
+      "title": "Les dates du mercato d'hiver - Ligue 2",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVBRTjhpWkZyaFMxdVRTMk1TSnhRenpDMmR0bkhmRjF2RkNmanEyT25ZYXlkMlJUWnkzc21RZzZITGZPQks4aENKSFJMRjkzVm04NUpjUnk4RlZ3V2JhSkpxa3FSTjVEWnJITmJpMzFXNmRkbEZEZjAzck9rcVhfbHJoMA?oc=5",
       "published": "2026-12-27T08:00:00+00:00",
-      "source": "ligue1.com"
+      "source": "Ligue 2"
     },
     {
       "title": "Mercato. PSG, OM, OL, Rennes, Lens… Quels clubs de Ligue 1 vont recruter et vendre des joueurs cet hiver ? - Ouest-France",
@@ -27,16 +27,16 @@
       "source": "Le Petit Lillois"
     },
     {
-      "title": "Mercato : Florian Thauvin devrait bien rester cet hiver à Lens - La Voix du Nord",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWluNDFrcWFzdU9KODF4RG1PWUZkc0hBeVRQTE5WRklmUEc2MUY0ZE55Q2wtUmdmTk05ZXBOQWxwN2V5UndLRTlhb3QtRHZ5emhueWc4S3ZlOGNzOVF2YkM2aHBnMndhZU16UTJ2M09ZUTlRQWFGcFNtMU5YWEMyRjhuQlV3YVdqNmhwa3M2N3k0N0U4bG52OTlJWmVrSHQtRXBrbVJJb2hNTzlEa2xxd1d2OA?oc=5",
-      "published": "2026-12-28T17:36:05+00:00",
-      "source": "La Voix du Nord"
+      "title": "Droits TV : Disney+ n’a pas dit son dernier mot pour la Ligue 1 - Foot Mercato",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkFCTWZjdlRGaDMzbjQzVGJwSXYtaGRvSU9NRFMtcUlTaXhJdDlnY1M5REttRk14MXBtVnB2dm1WcS01MHZKTklEaDZhSWdBOURBblQ2UTE2djM4ME9WOHJSQjdURHNESGZpSVJBNVNNWk5WZmVFVDgzZEdPb29PMWk5U05CQWR3OGZ5QzEzVmtZUHU4SVlOZFBwRWhmUUVVYkZMbGswMkwwUW1y?oc=5",
+      "published": "2026-12-28T19:00:18+00:00",
+      "source": "Foot Mercato"
     },
     {
-      "title": "C’est très chaud entre le Paris FC et Kevin De Bruyne ! - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHZKbExURU5HRTJBQkRxYnFOWHZVcm8tdFplVXUyNTkzdjJmTVk5dEdVbS1IQXlnbmNLcy1yTHRNWlFoSWNsYzlWSFVMRFk4U1RCRDdBZ2E0TWlRVEdTLUplYV9GNGRvYlpaZGpuVmFQSkZoSmdHQXBOeGZWUWIwdUlpZnM1NW53aG9jempvU28zVnA0WC1iUDF4eW45X3lDOVdV?oc=5",
-      "published": "2026-12-30T12:48:32+00:00",
-      "source": "Foot Mercato"
+      "title": "Kevin De Bruyne, le gros coup tenté par un club de Ligue 1 - Sports.fr",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXN2cXM5VmwzOHc2dF9HZFM4R2ktUkhUeUZkdExIYk52dHJlOU1XUUdHU1pZekM3MWxlZDJZZExVQVJPMFZqRC1NUDN4dWZQLUUxU0hFSkRhVjNiZWFGaV94MzA0Uk4zZTBiWFk5WFdlZEJVT1RkUVdqaHFDczY5ci1WY2EzUG1teUx6MWp5ZnB5a01xVGNGemNYY2M4OUxLUG0tLUtVY0VJOTVoYnc?oc=5",
+      "published": "2026-12-29T20:53:24+00:00",
+      "source": "Sports.fr"
     },
     {
       "title": "Transferts Ligue 1 : Kevin De Bruyne pourrait débarquer en France ! - Dicodusport",
@@ -45,10 +45,16 @@
       "source": "Dicodusport"
     },
     {
-      "title": "Mercato OL: Un buteur français dans le viseur - Sports.fr",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkU1ek5ubDMzYnpCUmpVZ0tTV0hmQ1BMb3pyNDVvbkMwWG9zMHBfZVFPQW5LS2ZlT2lJYXhuYUZMRHQtVUFWUTlZV3B4TjB0Yk1aRnlZOEtXU2RMQ1hTQkFoTnIzMzlCUWZGdzhhaVpYb19Dck11dDEwMVBCcDJ0ZlRvWk1rSkNXRGx4emhwcU9qMndlM0UzcElHVjg?oc=5",
-      "published": "2026-12-30T16:20:47+00:00",
-      "source": "Sports.fr"
+      "title": "Le détail des votes de l'équipe type de Ligue 1 2026 : le PSG à un joueur du Grand Chelem - L'Équipe",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0UyUThQcEdCWjBQdU5VX3V0cGphc05IMXctQkhrN1NzUlg3T09ZaVB5b0pwVWpwOXJrSXAxeERSRGhOUjNpOFMtSEpWdm9hSE1ObnBlNkRGQ2lXTWV1cUhscTZGdnU3bDdZem5OajdzTlk2VjE5Y205ZkRxa05qYzQxdW5NRFhjek9fRVZxeHRmMXFjOW01THFSWVQ2Q3NtYnJWTlFTeDRsT3AyR2RxckRBRHFrZjFjLVJqQ1EyOGRaZVdsUXZEd0FqODRscjFOa01QZQ?oc=5",
+      "published": "2026-12-26T10:11:00+00:00",
+      "source": "L'Équipe"
+    },
+    {
+      "title": "OM : 0 minute en Ligue 1, il fait le buzz au mercato - Foot01",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnJ5RXF2RnVOSGZnZUJWbXVNLWpCTWRWQV96QlZNcmlILWk5S2RDaXllQ3lDNl9GajBjeEFHUDVyTnJHdEZGUmtJMVItT2k2SFVZX0VLMW9nbnVxZEhJQ1BJSnhYNVRvZktTam5wcUFaOWxUbEJ4MVBqUUZGaDc3dEJ1YzhGVEkwY0E?oc=5",
+      "published": "2026-12-31T07:00:00+00:00",
+      "source": "Foot01"
     },
     {
       "title": "Football. Le HAC retrouve la Ligue 1 et lance son mercato - lecourriercauchois.fr",
@@ -57,22 +63,16 @@
       "source": "lecourriercauchois.fr"
     },
     {
-      "title": "Mercato : le club turc Gençlerbirligi négocie pour le défenseur d'Auxerre Sinaly Diomandé - L'Équipe",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV2VlLVhORnNBLURuSm5HQWNOcjdGaTdmaE9QaXpVbHdERmU4NVRIUDd4dGFrWnhSUkVybWdDWF9uTWFyVExrdU83MVh6VXZiY1ZENVMtYUd2M1lwczdhVHVPLUcxbFZHZGVlN1plUDZZVnV5SjNObFl4TDlnNV9mZWpVOC1jeGVYeWljZE1aVVZpanVMdF9kUGJQMUJCd0hHNzFJSzAwakZ1a1FudmItemZPLS1FU2RGdVFtdk54Ml9QZHVxdktkWTlR?oc=5",
-      "published": "2026-12-29T12:27:35+00:00",
-      "source": "L'Équipe"
-    },
-    {
       "title": "Mercato Ligue 1. Sur le départ de Naples, Kevin De Bruyne est courtisé par le Paris FC, mais pas que... - Ouest-France",
       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQUnVLT2FBWFRILUtUcXZyc2w2RnFBZGllbm5pOExPblNxNWlkMDdNaFVBMDdjRXVwa29nS1U0Y2pyTDl1RnNlcl9kbHBpejg3bVdxVXB1S2hJSVFMVjkwaUhuRG1CQ1ptSWpicjlrOE1FUkJWdkY0WkxVU0hHaVg5bGxsYVRlczVUcXJwNHBIVTR4OTRpcTdiZ0lsUHJjRzMtQjFFWVhnaFptMkZicy1Lc3pHMVJEZFNKQ0t6TlJWZU1sTUNFMThiWWRWVHFGeWdkWU9JNEcxT1lWVlEyckpEbkI1S3RfNDQyc2dvVFVJcU1lcDVBbXFqQWdhVXlCZkxLN3YzcjFBZldIOFFDMGx4NW1vRTk?oc=5",
       "published": "2026-12-30T10:47:48+00:00",
       "source": "Ouest-France"
     },
     {
-      "title": "Droits TV : Disney+ n’a pas dit son dernier mot pour la Ligue 1 - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkFCTWZjdlRGaDMzbjQzVGJwSXYtaGRvSU9NRFMtcUlTaXhJdDlnY1M5REttRk14MXBtVnB2dm1WcS01MHZKTklEaDZhSWdBOURBblQ2UTE2djM4ME9WOHJSQjdURHNESGZpSVJBNVNNWk5WZmVFVDgzZEdPb29PMWk5U05CQWR3OGZ5QzEzVmtZUHU4SVlOZFBwRWhmUUVVYkZMbGswMkwwUW1y?oc=5",
-      "published": "2026-12-28T19:00:18+00:00",
-      "source": "Foot Mercato"
+      "title": "Les premiers mouvements du mercato d'hiver - Ligue 1 Uber Eats",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZV9sNjI2WDB5MzRlWXdfM3V4Y3hTMzNJN0ZnVmJ5RjZtbGRkRC02QmRBaW5Lby1ybFExeFNOZmdYSHVwaGc5VjAzSmdFVVF0bFdfQ0JzRmdfcnV1cUJBNVVkejAyMjhuVlF5RzR3bU5MWnhlRHpGUEVWSjZXQVFJa2U0MEdLVDhNaWNXUk9EZVN6SXlqYjlLVkQtUUNwOGg0ZnFHdnJR?oc=5",
+      "published": "2026-12-29T01:22:00+00:00",
+      "source": "Ligue 1 Uber Eats"
     }
   ]
 }
