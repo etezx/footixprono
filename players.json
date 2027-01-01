@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:25:25.209674+00:00",
+  "updated_at": "2027-01-01T13:54:26.706310+00:00",
   "source": "ESPN rosters · milieux et attaquants",
   "clubs": {
     "OLYMPIQUE DE MARSEILLE": [
@@ -69,6 +69,7 @@
       "Gaetan Perrin",
       "Hákon Haraldsson",
       "Hamza Igmane",
+      "Ignacio Miramon",
       "Matah Yondjio",
       "Maurits Kjaergaard",
       "Nabil Bentaleb",
@@ -87,6 +88,7 @@
       "Guy Zohouri",
       "Hakim Dongopandji",
       "Ismail Bouneb",
+      "Jean-Baptiste Bosey",
       "Joan Tincres",
       "Josh Maja",
       "Junior Mwanga",
@@ -345,5 +347,5 @@
     ]
   },
   "clubs_updated": 18,
-  "players_fetched": 305
+  "players_fetched": 307
 }
