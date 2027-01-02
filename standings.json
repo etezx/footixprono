@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:42:36.424333+00:00",
+  "updated_at": "2027-01-02T19:26:15.613902+00:00",
   "source": "ESPN public soccer feed",
   "teams": [
     {
@@ -17,13 +17,13 @@
     {
       "club": "Marseille",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-      "p": 14,
+      "p": 15,
       "w": 9,
       "d": 0,
-      "l": 5,
-      "gf": 29,
-      "ga": 18,
-      "pts": 27,
+      "l": 6,
+      "gf": 30,
+      "ga": 20,
+      "pts": 26,
       "last5": []
     },
     {
@@ -35,6 +35,18 @@
       "l": 4,
       "gf": 21,
       "ga": 13,
+      "pts": 24,
+      "last5": []
+    },
+    {
+      "club": "Brest",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+      "p": 15,
+      "w": 7,
+      "d": 3,
+      "l": 5,
+      "gf": 25,
+      "ga": 18,
       "pts": 24,
       "last5": []
     },
@@ -96,18 +108,6 @@
       "gf": 14,
       "ga": 11,
       "pts": 22,
-      "last5": []
-    },
-    {
-      "club": "Brest",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-      "p": 14,
-      "w": 6,
-      "d": 3,
-      "l": 5,
-      "gf": 23,
-      "ga": 17,
-      "pts": 21,
       "last5": []
     },
     {
