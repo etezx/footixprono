@@ -1,6 +1,6 @@
 {
   "source": "BSD",
-  "generatedAt": "2026-12-13T13:47:55Z",
+  "generatedAt": "2027-01-02T19:42:31Z",
   "events": [
     {
       "eventId": 210448,
@@ -4808,6 +4808,123 @@
       "completed": false,
       "period": "",
       "updatedAt": "2026-12-13T13:47:55Z"
+    },
+    {
+      "eventId": 210569,
+      "leagueId": 6,
+      "home": "Stade Brestois",
+      "away": "Olympique de Marseille",
+      "kickoff": "2027-01-02T16:00:00+00:00",
+      "status": "finished",
+      "live": false,
+      "completed": true,
+      "minute": null,
+      "period": "FT",
+      "homeScore": 2,
+      "awayScore": 1,
+      "updatedAt": "2027-01-02T19:42:31Z",
+      "actualScorers": [
+        "A. Gouiri",
+        "L. Ajorque"
+      ],
+      "scorersVerified": true,
+      "goalIncidents": 3
+    },
+    {
+      "eventId": 210563,
+      "leagueId": 6,
+      "home": "AS Monaco",
+      "away": "OGC Nice",
+      "kickoff": "2027-01-02T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2027-01-02T19:42:31Z"
+    },
+    {
+      "eventId": 210566,
+      "leagueId": 6,
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "kickoff": "2027-01-02T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2027-01-02T19:42:31Z"
+    },
+    {
+      "eventId": 210570,
+      "leagueId": 6,
+      "home": "Toulouse",
+      "away": "Angers",
+      "kickoff": "2027-01-02T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2027-01-02T19:42:31Z"
+    },
+    {
+      "eventId": 210571,
+      "leagueId": 6,
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "kickoff": "2027-01-02T20:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2027-01-02T19:42:31Z"
+    },
+    {
+      "eventId": 210564,
+      "leagueId": 6,
+      "home": "Le Mans",
+      "away": "Olympique Lyonnais",
+      "kickoff": "2027-01-03T14:00:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2027-01-02T19:42:31Z"
+    },
+    {
+      "eventId": 210565,
+      "leagueId": 6,
+      "home": "LOSC Lille",
+      "away": "RC Strasbourg",
+      "kickoff": "2027-01-03T16:15:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2027-01-02T19:42:31Z"
+    },
+    {
+      "eventId": 210567,
+      "leagueId": 6,
+      "home": "Paris FC",
+      "away": "Le Havre",
+      "kickoff": "2027-01-03T16:15:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2027-01-02T19:42:31Z"
+    },
+    {
+      "eventId": 210568,
+      "leagueId": 6,
+      "home": "RC Lens",
+      "away": "Paris Saint-Germain",
+      "kickoff": "2027-01-03T19:45:00+00:00",
+      "status": "notstarted",
+      "live": false,
+      "completed": false,
+      "period": "",
+      "updatedAt": "2027-01-02T19:42:31Z"
     }
   ]
 }
